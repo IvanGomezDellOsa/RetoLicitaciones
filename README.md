@@ -15,4 +15,11 @@ py -3.13 -m venv .venv
 .venv\Scripts\python -m pytest
 ```
 
-Cada etapa se puede lanzar sola (`manifest`, `ingest`, `select`, `amount`, `signals`, `translate`, `jev`, `route`, `audit`) y escribe su salida a disco. La clave de TypeSafe va en `.env` (ver `.env.example`); sin clave, la etapa `jev` se salta y lo avisa.
+Cada etapa se puede lanzar sola (`manifest`, `ingest`, `select`, `amount`, `signals`, `translate`, `jev`, `route`, `audit`, `docs`, `prepare`, `validate`) y escribe su salida a disco. La clave de TypeSafe va en `.env` (ver `.env.example`); sin clave, la etapa `jev` se salta y lo avisa.
+
+Qué deja cada parte:
+
+- `data/out/clasificacion.json`: decisión por expediente del universo (INCLUIR, TECNOLOGIA_GENERAL, EXCLUIR), con señales, probabilidades de Jev y motivo.
+- `data/review/decisiones_revision.yaml`: decisiones humanas y lecturas de pliego que se aplican por encima del clasificador.
+- `data/out/docs_manifest.json`: pliegos descargados (URL, hash, tamaño, estado); los PDF quedan en `data/raw/pliegos/`.
+- `data/out/extract/*.json`: los 4 bloques de cada licitación, con cita literal y página. Los escribe Claude en la sesión (licencia de prototipo); `pipeline validate` comprueba que cada cita está en su página y deja el informe en `data/review/validacion.md`.
