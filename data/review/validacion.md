@@ -23,3 +23,16 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: El PCAP da el plazo como regla (15 días naturales desde el día siguiente a la publicación del 24/11/2026, es decir, hasta el 09/12/2026) y no fija hora; la hora 23:59 sale del feed.
 - Aviso: El PPT (p. 3) dice «tres suscripciones por tres meses» donde el PCAP (p. 4) dice «por tres años»: errata del PPT; manda el PCAP.
 - Aviso: El PCAP describe en el objeto licencias de AutoCAD y en otras partes la colección AEC completa; el PPT detalla la colección AEC.
+
+## 26/ANT/59252 — OK (17 citas)
+- Aviso: Los datos concretos están en el Anexo I y el Anexo III del PCAP (documento «04 ANEXOS PCAP»); el PCAP es un modelo general de la Universidad.
+- Aviso: El pliego remite el plazo al anuncio; fecha y hora (10/12/2026 18:00) salen del feed.
+- Aviso: La entrega prevista (11/11/2026) es anterior a la publicación; el anexo prevé la fecha de formalización si es posterior.
+- Aviso: La anualidad 2027 se presupuesta con IVA no deducible del 9 % (25.129,83 €), distinto del IVA del 21 % del presupuesto base (25.528,58 €).
+- Aviso: ProcedureCode 14 en el feed: el anexo dice «abierto simplificado con valor estimado inferior a 60.000 €».
+
+## 310/26 — OK (21 citas)
+- Aviso: Los datos concretos están en el cuadro de características (documento adicional), no en el PCAP, que es un modelo.
+- Aviso: El cuadro da el plazo como regla (10 días hábiles desde la publicación, 23:59); la fecha 10/12/2026 sale del feed. Contando días hábiles de lunes a viernes desde el 25/11 sin el festivo del 8/12 saldría el 09/12: conviene confirmar la fecha en el anuncio.
+- Aviso: El criterio de experiencia valora la trayectoria de la empresa (años como partner, entornos y técnicos certificados) y se puntúa por tramos.
+- Aviso: Nivel licencias: renovación de licencias de software comercial con una bolsa accesoria de horas; el PPT descarta expresamente pasar a SaaS.

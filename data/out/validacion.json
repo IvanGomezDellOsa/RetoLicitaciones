@@ -40,6 +40,31 @@
     "El PCAP describe en el objeto licencias de AutoCAD y en otras partes la colección AEC completa; el PPT detalla la colección AEC."
    ],
    "citas": 16
+  },
+  {
+   "archivo": "data/out/extract/643_26-ANT-59252.json",
+   "expediente": "26/ANT/59252",
+   "fallos": [],
+   "avisos": [
+    "Los datos concretos están en el Anexo I y el Anexo III del PCAP (documento «04 ANEXOS PCAP»); el PCAP es un modelo general de la Universidad.",
+    "El pliego remite el plazo al anuncio; fecha y hora (10/12/2026 18:00) salen del feed.",
+    "La entrega prevista (11/11/2026) es anterior a la publicación; el anexo prevé la fecha de formalización si es posterior.",
+    "La anualidad 2027 se presupuesta con IVA no deducible del 9 % (25.129,83 €), distinto del IVA del 21 % del presupuesto base (25.528,58 €).",
+    "ProcedureCode 14 en el feed: el anexo dice «abierto simplificado con valor estimado inferior a 60.000 €»."
+   ],
+   "citas": 17
+  },
+  {
+   "archivo": "data/out/extract/643_310-26.json",
+   "expediente": "310/26",
+   "fallos": [],
+   "avisos": [
+    "Los datos concretos están en el cuadro de características (documento adicional), no en el PCAP, que es un modelo.",
+    "El cuadro da el plazo como regla (10 días hábiles desde la publicación, 23:59); la fecha 10/12/2026 sale del feed. Contando días hábiles de lunes a viernes desde el 25/11 sin el festivo del 8/12 saldría el 09/12: conviene confirmar la fecha en el anuncio.",
+    "El criterio de experiencia valora la trayectoria de la empresa (años como partner, entornos y técnicos certificados) y se puntúa por tramos.",
+    "Nivel licencias: renovación de licencias de software comercial con una bolsa accesoria de horas; el PPT descarta expresamente pasar a SaaS."
+   ],
+   "citas": 21
   }
  ]
 }

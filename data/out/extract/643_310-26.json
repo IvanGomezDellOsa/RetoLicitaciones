@@ -1,0 +1,81 @@
+{
+ "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009809",
+ "expediente": "310/26",
+ "base": "643",
+ "carpeta": "643_310-26",
+ "documentos": {
+  "PCAP": "01_PCAP_Pliego-de-clausulas-administrativas-particulares",
+  "PPT": "02_PPT_Pliego-de-prescripciones-tecnicas",
+  "Cuadro": "03_Adicional_Cuadro-de-caracteristicas"
+ },
+ "procedimiento_pliego": "Abierto súper-simplificado (abreviado, art. 159.6 LCSP)",
+ "que_piden": {
+  "resumen": "Renovación de las licencias, suscripciones, actualizaciones y componentes de la plataforma de gestión documental DocuWare que el Ayuntamiento ya tiene implantada en local (on-premise), para 2027-2029, más una bolsa accesoria de 50 horas de consultoría técnica para actualizar, adaptar o migrar la plataforma. Exige mantener el modelo on-premise, sin pasar a la nube.",
+  "fuentes": [
+   {"doc": "PPT", "pagina": 1, "cita": "La prestación principal del contrato es el suministro de licencias, suscripciones, actualizaciones y componentes necesarios para mantener operativo el sistema DocuWare existente."},
+   {"doc": "PPT", "pagina": 1, "cita": "se incluye una bolsa de horas de consultoría técnica especializada, estimada en 50 horas"},
+   {"doc": "PPT", "pagina": 1, "cita": "La continuidad del modelo on-premise, sin migraciones a modelos cloud o SaaS."}
+  ]
+ },
+ "cuanto_pagan": {
+  "sin_iva": 23170.00,
+  "con_iva": 28035.70,
+  "tipo_iva": "21%",
+  "valor_estimado": 23170.00,
+  "duracion": "36 meses desde la aceptación de la adjudicación; el PPT fija el periodo de ejecución del 1 de enero de 2027 al 31 de diciembre de 2029",
+  "prorrogas": "No consta en el pliego",
+  "forma_pago": "Contra factura de los suministros efectivamente entregados y recibidos de conformidad, dentro de los 30 días siguientes (PCAP cl. 31, a la que remite el cuadro de características). Desglose: licencias 5.600 € (2027), 5.720 € (2028) y 5.850 € (2029), y bolsa de 50 horas 6.000 €, sin IVA",
+  "fuentes": [
+   {"doc": "Cuadro", "pagina": 4, "cita": "Presupuesto de Licitación: 23.170€ más IVA en total: 28.035,70€"},
+   {"doc": "Cuadro", "pagina": 4, "cita": "el valor estimado del contrato asciende a 23.170€"},
+   {"doc": "Cuadro", "pagina": 4, "cita": "Bolsa de horas (50 horas) 6.000,00 € 7.260,00 €"},
+   {"doc": "Cuadro", "pagina": 5, "cita": "El plazo de duración será de 36 meses, a contar desde la fecha de aceptación de la resolución de adjudicación por el adjudicatario"},
+   {"doc": "PPT", "pagina": 1, "cita": "Periodo de ejecución: 1 de enero de 2027-31 de diciembre de 2029."},
+   {"doc": "PCAP", "pagina": 22, "cita": "El adjudicatario tiene derecho al abono del precio de los suministros efectivamente entregados y formalmente recibidos de conformidad por la Administración"},
+   {"doc": "PCAP", "pagina": 22, "cita": "El pago se realizará contra factura expedida por el contratista."}
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {"criterio": "Precio", "tipo": "formula", "puntos": 75,
+    "como_se_calcula": "P = 75 × (PL − Pov) / (PL − Pob): lineal sobre el presupuesto de licitación",
+    "fuentes": [{"doc": "Cuadro", "pagina": 8, "cita": "P = 75 * (PL-Pov) / (PL-Pob)"}]},
+   {"criterio": "Experiencia en DocuWare", "tipo": "formula", "puntos": 25,
+    "como_se_calcula": "Por tramos: años como partner acreditado (2, 5, 8 o 10 puntos por más de 5, 10, 15 o 20 años), entornos on-premise de complejidad equivalente (2, 4, 8 o 10 puntos) y técnicos certificados (1, 3, 4 o 5 puntos)",
+    "fuentes": [{"doc": "Cuadro", "pagina": 9, "cita": "Se valorará con un máximo de 25 puntos la experiencia específica acreditada del licitador en la implantación, mantenimiento, soporte, actualización e integración de soluciones DocuWare"},
+                {"doc": "Cuadro", "pagina": 9, "cita": "Más de 20 años de Partner acreditada: 10 puntos"},
+                {"doc": "Cuadro", "pagina": 10, "cita": "4 o más técnicos certificados: 5 puntos"}]}
+  ],
+  "total": 100,
+  "formula_precio": {
+   "texto": "P = 75 * (PL-Pov) / (PL-Pob). P = puntuación. PL = precio de licitación. Pov = precio de la oferta a valorar. Pob = precio de la oferta más baja.",
+   "tipo_canonico": "lineal_presupuesto",
+   "fuentes": [{"doc": "Cuadro", "pagina": 8, "cita": "PL = precio de licitación."},
+               {"doc": "Cuadro", "pagina": 9, "cita": "Pob = precio de la oferta más baja."}]
+  },
+  "umbral_tecnico": "No procede (no hay criterios de juicio de valor)",
+  "anormalidad": {
+   "texto": "Presunta anormalidad si la oferta es inferior en más de diez unidades porcentuales a la media aritmética de las ofertas admitidas; procedimiento del art. 149 LCSP",
+   "tipo": "media",
+   "fuentes": [{"doc": "Cuadro", "pagina": 11, "cita": "cuando su cuantía sea inferior en más de diez unidades porcentuales a la media aritmética de las ofertas admitidas."}]
+  }
+ },
+ "cierre": {
+  "fecha": "2026-12-10",
+  "hora": "23:59",
+  "zona": "Europe/Madrid",
+  "donde": "En formato electrónico en la Plataforma de Contratación del Sector Público",
+  "fuentes": [
+   {"doc": "Cuadro", "pagina": 6, "cita": "PROCEDIMIENTO ABIERTO SÚPER-SIMPLIFICADO (Artículo 159.6 LCSP). 10 días hábiles desde publicación."},
+   {"doc": "Cuadro", "pagina": 6, "cita": "El plazo finaliza a las 23:59 horas."},
+   {"doc": "Cuadro", "pagina": 7, "cita": "En formato electrónico: Plataforma de Contratación del Sector Público"},
+   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-10, EndTime 23:59:00"}
+  ]
+ },
+ "avisos": [
+  "Los datos concretos están en el cuadro de características (documento adicional), no en el PCAP, que es un modelo.",
+  "El cuadro da el plazo como regla (10 días hábiles desde la publicación, 23:59); la fecha 10/12/2026 sale del feed. Contando días hábiles de lunes a viernes desde el 25/11 sin el festivo del 8/12 saldría el 09/12: conviene confirmar la fecha en el anuncio.",
+  "El criterio de experiencia valora la trayectoria de la empresa (años como partner, entornos y técnicos certificados) y se puntúa por tramos.",
+  "Nivel licencias: renovación de licencias de software comercial con una bolsa accesoria de horas; el PPT descarta expresamente pasar a SaaS."
+ ]
+}
