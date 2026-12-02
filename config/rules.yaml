@@ -14,7 +14,6 @@ cpv:
     - "722"     # programación y consultoría de software (rama 72200000)
     - "7224"    # análisis y programación de sistemas
     - "7226"    # servicios relacionados con el software
-    - "7241"    # proveedor de servicios Internet... se revisa con falsos_positivos (72415000 hospedaje)
     - "7242"    # desarrollo de Internet / intranet
     - "72413"   # diseño de sitios web
     - "72416"   # proveedores de servicios de aplicaciones (ASP)
@@ -63,7 +62,7 @@ lexico:
     software: '\bsoftware\w*|\bprogramari\b|\bsoftwarea\b'
     aplicacion_informatica: '\baplicaci[oó]n(es)? (inform[aá]tica|m[oó]vil|web)\w*|\baplicaci[oó]ns? (inform[aà]tica|m[oò]bil|web)\w*|\baplicatiu\w*|\baplikazio\w*|\bapps?\b'
     web: '\b(p[aá]gina|sitio|portal|p[aà]gina|lloc|p[aá]xina)s? web\b|\bweb[- ]?(orri|gune)\w*|\bwebs?\b|\bwordpress\b|\bdrupal\b|\bintranet\b|\bgeoportal\w*|\bsede electr[oó]nica\b|\bseu electr[oò]nica\b'
-    ia: '\binteligencia artificial\b|\bintel(·|\.|ŀ)?ligència artificial\b|\bintelixencia artificial\b|\badimen artifizial\w*|\baprendizaje autom[aá]tico\b|\bmachine learning\b|\bchatbots?\b|\basistente virtual\b|\bprocesamiento del lenguaje\b|\bvisi[oó]n artificial\b|\bIA generativa\b|\bLLM\w*\b|\bdeep learning\b'
+    ia: '\binteligencia artificial\b|\binte(l·l|l\.l|ŀl|ll)ig[eè]ncia artificial\b|\bintelixencia artificial\b|\badimen artifizial\w*|\baprendizaje autom[aá]tico\b|\bmachine learning\b|\bchatbots?\b|\basistente virtual\b|\bprocesamiento del lenguaje\b|\bvisi[oó]n artificial\b|\bIA generativa\b|\bLLM\w*\b|\bdeep learning\b'
     datos: '\bbig data\b|\bbusiness intelligence\b|\bcuadros? de mando\b|\banal[ií]tica (de datos|predictiva|web)\b|\bdata ?warehouse\b'
     gestion: '\bERP\b|\bCRM\b|\bSaaS\b|\bgestor(es)? de contenidos\b|\bCMS\b|\bRPA\b|\bautomatizaci[oó]n de procesos\b|\bSIG\b|\bGIS\b|\blms\b|\bmoodle\b|\be-?learning\b|\btramitaci[oó]n electr[oó]nica\b|\badministraci[oó]n electr[oó]nica\b|\bexpediente electr[oó]nico\b|\bfirma electr[oó]nica\b'
     desarrollo_sw: '\bdesarrollo de (software|aplicaci\w+|sistemas|plataforma\w*|portal\w*)\b|\bdesenvolupament (de |d.)(programari|aplicaci\w+|sistemes|plataform\w+)\b|\bprogramaci[oó]n\b|\bmantenimiento (evolutivo|correctivo|adaptativo)\b|\bciberseguridad\b|\bciberseguretat\b|\baccesibilidad web\b|\bplataforma (digital|tecnol[oó]gica|web|online|en l[ií]nea)\b|\bplataforma de gesti[oó]n\b'
