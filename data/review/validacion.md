@@ -10,6 +10,13 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: Con IVA (70.124,10 €) y valor estimado (278.178,24 €) superan 70.000 €; entra por el presupuesto sin IVA (decisión D4).
 - Aviso: Incluida con la marca «sin desarrollo directo» (revisión conjunta): es una oficina técnica de proyectos web y el pliego excluye desarrollar.
 
+## 2026/CO_SSUM/0046 — OK (18 citas)
+- Aviso: El PCAP remite fecha y hora de cierre al anuncio; salen del feed.
+- Aviso: Fórmula por bajas con suelo: si la mayor baja es inferior al 10 %, se divide por 10 %, así que nadie obtiene los 75 puntos con bajas pequeñas.
+- Aviso: La tabla del valor estimado del PCAP (p. 6) sale desordenada en el texto: se toma 44.628,09 € sin prórrogas ni modificaciones, coherente con el feed.
+- Aviso: El 1044 no trae importe con IVA: sale del PCAP (54.000,00 €).
+- Aviso: Nivel licencias: soporte de licencias de una herramienta comercial; las aplicaciones propias en CA Plex no se desarrollan en este contrato.
+
 ## 2611MS04 — OK (13 citas)
 - Aviso: El pliego fija la hora límite en 13:00:59 (las ofertas desde las 13:01:00 son extemporáneas), igual que el feed.
 - Aviso: El 1044 no trae importe con IVA: sale del quadre de característiques (26.620,00 €).

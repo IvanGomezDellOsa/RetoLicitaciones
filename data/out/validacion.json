@@ -16,6 +16,19 @@
    "citas": 26
   },
   {
+   "archivo": "data/out/extract/1044_2026-CO-SSUM-0046.json",
+   "expediente": "2026/CO_SSUM/0046",
+   "fallos": [],
+   "avisos": [
+    "El PCAP remite fecha y hora de cierre al anuncio; salen del feed.",
+    "Fórmula por bajas con suelo: si la mayor baja es inferior al 10 %, se divide por 10 %, así que nadie obtiene los 75 puntos con bajas pequeñas.",
+    "La tabla del valor estimado del PCAP (p. 6) sale desordenada en el texto: se toma 44.628,09 € sin prórrogas ni modificaciones, coherente con el feed.",
+    "El 1044 no trae importe con IVA: sale del PCAP (54.000,00 €).",
+    "Nivel licencias: soporte de licencias de una herramienta comercial; las aplicaciones propias en CA Plex no se desarrollan en este contrato."
+   ],
+   "citas": 18
+  },
+  {
    "archivo": "data/out/extract/1044_2611MS04.json",
    "expediente": "2611MS04",
    "fallos": [],
