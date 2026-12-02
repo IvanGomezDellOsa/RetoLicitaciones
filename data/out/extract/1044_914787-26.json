@@ -1,0 +1,75 @@
+{
+ "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997661",
+ "expediente": "914787/26",
+ "base": "1044",
+ "carpeta": "1044_914787-26",
+ "documentos": {
+  "PCAP": "01_PCAP_914787-26-plec-administratiu",
+  "PPT": "02_PPT_914787-26-plec-t-cnic"
+ },
+ "procedimiento_pliego": "Obert simplificat abreujat (art. 159.6 LCSP)",
+ "que_piden": {
+  "resumen": "Renovación durante 36 meses de las suscripciones de BIMcollab que usan los técnicos BIM del Àrea Metropolitana de Barcelona: 2 licencias flotantes de BIMcollab Zoom Pro (detección de colisiones e incidencias en modelos BIM) y 50 usuarios de BIMcollab Nexus Premium Plan. El adjudicatario debe ser distribuidor autorizado del fabricante.",
+  "fuentes": [
+   {"doc": "PPT", "pagina": 2, "cita": "BIMcollab Zoom Pro (2 llicències concurrents o flotants) i BIMcollab Nexus Premium Plan (50 usuaris)."},
+   {"doc": "PPT", "pagina": 1, "cita": "BIMcollab Zoom és un programari que permet manegar fitxers en format BCF (BIM Collaboration Format)."},
+   {"doc": "PCAP", "pagina": 5, "cita": "El licitador haurà de ser distribuïdor autoritzat del programari BimCollab."}
+  ]
+ },
+ "cuanto_pagan": {
+  "sin_iva": 32793.00,
+  "con_iva": 39679.53,
+  "tipo_iva": "21%",
+  "valor_estimado": 32793.00,
+  "duracion": "3 años (36 meses)",
+  "prorrogas": "No se prevé prórroga",
+  "forma_pago": "Una factura por cada una de las tres anualidades, conformada por el responsable, una vez verificado el suministro de las licencias",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 5, "cita": "El pressupost màxim de licitació és de 32.793,00 euros, sense incloure-hi l’impost sobre el valor afegit (IVA)."},
+   {"doc": "PCAP", "pagina": 6, "cita": "32.793,00 euros + 6.886,53 euros (21 % de l’IVA) = 39.679,53 euros."},
+   {"doc": "PCAP", "pagina": 6, "cita": "és de 32.793,00 euros, IVA exclòs."},
+   {"doc": "PCAP", "pagina": 7, "cita": "La durada del contracte serà de tres anys, de conformitat amb el que estableix l’art 29 de la LCSP. El contracte no preveu cap pròrroga."},
+   {"doc": "PCAP", "pagina": 17, "cita": "El pagament es realitzarà mitjançant la presentació d’una factura per a cadascuna de les tres anualitats contractades."}
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {"criterio": "Preu (únic criteri valorable mitjançant xifres)", "tipo": "formula", "puntos": 100,
+    "como_se_calcula": "Pot = (Pr − Of) / (Pr − Oe) × 100: 100 puntos a la oferta más baja, 0 a la que iguala el precio de referencia; se excluye la que lo supera",
+    "fuentes": [{"doc": "PCAP", "pagina": 7, "cita": "s’opta per un únic criteri basat en el preu"},
+                {"doc": "PCAP", "pagina": 8, "cita": "Oferta amb l’import total mínim: 100 punts."},
+                {"doc": "PCAP", "pagina": 8, "cita": "Oferta amb l’import total coincident amb l’import de referència de l’expedient: 0 punts."}]}
+  ],
+  "total": 100,
+  "formula_precio": {
+   "texto": "Pot = (Pr − Of) / (Pr − Oe) * 100. Pr = preu de referència de l’expedient; Oe = preu de l’oferta més econòmica; Of = preu de l’oferta analitzada",
+   "tipo_canonico": "lineal_presupuesto",
+   "fuentes": [{"doc": "PCAP", "pagina": 8, "origen": "imagen", "cita": "Pot = (Pr − Of) / (Pr − Oe) * 100"},
+               {"doc": "PCAP", "pagina": 8, "cita": "s’aplicarà un criteri de proporcionalitat que ve determinat per la següent fórmula i condicionats:"}]
+  },
+  "umbral_tecnico": "No procede (criterio único: precio)",
+  "anormalidad": {
+   "texto": "Art. 85 RGLCAP por remisión del PCAP (art. 149 LCSP)",
+   "tipo": "rglcap85_remision",
+   "fuentes": [{"doc": "PCAP", "pagina": 8, "cita": "possibles ofertes anormalment baixes d’acord amb els paràmetres establerts a l’art. 85 del"}]
+  }
+ },
+ "cierre": {
+  "fecha": "2026-12-09",
+  "hora": "14:00",
+  "zona": "Europe/Madrid",
+  "donde": "En la forma, plazo y lugar del anuncio de licitación del perfil del contratante del AMB en la Plataforma de Serveis de Contractació Pública (herramienta Sobre Digital)",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 8, "cita": "Les propostes s’han de presentar en la forma, el termini i el lloc indicats a l’anunci de la licitació."},
+   {"doc": "PCAP", "pagina": 3, "cita": "l’ús de l’eina de Sobre digital"},
+   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-09, EndTime 14:00:00"}
+  ]
+ },
+ "avisos": [
+  "La fórmula del precio está como imagen en el PCAP p. 8; se transcribe desde la página renderizada (la imagen tiene un trazo extra entre «Pr» y «−» en el denominador).",
+  "El PCAP remite fecha, hora y lugar al anuncio; la fecha y la hora salen del feed.",
+  "El PPT lleva en la cabecera «Exp. 914778/2026», que es otro expediente del AMB del mismo día (compra de 82 portátiles); el objeto del PPT sí es BIMcollab.",
+  "El PPT dice que el mantenimiento vigente vale hasta octubre de 2024, fecha probablemente desactualizada.",
+  "El 1044 no trae importe con IVA: sale del PCAP (39.679,53 €)."
+ ]
+}

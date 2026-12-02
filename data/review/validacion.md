@@ -10,6 +10,18 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: Con IVA (70.124,10 €) y valor estimado (278.178,24 €) superan 70.000 €; entra por el presupuesto sin IVA (decisión D4).
 - Aviso: Incluida con la marca «sin desarrollo directo» (revisión conjunta): es una oficina técnica de proyectos web y el pliego excluye desarrollar.
 
+## 2611MS04 — OK (13 citas)
+- Aviso: El pliego fija la hora límite en 13:00:59 (las ofertas desde las 13:01:00 son extemporáneas), igual que el feed.
+- Aviso: El 1044 no trae importe con IVA: sale del quadre de característiques (26.620,00 €).
+- Aviso: La cláusula 16 remite las condiciones especiales de pago al apartado J del quadre, pero el apartado de pago es el K («No»); errata de referencia.
+
+## 914787/26 — OK (17 citas)
+- Aviso: La fórmula del precio está como imagen en el PCAP p. 8; se transcribe desde la página renderizada (la imagen tiene un trazo extra entre «Pr» y «−» en el denominador).
+- Aviso: El PCAP remite fecha, hora y lugar al anuncio; la fecha y la hora salen del feed.
+- Aviso: El PPT lleva en la cabecera «Exp. 914778/2026», que es otro expediente del AMB del mismo día (compra de 82 portátiles); el objeto del PPT sí es BIMcollab.
+- Aviso: El PPT dice que el mantenimiento vigente vale hasta octubre de 2024, fecha probablemente desactualizada.
+- Aviso: El 1044 no trae importe con IVA: sale del PCAP (39.679,53 €).
+
 ## 2026-065 — OK (25 citas)
 - Aviso: Con IVA (73.144,50 €) supera 70.000 €; entra por el presupuesto sin IVA (decisión D4).
 - Aviso: Plazo: 15 días naturales desde el día siguiente a la publicación del 24/11 = 09/12/2026, coherente con el feed.
