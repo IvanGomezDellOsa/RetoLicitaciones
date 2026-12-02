@@ -28,7 +28,8 @@ POCO_TEXTO = 200  # caracteres
 FIRMA = re.compile(
     r"(c[oó]digo seguro de verificaci[oó]n|codi segur de verificaci[oó]|\bCSV\b|firmado (electr[oó]nicamente )?por|"
     r"signat (electr[oò]nicament )?per|documento firmado|document signat|verificable en|verificar (este|la) documento|"
-    r"puede verificar|pot verificar|validaci[oó]n del documento|sede electr[oó]nica.*verifica|"
+    r"puede verificar|pot verificar|autenticidad de (este|el) documento|se puede comprobar con|FIRMANTE - FECHA|CN=|Und\. reg|"
+    r"^\s*[0-9A-Z]{20,}\s*$|validaci[oó]n del documento|sede electr[oó]nica.*verifica|"
     r"^\s*p[aàá](gina|xina)\s*:?\s*\d+\s*(de|/)\s*\d+\s*$|fecha de firma|data de signatura|"
     r"[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12})", re.I)
 

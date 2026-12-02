@@ -12,7 +12,7 @@ import time
 from datetime import date
 
 # Orden de ejecución de `all`. Cada nombre es un módulo de `pipeline` con una función `run(**opts) -> dict`.
-STAGES = ["manifest", "ingest", "select", "amount", "signals", "translate", "jev", "route", "audit", "docs", "prepare"]
+STAGES = ["manifest", "ingest", "select", "amount", "signals", "translate", "jev", "route", "audit", "docs", "prepare", "validate"]
 MODULES = {"select": "selection"}  # `select` choca con el módulo estándar del mismo nombre
 
 
