@@ -1,0 +1,93 @@
+{
+ "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009401",
+ "expediente": "2026-065",
+ "base": "643",
+ "carpeta": "643_2026-065",
+ "documentos": {
+  "PCAP": "01_PCAP_2026-065-PCAP",
+  "PPT": "02_PPT_2026-065-PPT"
+ },
+ "procedimiento_pliego": "Abierto simplificado (no sujeto a regulación armonizada)",
+ "que_piden": {
+  "resumen": "Migración de la aplicación de nóminas actual (A3EQUIPO) a A3INNUVA Laboral-Nóminas en modalidad SaaS (hasta 800 trabajadores, 8 usuarios concurrentes), con los módulos de formación y WebServices. Incluye el análisis funcional, la configuración, la migración de datos y la puesta en marcha, más el mantenimiento y soporte durante el contrato, las actualizaciones y la formación de los usuarios. Exige ser Partner Gold de Wolters Kluwer.",
+  "fuentes": [
+   {"doc": "PPT", "pagina": 1, "cita": "Tal implantación conlleva el análisis funcional, la configuración y puesta en funcionamiento de A3INNUVA, incluida la migración de los datos existentes, hasta su total operatividad."},
+   {"doc": "PPT", "pagina": 1, "cita": "en la modalidad de suscripción (SaaS) para 8 usuarios concurrentes"},
+   {"doc": "PCAP", "pagina": 6, "cita": "Partner Gold de Wolters Kluwer para la solución A3INNUVA"}
+  ]
+ },
+ "cuanto_pagan": {
+  "sin_iva": 60450.00,
+  "con_iva": 73144.50,
+  "tipo_iva": "21%",
+  "valor_estimado": 60450.00,
+  "duracion": "3 años desde la formalización",
+  "prorrogas": "No se admite prórroga",
+  "forma_pago": "Factura mensual; aprobación de la conformidad en 30 días desde la entrega y pago en los 30 días siguientes a la aprobación. Precio por los precios unitarios máximos del modelo de oferta económica",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 2, "cita": "60.450,00 €"},
+   {"doc": "PCAP", "pagina": 2, "cita": "Total: 73.144,50"},
+   {"doc": "PCAP", "pagina": 3, "cita": "60.450,00 €(Contrato inicial 3 años)"},
+   {"doc": "PCAP", "pagina": 3, "cita": "Duración del contrato: Será de 3 años desde la formalización del contrato."},
+   {"doc": "PCAP", "pagina": 4, "cita": "Admisión de prórroga del contrato ☐SI ☒NO"},
+   {"doc": "PCAP", "pagina": 8, "cita": "El contratista deberá presentar la factura mensualmente en el registro de CALVIÀ 2000"},
+   {"doc": "PCAP", "pagina": 2, "cita": "Por los precios máximos unitarios indicados en modelo"}
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {"criterio": "Valoración económica", "tipo": "formula", "puntos": 80,
+    "como_se_calcula": "(OfM / OfP) × PUN, con OfM la oferta menor válida y OfP la del licitador",
+    "fuentes": [{"doc": "PCAP", "pagina": 12, "cita": "1. Valoración económica (Hasta 80 puntos)"}]},
+   {"criterio": "2.1 Conocimiento funcional de la aplicación (demostración práctica)", "tipo": "juicio_valor", "puntos": 4,
+    "como_se_calcula": "Demostración práctica grabada sobre A3INNUVA con datos ficticios; escala Excelente 100 %, Buena 75 %, Suficiente 50 %, Insuficiente 25 %, No realizada 0 %; incluye el uso de herramientas de IA para la gestión de consultas",
+    "fuentes": [{"doc": "PCAP", "pagina": 12, "cita": "2.1 Conocimiento funcional de la aplicación. Hasta 4 puntos. (20 %)"},
+                {"doc": "PCAP", "pagina": 12, "cita": "Utilización de herramientas de inteligencia artificial para la gestión de consultas."}]},
+   {"criterio": "2.2 Diagnóstico y resolución de incidencias", "tipo": "juicio_valor", "puntos": 5,
+    "como_se_calcula": "Metodología para identificar, comprobar, valorar y resolver la incidencia; misma escala",
+    "fuentes": [{"doc": "PCAP", "pagina": 13, "cita": "2.2 Diagnóstico y resolución de incidencias. Hasta 5 puntos (25 %)"}]},
+   {"criterio": "2.3 Conocimiento de la normativa laboral, fiscal y de Seguridad Social", "tipo": "juicio_valor", "puntos": 3,
+    "como_se_calcula": "Misma escala (3,00 / 2,25 / 1,50 / 0,75 / 0 puntos)",
+    "fuentes": [{"doc": "PCAP", "pagina": 13, "cita": "Hasta 3 puntos (15 %)"}]},
+   {"criterio": "2.4 Organización del soporte, priorización y escalado de incidencias", "tipo": "juicio_valor", "puntos": 5,
+    "como_se_calcula": "Misma escala",
+    "fuentes": [{"doc": "PCAP", "pagina": 13, "cita": "2.4 Organización del soporte, priorización y escalado de incidencias. Hasta 5 puntos (25 %):"}]},
+   {"criterio": "2.5 Comunicación y atención al usuario", "tipo": "juicio_valor", "puntos": 3,
+    "como_se_calcula": "Misma escala",
+    "fuentes": [{"doc": "PCAP", "pagina": 14, "cita": "2.5. Comunicación y atención al usuario. Hasta 3 puntos (15 %)"}]}
+  ],
+  "total": 100,
+  "formula_precio": {
+   "texto": "(OfM / OfP) x PUN. OfM: Importe de la Oferta MENOR valida. OfP: Importe de la Oferta del Licitante.",
+   "tipo_canonico": "proporcional_inversa",
+   "fuentes": [{"doc": "PCAP", "pagina": 12, "cita": "(OfM / OfP) x PUN"},
+               {"doc": "PCAP", "pagina": 12, "cita": "OfM: Importe de la Oferta MENOR valida"}]
+  },
+  "umbral_tecnico": "No consta en el pliego",
+  "anormalidad": {
+   "texto": "«Los indicados reglamentariamente»: remisión genérica a los parámetros reglamentarios (art. 85 RGLCAP)",
+   "tipo": "rglcap85_remision",
+   "fuentes": [{"doc": "PCAP", "pagina": 7, "cita": "PARÁMETROS OBJETIVOS PARA IDENTIFICAR OFERTAS ANORMALMENTE BAJAS (art. 149"},
+               {"doc": "PCAP", "pagina": 7, "cita": "Los indicados reglamentariamente"}]
+  }
+ },
+ "cierre": {
+  "fecha": "2026-12-09",
+  "hora": "23:59",
+  "zona": "Europe/Madrid",
+  "donde": "Licitación electrónica en la Plataforma de Contratación del Sector Público",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 6, "cita": "Si NO están sujetos a regulación armonizada, 15 días naturales a contar desde el día siguiente en que aparezca publicado en el perfil del contratante"},
+   {"doc": "PCAP", "pagina": 7, "cita": "Hora límite: 23:59 h"},
+   {"doc": "PCAP", "pagina": 6, "cita": "☒Licitación electrónica"},
+   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-09, EndTime 23:59:00"}
+  ]
+ },
+ "avisos": [
+  "Con IVA (73.144,50 €) supera 70.000 €; entra por el presupuesto sin IVA (decisión D4).",
+  "Plazo: 15 días naturales desde el día siguiente a la publicación del 24/11 = 09/12/2026, coherente con el feed.",
+  "Abierto simplificado con 20 % de juicio de valor (≤ 25 %).",
+  "Hora de cierre peninsular: el feed y el PCAP dan 23:59 sin indicar hora local de Baleares (misma zona que la península).",
+  "Nivel núcleo: el PPT pide implantar el SaaS (análisis funcional, configuración y migración), no solo la suscripción."
+ ]
+}

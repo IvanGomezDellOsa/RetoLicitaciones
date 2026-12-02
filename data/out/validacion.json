@@ -16,6 +16,19 @@
    "citas": 26
   },
   {
+   "archivo": "data/out/extract/643_2026-065.json",
+   "expediente": "2026-065",
+   "fallos": [],
+   "avisos": [
+    "Con IVA (73.144,50 €) supera 70.000 €; entra por el presupuesto sin IVA (decisión D4).",
+    "Plazo: 15 días naturales desde el día siguiente a la publicación del 24/11 = 09/12/2026, coherente con el feed.",
+    "Abierto simplificado con 20 % de juicio de valor (≤ 25 %).",
+    "Hora de cierre peninsular: el feed y el PCAP dan 23:59 sin indicar hora local de Baleares (misma zona que la península).",
+    "Nivel núcleo: el PPT pide implantar el SaaS (análisis funcional, configuración y migración), no solo la suscripción."
+   ],
+   "citas": 25
+  },
+  {
    "archivo": "data/out/extract/643_2026000129-SERV-HAC.json",
    "expediente": "2026000129/SERV/HAC",
    "fallos": [],
@@ -53,6 +66,19 @@
     "ProcedureCode 14 en el feed: el anexo dice «abierto simplificado con valor estimado inferior a 60.000 €»."
    ],
    "citas": 17
+  },
+  {
+   "archivo": "data/out/extract/643_300-2026-00590.json",
+   "expediente": "300/2026/00590",
+   "fallos": [],
+   "avisos": [
+    "La fórmula del precio está como imagen en el PCAP p. 41; se transcribe desde la página renderizada.",
+    "El pliego remite fecha y hora de cierre al anuncio; salen del feed.",
+    "Inicio previsto del contrato el 01/12/2026, a pocos días de la publicación y antes del cierre de ofertas.",
+    "El criterio 2.1 se llama «plazo de resolución» pero puntúa tiempos de respuesta.",
+    "Nivel núcleo: plataforma web en SaaS personalizada y mantenida, aunque el contrato se tramita como arrendamiento de suministro con licencias de ebooks."
+   ],
+   "citas": 26
   },
   {
    "archivo": "data/out/extract/643_310-26.json",

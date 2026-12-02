@@ -10,6 +10,13 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: Con IVA (70.124,10 €) y valor estimado (278.178,24 €) superan 70.000 €; entra por el presupuesto sin IVA (decisión D4).
 - Aviso: Incluida con la marca «sin desarrollo directo» (revisión conjunta): es una oficina técnica de proyectos web y el pliego excluye desarrollar.
 
+## 2026-065 — OK (25 citas)
+- Aviso: Con IVA (73.144,50 €) supera 70.000 €; entra por el presupuesto sin IVA (decisión D4).
+- Aviso: Plazo: 15 días naturales desde el día siguiente a la publicación del 24/11 = 09/12/2026, coherente con el feed.
+- Aviso: Abierto simplificado con 20 % de juicio de valor (≤ 25 %).
+- Aviso: Hora de cierre peninsular: el feed y el PCAP dan 23:59 sin indicar hora local de Baleares (misma zona que la península).
+- Aviso: Nivel núcleo: el PPT pide implantar el SaaS (análisis funcional, configuración y migración), no solo la suscripción.
+
 ## 2026000129/SERV/HAC — OK (19 citas)
 - Aviso: Incoherencia interna del importe con IVA: el texto dice 30.942,00 € y la tabla 30.492,00 € (PCAP p. 4); 25.200 × 1,21 = 30.492, que coincide con el feed. Se toma 30.492,00 €.
 - Aviso: La fórmula del precio define Ofx y Ofi como porcentajes de baja: tal como está escrita (Ofx/Ofi), la oferta con menor baja obtendría más puntos que la de mayor baja. Se transcribe sin corregir (guía §6.5).
@@ -30,6 +37,13 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: La entrega prevista (11/11/2026) es anterior a la publicación; el anexo prevé la fecha de formalización si es posterior.
 - Aviso: La anualidad 2027 se presupuesta con IVA no deducible del 9 % (25.129,83 €), distinto del IVA del 21 % del presupuesto base (25.528,58 €).
 - Aviso: ProcedureCode 14 en el feed: el anexo dice «abierto simplificado con valor estimado inferior a 60.000 €».
+
+## 300/2026/00590 — OK (26 citas)
+- Aviso: La fórmula del precio está como imagen en el PCAP p. 41; se transcribe desde la página renderizada.
+- Aviso: El pliego remite fecha y hora de cierre al anuncio; salen del feed.
+- Aviso: Inicio previsto del contrato el 01/12/2026, a pocos días de la publicación y antes del cierre de ofertas.
+- Aviso: El criterio 2.1 se llama «plazo de resolución» pero puntúa tiempos de respuesta.
+- Aviso: Nivel núcleo: plataforma web en SaaS personalizada y mantenida, aunque el contrato se tramita como arrendamiento de suministro con licencias de ebooks.
 
 ## 310/26 — OK (21 citas)
 - Aviso: Los datos concretos están en el cuadro de características (documento adicional), no en el PCAP, que es un modelo.
