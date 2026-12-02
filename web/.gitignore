@@ -1,0 +1,7 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+# Copiados desde data/out en cada build (scripts/sync-data.mjs)
+data/
+public/descargas/
