@@ -35,6 +35,14 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: El 1044 no trae importe con IVA: sale del PCAP (34.099,93 €).
 - Aviso: El valor estimado (33.818,11 €) suma al presupuesto el 20 % de posibles modificaciones.
 
+## PcPG/2026/829652 — OK (20 citas)
+- Aviso: Importe mal etiquetado en el feed: el 1044 da 29.040 € como sin IVA, pero el PCAP fija 24.000 € sin IVA + 5.040 € de IVA = 29.040 € con IVA (guía §6.4). Manda el PCAP.
+- Aviso: Pliegos bajados a mano de contratosdegalicia.gal (reCAPTCHA v3), versión en castellano con marca de agua «TRADUCIDO»; el original es en gallego.
+- Aviso: La fórmula del precio es una imagen (PCAP p. 6) y se transcribe desde la página renderizada.
+- Aviso: El PCAP fija la hora (14:00) y remite la fecha a la publicación oficial; la fecha 11/12/2026 sale del feed.
+- Aviso: El producto incluye IA (transcripción y generación de informes con IA), pero el contrato es la renovación de suscripciones de software comercial: nivel licencias.
+- Aviso: sin IVA del pliego 24000.0 ≠ feed 29040.0: manda el pliego
+
 ## 2026-065 — OK (25 citas)
 - Aviso: Con IVA (73.144,50 €) supera 70.000 €; entra por el presupuesto sin IVA (decisión D4).
 - Aviso: Plazo: 15 días naturales desde el día siguiente a la publicación del 24/11 = 09/12/2026, coherente con el feed.

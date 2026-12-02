@@ -65,6 +65,20 @@
    "citas": 20
   },
   {
+   "archivo": "data/out/extract/1044_PcPG-2026-829652.json",
+   "expediente": "PcPG/2026/829652",
+   "fallos": [],
+   "avisos": [
+    "Importe mal etiquetado en el feed: el 1044 da 29.040 € como sin IVA, pero el PCAP fija 24.000 € sin IVA + 5.040 € de IVA = 29.040 € con IVA (guía §6.4). Manda el PCAP.",
+    "Pliegos bajados a mano de contratosdegalicia.gal (reCAPTCHA v3), versión en castellano con marca de agua «TRADUCIDO»; el original es en gallego.",
+    "La fórmula del precio es una imagen (PCAP p. 6) y se transcribe desde la página renderizada.",
+    "El PCAP fija la hora (14:00) y remite la fecha a la publicación oficial; la fecha 11/12/2026 sale del feed.",
+    "El producto incluye IA (transcripción y generación de informes con IA), pero el contrato es la renovación de suscripciones de software comercial: nivel licencias.",
+    "sin IVA del pliego 24000.0 ≠ feed 29040.0: manda el pliego"
+   ],
+   "citas": 20
+  },
+  {
    "archivo": "data/out/extract/643_2026-065.json",
    "expediente": "2026-065",
    "fallos": [],
