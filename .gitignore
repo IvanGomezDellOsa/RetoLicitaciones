@@ -1,0 +1,28 @@
+# Datos crudos pesados (~2,6 GB): ZIP/atom de PLACSP, PDF de pliegos, OpenPLACSP
+data/raw/
+
+# Secretos y entornos locales
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.vercel/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
