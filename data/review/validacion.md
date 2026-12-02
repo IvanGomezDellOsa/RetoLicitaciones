@@ -22,6 +22,12 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: El PPT dice que el mantenimiento vigente vale hasta octubre de 2024, fecha probablemente desactualizada.
 - Aviso: El 1044 no trae importe con IVA: sale del PCAP (39.679,53 €).
 
+## CONMIX-0310/2026 — OK (20 citas)
+- Aviso: Es la única licitación del día con IA explícita (clasificación documental con IA y chatbot con IA generativa).
+- Aviso: El pliego da el plazo como regla (10 días hábiles desde el día siguiente a la publicación); fecha y hora salen del feed.
+- Aviso: El 1044 no trae importe con IVA: sale del PCAP (34.099,93 €).
+- Aviso: El valor estimado (33.818,11 €) suma al presupuesto el 20 % de posibles modificaciones.
+
 ## 2026-065 — OK (25 citas)
 - Aviso: Con IVA (73.144,50 €) supera 70.000 €; entra por el presupuesto sin IVA (decisión D4).
 - Aviso: Plazo: 15 días naturales desde el día siguiente a la publicación del 24/11 = 09/12/2026, coherente con el feed.

@@ -40,6 +40,18 @@
    "citas": 17
   },
   {
+   "archivo": "data/out/extract/1044_CONMIX-0310-2026.json",
+   "expediente": "CONMIX-0310/2026",
+   "fallos": [],
+   "avisos": [
+    "Es la única licitación del día con IA explícita (clasificación documental con IA y chatbot con IA generativa).",
+    "El pliego da el plazo como regla (10 días hábiles desde el día siguiente a la publicación); fecha y hora salen del feed.",
+    "El 1044 no trae importe con IVA: sale del PCAP (34.099,93 €).",
+    "El valor estimado (33.818,11 €) suma al presupuesto el 20 % de posibles modificaciones."
+   ],
+   "citas": 20
+  },
+  {
    "archivo": "data/out/extract/643_2026-065.json",
    "expediente": "2026-065",
    "fallos": [],

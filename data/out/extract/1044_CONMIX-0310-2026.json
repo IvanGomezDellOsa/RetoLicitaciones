@@ -1,0 +1,82 @@
+{
+ "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997668",
+ "expediente": "CONMIX-0310/2026",
+ "base": "1044",
+ "carpeta": "1044_CONMIX-0310-2026",
+ "documentos": {
+  "PCAP": "01_PCAP_PCAP-dilignciat",
+  "PPT": "02_PPT_Plec-prescripcions-t-cniques-dilig",
+  "Anunci": "04_Adicional_Anunci-de-licitaci"
+ },
+ "procedimiento_pliego": "Obert simplificat sumari (art. 159.6 LCSP), un único criterio de adjudicación automático",
+ "que_piden": {
+  "resumen": "Contrato mixto para el área de Recursos Humanos del Ayuntamiento: (1) un sistema en la nube que digitaliza y clasifica automáticamente con IA los documentos del archivo en papel de RRHH, con funcionamiento y soporte durante un año mientras el personal termina la digitalización; y (2) un asistente virtual o chatbot web integrado en el espacio laboral de la intranet que responde consultas sobre normativa, instrucciones y convenio laboral a partir de la documentación cargada, con IA generativa. 6 meses de implantación y 1 año de soporte y mantenimiento en la nube; exige certificación ENS de categoría media.",
+  "fuentes": [
+   {"doc": "Anunci", "pagina": 2, "cita": "Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA"},
+   {"doc": "Anunci", "pagina": 2, "cita": "Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal"},
+   {"doc": "Anunci", "pagina": 2, "cita": "usant IA Generativa."},
+   {"doc": "Anunci", "pagina": 4, "cita": "Esquema Nacional de Seguretat en la seva categoria mitja."}
+  ]
+ },
+ "cuanto_pagan": {
+  "sin_iva": 28181.76,
+  "con_iva": 34099.93,
+  "tipo_iva": "21%",
+  "valor_estimado": 33818.11,
+  "duracion": "1 año y 6 meses desde el día siguiente a la formalización: 6 meses de suministro e implantación y 1 año de soporte y mantenimiento con el servicio en la nube",
+  "prorrogas": "No consta en el pliego (el valor estimado suma solo un 20 % de posibles modificaciones)",
+  "forma_pago": "Contra factura electrónica en los plazos del art. 198 LCSP. Desglose con IVA: 22.746,19 € el sistema de digitalización, 4.549,24 € el chatbot y 6.804,51 € el año de soporte en la nube",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 5, "cita": "28.181,76€ 5.636,35€"},
+   {"doc": "PCAP", "pagina": 5, "cita": "El pressupost base de licitació total és de 34.099,93€, IVA inclòs"},
+   {"doc": "PCAP", "pagina": 5, "cita": "el valor estimat del contracte és de 33.818,11 euros"},
+   {"doc": "PCAP", "pagina": 9, "cita": "La durada del contracte és d’un any i sis mesos, a comptar des de l’endemà de la formalització del contracte administratiu (acceptació de l’adjudicació)."},
+   {"doc": "PCAP", "pagina": 9, "cita": "El termini de lliurament serà de 6 mesos pel subministrament dels sistemes objecte del contracte i 1 any posterior de suport i manteniment amb el servei al núvol."},
+   {"doc": "PCAP", "pagina": 40, "cita": "El pagament a l’empresa contractista s’efectuarà contra presentació de factura expedida d’acord amb la normativa vigent sobre factura electrònica"}
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {"criterio": "1. Precio del sistema de digitalización y clasificación automática (máx. 18.798,50 € sin IVA)", "tipo": "formula", "puntos": 67,
+    "como_se_calcula": "Pi = Pmax × (IMax − Ov) / (IMax − Om), con IMax el precio máximo de la partida",
+    "fuentes": [{"doc": "PCAP", "pagina": 13, "cita": "fins a 67 punts"}]},
+   {"criterio": "2. Precio del asistente virtual o chatbot (máx. 3.759,70 € sin IVA)", "tipo": "formula", "puntos": 13,
+    "como_se_calcula": "Misma fórmula",
+    "fuentes": [{"doc": "PCAP", "pagina": 13, "cita": "fins a 13 punts"}]},
+   {"criterio": "3. Precio del soporte, mantenimiento y servicio en la nube (máx. 5.623,56 € sin IVA)", "tipo": "formula", "puntos": 20,
+    "como_se_calcula": "Misma fórmula",
+    "fuentes": [{"doc": "PCAP", "pagina": 13, "cita": "IVA) fins a 20 punts"}]}
+  ],
+  "total": 100,
+  "formula_precio": {
+   "texto": "Pi = Pmax * (IMax – Ov ) / (IMax – Om). Pmax = puntuació màxima del criteri; Pi = puntuació obtinguda per cada licitador; Om = import total més baix ofert pels licitadors (IVA exclòs); Ov = import total del licitador que es valora (IVA exclòs); IMax = imports màxim de licitació (IVA exclòs). Arrodoniment a dos decimals",
+   "tipo_canonico": "lineal_presupuesto",
+   "fuentes": [{"doc": "PCAP", "pagina": 13, "cita": "Pi = Pmax * (IMax – Ov ) / (IMax – Om)"},
+               {"doc": "PCAP", "pagina": 13, "cita": "IMax = Imports màxim de licitació (IVA exclòs)"}]
+  },
+  "umbral_tecnico": "No procede (sin juicio de valor); la documentación técnica es de cumplimiento obligatorio y su falta es causa de exclusión",
+  "anormalidad": {
+   "texto": "Sobre el precio global: un licitador, más de 25 puntos porcentuales por debajo del PBL; dos, más de 20 por debajo de la otra; tres, más de 10 por debajo de la media (excluida la más alta si la supera en más de 10); cuatro o más, más de 10 por debajo de la media, recalculada sin las que la superen en más de 10 y, si quedan menos de tres, con las tres más bajas. Reproduce los supuestos del art. 85 RGLCAP",
+   "tipo": "media",
+   "fuentes": [{"doc": "PCAP", "pagina": 15, "cita": "Quan concorrent un sol licitador, sigui inferior al pressupost base de licitació en més de 25 unitats percentuals."},
+               {"doc": "PCAP", "pagina": 15, "cita": "Quan concorrin quatre o més licitadors, les que siguin inferiors en més de 10 unitats percentuals a la mitja aritmètica de les ofertes presentades."}]
+  }
+ },
+ "cierre": {
+  "fecha": "2026-12-09",
+  "hora": "23:59",
+  "zona": "Europe/Madrid",
+  "donde": "Solo electrónicamente, con la herramienta de presentación telemática de ofertas del perfil del contratante del Ayuntamiento de Reus en la Plataforma de Serveis de Contractació Pública",
+  "fuentes": [
+   {"doc": "Anunci", "pagina": 8, "cita": "Data límit de presentació d'ofertes: 10 dies hàbils a comptar des de l’endemà de la publicació de l’anunci de licitació al perfil del contractant."},
+   {"doc": "PCAP", "pagina": 9, "cita": "La presentació de les ofertes serà mitjançant l’eina denominada «presentació telemàtica d’ofertes» disponible al Perfil del Contractant de l’Ajuntament de Reus."},
+   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-09, EndTime 23:59:00"}
+  ]
+ },
+ "avisos": [
+  "Es la única licitación del día con IA explícita (clasificación documental con IA y chatbot con IA generativa).",
+  "El pliego da el plazo como regla (10 días hábiles desde el día siguiente a la publicación); fecha y hora salen del feed.",
+  "El 1044 no trae importe con IVA: sale del PCAP (34.099,93 €).",
+  "El valor estimado (33.818,11 €) suma al presupuesto el 20 % de posibles modificaciones."
+ ]
+}
