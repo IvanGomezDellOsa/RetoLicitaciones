@@ -97,13 +97,14 @@ Ordenados por impacto en el resultado que se evalúa («comprobaremos contra la 
 
 **U. Reproducibilidad de la extracción.** La extracción de los 4 bloques se hace en la sesión, no es código re-ejecutable. Se compensa versionando cada `extract/<id>.json`, los hashes de los PDF y un validador re-ejecutable, y se dice así en el README.
 
-## 4. Decisiones pendientes
+## 4. Decisiones tomadas
 
-- **D2. Jev:** ¿segunda opinión, clasificador principal o se quita? (recomiendo segunda opinión o quitarlo; punto O).
-- **D3. Alcance temático:** ¿lista principal = núcleo + licencias, con TIC adyacente en zona gris? (punto E).
-- **D4. Umbral:** PBL sin IVA < 70.000 € como criterio, con IVA y valor estimado como zona gris.
+- **D1. Dónde corre:** en la máquina local, donde están los datos y la clave de la API.
+- **D2. Clasificación híbrida con TypeSafe Jev.** Jev clasifica todos los expedientes del universo (< 70.000 € o sin importe). Lo claro entra o sale automáticamente; solo la banda indeterminada, los desacuerdos fuertes con las señales de reglas y la TIC adyacente pasan a revisión humana. Umbrales en configuración, scores crudos guardados. Objetivo de diseño: que la banda gris se achique con más datos y ajuste hasta ser casi autónoma. Esto sustituye la revisión exhaustiva a mano del punto A (que queda descartada por no escalar) y la recomendación del punto O.
+- **D3. Alcance:** lista principal = núcleo + licencias. Lo dudoso y la TIC adyacente se revisan juntos y van a la lista o a una solapa «Zona gris / Tecnología general».
+- **D4. Umbral:** presupuesto base sin IVA < 70.000 €. El enunciado del reto dice solo «importe inferior a 70.000 €» (el IVA solo aparece en el bloque «Cuánto pagan: importe sin y con IVA»), así que el criterio se declara en la UI y en la documentación. Los que cruzan por IVA o valor estimado, o vienen sin importe, quedan marcados y con filtros propios.
 
-(D1, dónde corre el pipeline, ya está decidida: en la máquina local.)
+**Principio de diseño:** la solución es conceptual y escalable, no un ajuste para el 24/11. La fecha es un parámetro, las reglas viven en configuración y cada decisión deja rastro para poder ajustarla con datos. El formulario del reto pide además responder «¿Cómo lo dejarías funcionando solo cada día y cómo meterías también las plataformas autonómicas (o lo convertirías en un SaaS)?»: el diseño tiene que poder contestarlo con lo construido.
 
 ## 5. Plan paso a paso
 
@@ -115,7 +116,7 @@ Cada paso termina con algo verificable. Nada de diseño web hasta tener datos va
 | 1 | **Ingesta y normalización** de 643 + 1044 con parser XML en streaming; modelo por `entry/id` con historia completa de `DOC_CN` por medio, versión vigente, importes, CPV, lotes, documentos, órgano, comunidad por NUTS y bajas | Intermedio + conteos por archivo |
 | 2 | **Fecha canónica y deduplicación** | Tests: 413 / 153 / 566 y las cifras de §1; diferencias con la guía explicadas (`CUCDCV-2026-19`) |
 | 3 | **Importe** (umbral, IVA, valor estimado, lotes, ausentes, exentos) | 272 + 8 y lista de frontera |
-| 4 | **Selección temática:** prefiltro ampliado para medir; **revisión exhaustiva de los 280** con nivel y motivo; Jev según D2 | `clasificacion.json`; ninguna de las 17 desaparece sin motivo |
+| 4 | **Selección temática híbrida:** señales de reglas (CPV, léxico) + traducción + Jev sobre los 280; enrutamiento automático por umbrales y cola de revisión para la banda gris | `clasificacion.json` con scores y motivo; ninguna de las 17 desaparece sin motivo |
 | 5 | **Auditoría de fechas:** 13 andaluces contra su ficha / ZIP de octubre; 4 casos DOUE/perfil; 4 republicadas tras baja | Sección de auditoría |
 | 6 | **Descarga de pliegos** de las candidatas (UA por host, `&amp;` decodificado, `DocumentHash`, magic bytes); Galicia desde los PDF locales; lo que no baje desde la máquina local, lista para descarga manual con VPN | `docs_manifest.json` |
 | 7 | **Preparación de texto:** texto por página, limpieza de bandas de firma, secciones, PNG de páginas de baremo y huecos (PyMuPDF) | Carpeta por documento |
