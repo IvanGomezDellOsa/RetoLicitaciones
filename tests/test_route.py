@@ -35,3 +35,13 @@ def test_no_tic_se_excluye_salvo_cpv_nucleo():
 def test_tic_adyacente_y_banda_indeterminada_van_a_revision():
     assert route.decidir(s(adj=0.8, no=0.2), SIN_SENAL, U)[3] == ["tic_adyacente"]
     assert route.decidir(s(core=0.4, adj=0.3, no=0.3), SIN_SENAL, U)[3] == ["indeterminada"]
+
+
+def test_tecnologia_general_automatica_solo_si_no_hay_rastro_de_software():
+    assert route.decidir(s(adj=0.97, core=0.01, lic=0.01), SIN_SENAL, U)[0] == "TECNOLOGIA_GENERAL"
+    assert route.decidir(s(adj=0.89, lic=0.11), SIN_SENAL, U)[0] == "REVISION"   # Menorca: hardware + licencia
+
+
+def test_decisiones_de_revision_son_validas():
+    decisiones = route.cargar_decisiones()
+    assert decisiones and all(d["decision"] in route.DECISIONES_VALIDAS for d in decisiones.values())

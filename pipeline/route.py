@@ -1,13 +1,17 @@
 """Etapa `route`: decisión por expediente combinando las probabilidades de Jev con las señales de reglas.
 
-Decisiones: INCLUIR (nivel núcleo o licencias), EXCLUIR o REVISION (cola humana). Los umbrales viven en
-config/rules.yaml (`enrutamiento`); el motivo legible y los scores crudos quedan en la salida para poder
-ajustar los umbrales con datos (decisión D2).
+Decisiones: INCLUIR (nivel núcleo o licencias), TECNOLOGIA_GENERAL (TIC sin software principal: hardware,
+telecomunicaciones, redes y su mantenimiento; solapa aparte), EXCLUIR, REVISION (cola humana) y PENDIENTE_PLIEGO
+(se decide al leer el pliego). Los umbrales viven en config/rules.yaml (`enrutamiento`). Las decisiones de la
+revisión humana están en data/review/decisiones_revision.yaml y se aplican por encima de Jev, con origen
+`revision_humana` y la decisión automática conservada al lado.
 """
 from __future__ import annotations
 
 from collections import Counter
 from datetime import date
+
+import yaml
 
 from . import rules
 from .amount import universo_path
@@ -18,7 +22,10 @@ from .translate import traducciones_path
 
 CLASIFICACION = OUT / "clasificacion.json"
 ZONA_GRIS = REVIEW / "zona_gris.md"
+DECISIONES = REVIEW / "decisiones_revision.yaml"
 INCLUIR, EXCLUIR, REVISION = "INCLUIR", "EXCLUIR", "REVISION"
+TECNOLOGIA_GENERAL, PENDIENTE_PLIEGO = "TECNOLOGIA_GENERAL", "PENDIENTE_PLIEGO"
+DECISIONES_VALIDAS = {INCLUIR, EXCLUIR, REVISION, TECNOLOGIA_GENERAL, PENDIENTE_PLIEGO}
 
 # Referencia de revisión manual de la guía §8.3 (no es verdad absoluta; sirve para que nada desaparezca sin motivo).
 GUIA_17 = ["S-04790-2026", "LIC_000014/2026", "26/ANT/59252", "310/26", "2026000129/SERV/HAC", "300/2026/00590",
@@ -52,6 +59,9 @@ def decidir(s: dict, senal: dict, u: dict) -> tuple[str, str | None, str, list[s
         if senal["fuerza"] == "ninguna":
             marcas.append("inclusion_sin_senal")
         return INCLUIR, nivel, f"Jev: P(software)={p_tech:.2f} (núcleo {s['core_software']:.2f}, licencias {s['software_license']:.2f})", marcas
+    if s["ict_adjacent"] >= u["tecnologia_general_p_ict_adjacent"] and p_tech < u["tecnologia_general_max_p_tech"]:
+        return TECNOLOGIA_GENERAL, None, (f"Tecnología general sin software (hardware, telecomunicaciones, redes o su "
+                                          f"mantenimiento): P(TIC adyacente)={s['ict_adjacent']:.2f}, P(software)={p_tech:.2f}"), []
     if s["not_ict"] >= u["excluir_p_not_ict"]:
         if senal["cpv_nucleo"]:
             return REVISION, None, (f"Desacuerdo reglas/Jev: Jev P(no TIC)={s['not_ict']:.2f} pero CPV núcleo "
@@ -64,17 +74,28 @@ def decidir(s: dict, senal: dict, u: dict) -> tuple[str, str | None, str, list[s
                             f"P(no TIC)={s['not_ict']:.2f}"), ["indeterminada"]
 
 
+def cargar_decisiones() -> dict[str, dict]:
+    if not DECISIONES.exists():
+        return {}
+    rows = yaml.safe_load(DECISIONES.read_text(encoding="utf-8")) or []
+    for r in rows:
+        if r["decision"] not in DECISIONES_VALIDAS:
+            raise ValueError(f"decisión no válida en {rel(DECISIONES)}: {r}")
+    return {r["id"]: r for r in rows}
+
+
 def _eur(v: float | None) -> str:
     return "—" if v is None else f"{v:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
 def zona_gris_md(fecha: date, filas: list[dict]) -> str:
-    rev = [f for f in filas if f["decision"] == REVISION]
-    lines = [f"# Zona gris: expedientes del {fecha.isoformat()} que van a revisión humana", "",
+    rev = [f for f in filas if f["decision_automatica"]["decision"] == REVISION]
+    lines = [f"# Zona gris: expedientes del {fecha.isoformat()} que el enrutamiento automático manda a revisión humana", "",
              f"{len(rev)} de {len(filas)} expedientes del universo. Generado por `pipeline route`; los umbrales están en "
-             "`config/rules.yaml`.", "",
-             "| Base | Expediente | Órgano | Título original / traducción | CPV | Sin IVA | Núcleo | Licencia | TIC ady. | No TIC | IA | Web | Mixto | Motivo |",
-             "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+             "`config/rules.yaml` y las decisiones de la revisión en `data/review/decisiones_revision.yaml` "
+             "(columna «Decisión final»).", "",
+             "| Base | Expediente | Órgano | Título original / traducción | CPV | Sin IVA | Núcleo | Licencia | TIC ady. | No TIC | IA | Web | Mixto | Motivo automático | Decisión final |",
+             "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for f in sorted(rev, key=lambda x: -(x["jev"]["core_software"] + x["jev"]["software_license"])):
         j = f["jev"]
         cell = lambda t: (t or "").replace("|", "/").replace("\n", " ")
@@ -82,7 +103,8 @@ def zona_gris_md(fecha: date, filas: list[dict]) -> str:
             f"| {f['base']} | {cell(f['expediente'])} | {cell(f['organo'])[:60]} | {cell(f['titulo'])[:140]} <br> *{cell(f['titulo_en'])[:140]}* "
             f"| {' '.join(f['cpv'][:4])} | {_eur(f['importes']['sin_iva'])} | {j['core_software']:.2f} | {j['software_license']:.2f} "
             f"| {j['ict_adjacent']:.2f} | {j['not_ict']:.2f} | {j['involves_ai']:.2f} | {j['involves_web']:.2f} "
-            f"| {j['mixed_hardware_software']:.2f} | {cell(f['motivo'])} |")
+            f"| {j['mixed_hardware_software']:.2f} | {cell(f['decision_automatica']['motivo'])} "
+            f"| {f['decision']}{' / ' + f['nivel'] if f['nivel'] else ''}: {cell(f['motivo'])} |")
     return "\n".join(lines) + "\n"
 
 
@@ -94,6 +116,7 @@ def run(fecha: date, **_: object) -> dict:
     if not jev_path(fecha).exists():
         return {"omitida": "falta la salida de la etapa jev"}
     jev = read_json(jev_path(fecha))
+    manuales = cargar_decisiones()
     filas = []
     for e in universo:
         a, r = e["actual"], jev["resultados"].get(e["id"], {})
@@ -102,6 +125,12 @@ def run(fecha: date, **_: object) -> dict:
         else:
             s = scores(r["respuesta"])
             decision, nivel, motivo, marcas = decidir(s, senales[e["id"]], u)
+        automatica = {"decision": decision, "nivel": nivel, "motivo": motivo}
+        origen = "automatica"
+        if (m := manuales.get(e["id"])) is not None:
+            decision, nivel, origen = m["decision"], m.get("nivel"), "revision_humana"
+            motivo = f"{m['motivo']} ({m['autor']}, {m['fecha']})"
+            marcas = marcas + m.get("marcas", [])
         filas.append({
             "id": e["id"], "base": e["base"], "expediente": a["expediente"], "organo": a["organo"]["nombre"],
             "comunidad": a["comunidad"], "titulo": a["titulo"], "titulo_en": traducciones[e["id"]]["title_en"],
@@ -109,7 +138,8 @@ def run(fecha: date, **_: object) -> dict:
             "importes": a["importes"], "estado_importe": e["importe"]["estado"], "banderas_importe": e["importe"]["banderas"],
             "procedimiento": a["procedimiento"], "cierre": a["cierre"], "link": a["link"],
             "senales": senales[e["id"]], "jev": s, "jev_modelo": r.get("respuesta", {}).get("model"),
-            "decision": decision, "nivel": nivel, "motivo": motivo, "marcas": marcas,
+            "decision": decision, "nivel": nivel, "motivo": motivo, "marcas": marcas, "origen": origen,
+            "decision_automatica": automatica,
         })
 
     by_exp = {f["expediente"]: f for f in filas}
@@ -124,7 +154,11 @@ def run(fecha: date, **_: object) -> dict:
         "decisiones": dict(decisiones),
         "niveles_incluidos": dict(Counter(f["nivel"] for f in filas if f["decision"] == INCLUIR)),
         "marcas": dict(Counter(m for f in filas for m in f["marcas"])),
-        "tasa_automatizacion": round((decisiones[INCLUIR] + decisiones[EXCLUIR]) / len(filas), 3),
+        "origen": dict(Counter(f["origen"] for f in filas)),
+        "decisiones_automaticas": dict(Counter(f["decision_automatica"]["decision"] for f in filas)),
+        "tasa_automatizacion": round(sum(f["decision_automatica"]["decision"] not in (REVISION, PENDIENTE_PLIEGO)
+                                         for f in filas) / len(filas), 3),
+        "cola_revision_humana": sum(f["decision_automatica"]["decision"] == REVISION for f in filas),
         "coste_jev_usd": jev["resumen"]["coste_estimado_usd_total"],
         "umbrales": u,
     }

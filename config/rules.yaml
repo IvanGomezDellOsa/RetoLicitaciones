@@ -93,7 +93,13 @@ jev:
   reintentos: 5
   coste_usd_por_mtok_input: 0.042
 
+# Criterio de alcance: el reto pide «desarrollo web, software e inteligencia artificial». Hardware,
+# telecomunicaciones, redes y su mantenimiento no entran en la lista principal: van a TECNOLOGIA_GENERAL (solapa
+# aparte). Un expediente mixto entra solo si el pliego muestra que el software es la parte principal; si no,
+# TECNOLOGIA_GENERAL con motivo «mixto con predominio de hardware» (se decide en la revisión, no aquí).
 enrutamiento:
+  tecnologia_general_p_ict_adjacent: 0.95   # automático: TIC adyacente casi segura...
+  tecnologia_general_max_p_tech: 0.05       # ...y sin rastro de software
   incluir_p_tech: 0.70        # P(core_software) + P(software_license)
   excluir_p_not_ict: 0.70
   revisar_p_ict_adjacent: 0.50

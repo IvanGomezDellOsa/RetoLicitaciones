@@ -1,0 +1,91 @@
+# Decisiones de la revisión humana sobre la cola de REVISION del enrutamiento automático.
+# `pipeline route` las aplica por encima de Jev (origen: revision_humana) y conserva la decisión automática.
+# Decisiones: INCLUIR (nivel nucleo | licencias), TECNOLOGIA_GENERAL, EXCLUIR, PENDIENTE_PLIEGO.
+# Criterio de hardware (config/rules.yaml): hardware, telecomunicaciones, redes y su mantenimiento van a
+# TECNOLOGIA_GENERAL; un mixto entra solo si el pliego muestra que el software es la parte principal.
+
+- id: https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997736
+  expediente: 006_26001719
+  decision: INCLUIR
+  nivel: nucleo
+  marcas: [sin_desarrollo_directo]
+  motivo: Oficina técnica de los proyectos web del ICUB; el PPT excluye la realización directa de desarrollos tecnológicos
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611
+  expediente: 962/2026
+  decision: PENDIENTE_PLIEGO
+  motivo: Mantenimiento de equipos y aplicaciones informáticas; hay que ver en el pliego qué parte es software
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997673
+  expediente: PR-2027-50
+  decision: PENDIENTE_PLIEGO
+  motivo: Anonimización de documentos; hay que ver en el pliego si es un servicio manual o con herramientas de software o IA
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009612
+  expediente: P4103400J-2026/000463-PCA
+  decision: PENDIENTE_PLIEGO
+  motivo: Expediente de 675.000 € con lotes; hay que ver en el pliego qué lotes < 70.000 € son de software
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380
+  expediente: LIC_000014/2026
+  decision: TECNOLOGIA_GENERAL
+  motivo: Mixto con predominio de hardware (equipamiento informático y una licencia de AutoCAD LT)
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997692
+  expediente: 2026-02
+  decision: TECNOLOGIA_GENERAL
+  motivo: Comunicación, difusión y gestión del entorno digital (marketing); sin desarrollo de software
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009773
+  expediente: 1126.1026R
+  decision: TECNOLOGIA_GENERAL
+  motivo: Sistema de megafonía (hardware de audio; el CPV 48952000 no es software)
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/19835264
+  expediente: 001_P2601854
+  decision: TECNOLOGIA_GENERAL
+  motivo: Grabación y retransmisión audiovisual por streaming; servicio audiovisual sin software
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009323
+  expediente: MM/2026/205
+  decision: TECNOLOGIA_GENERAL
+  motivo: Equipamiento audiovisual (hardware)
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009389
+  expediente: 24/2026
+  decision: TECNOLOGIA_GENERAL
+  motivo: Equipamiento audiovisual (hardware)
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009820
+  expediente: 2026/EA15/00002788
+  decision: TECNOLOGIA_GENERAL
+  motivo: Apoyo logístico y distribución de material informático (logística de hardware)
+  autor: revisión conjunta
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997756
+  expediente: "202601194"
+  decision: TECNOLOGIA_GENERAL
+  motivo: Sistema de videovigilancia (hardware de seguridad)
+  autor: revisión conjunta
+  fecha: 2026-12-02
