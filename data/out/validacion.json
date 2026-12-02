@@ -27,6 +27,19 @@
    "citas": 13
   },
   {
+   "archivo": "data/out/extract/1044_8004330008-2026-0011604.json",
+   "expediente": "8004330008-2026-0011604",
+   "fallos": [],
+   "avisos": [
+    "El plazo ya terminó el 02/12/2026 a las 14:00 (feed); la web debe mostrar el estado del plazo respecto de la fecha de consulta.",
+    "Con IVA 69.696,00 €: a 304 € del umbral (marca «cerca del umbral con IVA»). El 1044 no trae el importe con IVA; sale del PCAP.",
+    "La fórmula del precio es una imagen (PCAP p. 41), transcrita desde la página renderizada. No es ninguno de los tipos canónicos: con VP = 1, la oferta igual al presupuesto obtiene P · Om / IL puntos, no 0.",
+    "El precio pesa solo 20 puntos y las mejoras automáticas 80.",
+    "Nivel licencias: suscripción SaaS de GLPI con alojamiento y mantenimiento, sin implantación a medida; los módulos de IA son mejoras opcionales puntuables."
+   ],
+   "citas": 27
+  },
+  {
    "archivo": "data/out/extract/1044_914787-26.json",
    "expediente": "914787/26",
    "fallos": [],

@@ -1,0 +1,95 @@
+{
+ "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997641",
+ "expediente": "8004330008-2026-0011604",
+ "base": "1044",
+ "carpeta": "1044_8004330008-2026-0011604",
+ "documentos": {
+  "PCAP": "01_PCAP_PCA-8004330008-2026-0011604",
+  "PPT": "02_PPT_PPT-8004330008-2026-0011604"
+ },
+ "procedimiento_pliego": "Obert simplificat abreujat (art. 159.6 LCSP), pluralidad de criterios automáticos",
+ "que_piden": {
+  "resumen": "Suscripción durante 4 años a la plataforma de tiques e inventario GLPI en modalidad SaaS (licencias, alojamiento en la nube y mantenimiento y soporte avanzado) para la Diputació de Tarragona y los consejos comarcales del Camp de Tarragona, Terres de l'Ebre y Baix Penedès, para hasta 50 técnicos. Disponibilidad mínima del 99 %, acceso a los datos por réplica de base de datos o API REST y devolución completa de los datos al terminar. Las mejoras puntuables incluyen módulos de IA (clasificación y enrutamiento automático de incidencias, chatbot con IA generativa y mantenimiento predictivo).",
+  "fuentes": [
+   {"doc": "PPT", "pagina": 3, "cita": "L’objecte del contracte és el subministrament de la plataforma GLPI en modalitat SaaS"},
+   {"doc": "PPT", "pagina": 3, "cita": "L’ús previst de la plataforma és per a un màxim de 50 usuaris tècnics"},
+   {"doc": "PPT", "pagina": 8, "cita": "El proveïdor lliurarà un bolcat complet de la base de dades sense cap cost afegit."},
+   {"doc": "PCAP", "pagina": 42, "cita": "Es valorarà la inclusió de motors d’Intel·ligència Artificial per a la classificació i l’enrutament automàtic de les incidències entrants."}
+  ]
+ },
+ "cuanto_pagan": {
+  "sin_iva": 57600.00,
+  "con_iva": 69696.00,
+  "tipo_iva": "21%",
+  "valor_estimado": 59904.00,
+  "duracion": "4 años; inicio previsto el 1 de enero de 2027 (o la formalización, si es posterior)",
+  "prorrogas": "No",
+  "forma_pago": "Pagos anuales al inicio de cada suscripción (2027, 2028, 2029 y 2030), una vez activada y comprobada por los técnicos de la Diputació",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 3, "cita": "57.600,00 € 12.096,00 € 69.696,00 €"},
+   {"doc": "PCAP", "pagina": 3, "cita": "Import de les modificacions previstes ( 4 %) 2.304,00 €"},
+   {"doc": "PCAP", "pagina": 3, "cita": "59.904,00 €"},
+   {"doc": "PCAP", "pagina": 4, "cita": "La data prevista d'inici és l’1 de gener de 2027."},
+   {"doc": "PCAP", "pagina": 4, "cita": "Pròrroga ( x ) NO"},
+   {"doc": "PPT", "pagina": 8, "cita": "La durada del contracte de subministrament pel llicenciament, aprovisionament, manteniment i suport serà de 4 anys."},
+   {"doc": "PCAP", "pagina": 5, "cita": "Pagaments anuals a l’inici de la subscripció de la llicència, 2027,"}
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {"criterio": "1. Oferta económica", "tipo": "formula", "puntos": 20,
+    "como_se_calcula": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P, con VP = 1 e IL = 57.600 €; se excluyen las ofertas superiores al presupuesto",
+    "fuentes": [{"doc": "PCAP", "pagina": 41, "cita": "1 - CRITERI: Oferta econòmica, fins a 20 punts"}]},
+   {"criterio": "2.1 Mejora de la disponibilidad de la plataforma", "tipo": "formula", "puntos": 10,
+    "como_se_calcula": "Por tramos con certificado del proveedor de nube: 99,01-99,49 % 2 puntos; 99,50-99,74 % 5; ≥ 99,75 % 10",
+    "fuentes": [{"doc": "PCAP", "pagina": 41, "cita": "2.1.Millora de la disponibilitat de la plataforma"}]},
+   {"criterio": "2.2 Mejoras de mantenimiento (horario, paradas programadas, copias de seguridad)", "tipo": "formula", "puntos": 15,
+    "como_se_calcula": "Tres apartados de hasta 5 puntos con opciones A (2), B (3,5) o C (5) no acumulables",
+    "fuentes": [{"doc": "PCAP", "pagina": 41, "cita": "Es valoraran les millores que superin les prestacions mínimes del PPT fins a un màxim de 15 punts"}]},
+   {"criterio": "2.3 Plugins adicionales (asistencia remota e IA)", "tipo": "formula", "puntos": 30,
+    "como_se_calcula": "Suma por compromiso: asistencia remota integrada 10; IA para clasificar y enrutar tiques 10; chatbot con IA generativa 5; mantenimiento predictivo de activos 5",
+    "fuentes": [{"doc": "PCAP", "pagina": 42, "cita": "I. Connexió de connexió remota integrada: 10 punts"},
+                {"doc": "PCAP", "pagina": 42, "cita": "II. b) Assistent virtual i respostes intel·ligents: 5 punts"}]},
+   {"criterio": "2.4 Explotación de datos e integración con herramientas de la Diputació", "tipo": "formula", "puntos": 15,
+    "como_se_calcula": "Analítica integrada 10; integración con el SITMUN 5",
+    "fuentes": [{"doc": "PCAP", "pagina": 43, "cita": "I. Millora de l’explotació de dades i analítica integrada: 10 punts"},
+                {"doc": "PCAP", "pagina": 43, "cita": "II. Integració amb SITMUN: 5 punts"}]},
+   {"criterio": "2.5 Integración avanzada y accesibilidad en dispositivos móviles", "tipo": "formula", "puntos": 10,
+    "como_se_calcula": "Notificaciones push en tiempo real 7; gestión documental desde el móvil 3",
+    "fuentes": [{"doc": "PCAP", "pagina": 43, "cita": "Sistema de notificacions en temps real: 7 punts"},
+                {"doc": "PCAP", "pagina": 43, "cita": "Gestió documental integrada a la mobilitat …….. 3 punts"}]}
+  ],
+  "total": 100,
+  "formula_precio": {
+   "texto": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P. On: VP = 1; IL = 57.600,00 €",
+   "tipo_canonico": "desconocida",
+   "fuentes": [{"doc": "PCAP", "pagina": 41, "origen": "imagen", "cita": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P"},
+               {"doc": "PCAP", "pagina": 41, "cita": "IL = 57.600,00 €"}]
+  },
+  "umbral_tecnico": "No procede (todos los criterios son automáticos)",
+  "anormalidad": {
+   "texto": "Sobre la oferta en su conjunto (puntuaciones): un licitador, anormal si la oferta es un 25 % más baja que el presupuesto y saca más del 80 % de los puntos no económicos; dos, si su puntuación total supera en más de un 20 % a la otra; tres o más, si supera en más de un 10 % la media aritmética de puntuaciones (excluyendo las inferiores al 90 % de la media)",
+   "tipo": "combinada",
+   "fuentes": [{"doc": "PCAP", "pagina": 43, "cita": "Que l’oferta econòmica sigui un 25% més baixa que el pressupost de licitació."},
+               {"doc": "PCAP", "pagina": 44, "cita": "Que la puntuació que li correspongui en la resta de criteris d’adjudicació diferents del preu sigui superior al 80% de la puntuació total."}]
+  }
+ },
+ "cierre": {
+  "fecha": "2026-12-02",
+  "hora": "14:00",
+  "zona": "Europe/Madrid",
+  "donde": "Oferta electrónica en la plataforma de contratación electrónica de la Diputació de Tarragona (registro previo de licitadores), con fecha y hora del anuncio del perfil del contratante",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 13, "cita": "es concretarà la data i hora en l’anunci de licitació publicat en el perfil de contractant."},
+   {"doc": "PCAP", "pagina": 13, "cita": "Registre de licitadors de la Plataforma de contractació electrònica de la Diputació"},
+   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-02, EndTime 14:00:00"}
+  ]
+ },
+ "avisos": [
+  "El plazo ya terminó el 02/12/2026 a las 14:00 (feed); la web debe mostrar el estado del plazo respecto de la fecha de consulta.",
+  "Con IVA 69.696,00 €: a 304 € del umbral (marca «cerca del umbral con IVA»). El 1044 no trae el importe con IVA; sale del PCAP.",
+  "La fórmula del precio es una imagen (PCAP p. 41), transcrita desde la página renderizada. No es ninguno de los tipos canónicos: con VP = 1, la oferta igual al presupuesto obtiene P · Om / IL puntos, no 0.",
+  "El precio pesa solo 20 puntos y las mejoras automáticas 80.",
+  "Nivel licencias: suscripción SaaS de GLPI con alojamiento y mantenimiento, sin implantación a medida; los módulos de IA son mejoras opcionales puntuables."
+ ]
+}

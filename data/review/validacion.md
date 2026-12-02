@@ -15,6 +15,13 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: El 1044 no trae importe con IVA: sale del quadre de característiques (26.620,00 €).
 - Aviso: La cláusula 16 remite las condiciones especiales de pago al apartado J del quadre, pero el apartado de pago es el K («No»); errata de referencia.
 
+## 8004330008-2026-0011604 — OK (27 citas)
+- Aviso: El plazo ya terminó el 02/12/2026 a las 14:00 (feed); la web debe mostrar el estado del plazo respecto de la fecha de consulta.
+- Aviso: Con IVA 69.696,00 €: a 304 € del umbral (marca «cerca del umbral con IVA»). El 1044 no trae el importe con IVA; sale del PCAP.
+- Aviso: La fórmula del precio es una imagen (PCAP p. 41), transcrita desde la página renderizada. No es ninguno de los tipos canónicos: con VP = 1, la oferta igual al presupuesto obtiene P · Om / IL puntos, no 0.
+- Aviso: El precio pesa solo 20 puntos y las mejoras automáticas 80.
+- Aviso: Nivel licencias: suscripción SaaS de GLPI con alojamiento y mantenimiento, sin implantación a medida; los módulos de IA son mejoras opcionales puntuables.
+
 ## 914787/26 — OK (17 citas)
 - Aviso: La fórmula del precio está como imagen en el PCAP p. 8; se transcribe desde la página renderizada (la imagen tiene un trazo extra entre «Pr» y «−» en el denominador).
 - Aviso: El PCAP remite fecha, hora y lugar al anuncio; la fecha y la hora salen del feed.
