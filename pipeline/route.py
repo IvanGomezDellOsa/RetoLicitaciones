@@ -126,11 +126,12 @@ def run(fecha: date, **_: object) -> dict:
             s = scores(r["respuesta"])
             decision, nivel, motivo, marcas = decidir(s, senales[e["id"]], u)
         automatica = {"decision": decision, "nivel": nivel, "motivo": motivo}
-        origen = "automatica"
+        origen, m = "automatica", None
         if (m := manuales.get(e["id"])) is not None:
             decision, nivel, origen = m["decision"], m.get("nivel"), "revision_humana"
             motivo = f"{m['motivo']} ({m['autor']}, {m['fecha']})"
             marcas = marcas + m.get("marcas", [])
+        pliego_leido = bool(m and m.get("pliego_leido"))
         filas.append({
             "id": e["id"], "base": e["base"], "expediente": a["expediente"], "organo": a["organo"]["nombre"],
             "comunidad": a["comunidad"], "titulo": a["titulo"], "titulo_en": traducciones[e["id"]]["title_en"],
@@ -139,7 +140,7 @@ def run(fecha: date, **_: object) -> dict:
             "procedimiento": a["procedimiento"], "cierre": a["cierre"], "link": a["link"],
             "senales": senales[e["id"]], "jev": s, "jev_modelo": r.get("respuesta", {}).get("model"),
             "decision": decision, "nivel": nivel, "motivo": motivo, "marcas": marcas, "origen": origen,
-            "decision_automatica": automatica,
+            "decision_automatica": automatica, "pliego_leido": pliego_leido,
         })
 
     by_exp = {f["expediente"]: f for f in filas}
@@ -161,6 +162,7 @@ def run(fecha: date, **_: object) -> dict:
         "cola_revision_humana": sum(f["decision_automatica"]["decision"] == REVISION for f in filas),
         "coste_jev_usd": jev["resumen"]["coste_estimado_usd_total"],
         "umbrales": u,
+        "decisiones_sin_expediente": sorted(set(manuales) - {f["id"] for f in filas}),
     }
     write_json(CLASIFICACION, {"fecha": fecha.isoformat(), "resumen": resumen, "comparacion_guia": comparacion, "expedientes": filas})
     ZONA_GRIS.write_text(zona_gris_md(fecha, filas), encoding="utf-8")

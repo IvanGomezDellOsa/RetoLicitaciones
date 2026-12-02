@@ -4,13 +4,12 @@
   "universo": 291,
   "decisiones": {
    "EXCLUIR": 252,
-   "TECNOLOGIA_GENERAL": 23,
-   "INCLUIR": 13,
-   "PENDIENTE_PLIEGO": 3
+   "TECNOLOGIA_GENERAL": 26,
+   "INCLUIR": 13
   },
   "niveles_incluidos": {
-   "nucleo": 3,
-   "licencias": 10
+   "licencias": 9,
+   "nucleo": 4
   },
   "marcas": {
    "tic_adyacente": 8,
@@ -18,8 +17,8 @@
    "sin_desarrollo_directo": 1
   },
   "origen": {
-   "automatica": 279,
-   "revision_humana": 12
+   "automatica": 276,
+   "revision_humana": 15
   },
   "decisiones_automaticas": {
    "EXCLUIR": 252,
@@ -38,7 +37,8 @@
    "revisar_p_ict_adjacent": 0.5,
    "revisar_mixed": 0.7,
    "forzar_core_ai_web": 0.7
-  }
+  },
+  "decisiones_sin_expediente": []
  },
  "comparacion_guia": [
   {
@@ -78,16 +78,16 @@
    "grupo": "guia_17",
    "en_universo": true,
    "decision": "INCLUIR",
-   "nivel": "nucleo",
-   "motivo": "Jev: P(software)=0.79 (núcleo 0.74, licencias 0.05)"
+   "nivel": "licencias",
+   "motivo": "Mantenimiento, licencias y soporte de software comercial (VIDsigner y Evalos 8), sin desarrollo; las tabletas son secundarias (PCAP p. 3, PPT p. 6-9) (lectura del pliego, 2026-12-02)"
   },
   {
    "expediente": "300/2026/00590",
    "grupo": "guia_17",
    "en_universo": true,
    "decision": "INCLUIR",
-   "nivel": "licencias",
-   "motivo": "Jev: P(software)=0.97 (núcleo 0.33, licencias 0.64)"
+   "nivel": "nucleo",
+   "motivo": "Plataforma web en arrendamiento (SaaS) personalizada con la imagen corporativa, accesible (RD 1112/2018) y con mantenimiento, más licencias de ebooks (PPT p. 1-2) (lectura del pliego, 2026-12-02)"
   },
   {
    "expediente": "2026CONTRA000112",
@@ -102,16 +102,16 @@
    "grupo": "guia_17",
    "en_universo": true,
    "decision": "INCLUIR",
-   "nivel": "licencias",
-   "motivo": "Jev: P(software)=1.00 (núcleo 0.31, licencias 0.69)"
+   "nivel": "nucleo",
+   "motivo": "Implantación del SaaS A3INNUVA: análisis funcional, configuración, migración de datos y puesta en funcionamiento, más mantenimiento (PPT p. 1-2) (lectura del pliego, 2026-12-02)"
   },
   {
    "expediente": "PR-2027-50",
    "grupo": "guia_17",
    "en_universo": true,
-   "decision": "PENDIENTE_PLIEGO",
+   "decision": "TECNOLOGIA_GENERAL",
    "nivel": null,
-   "motivo": "Anonimización de documentos; hay que ver en el pliego si es un servicio manual o con herramientas de software o IA (revisión conjunta, 2026-12-02)"
+   "motivo": "Servicio de revisión y anonimización manual de documentos por unidad (con la herramienta corporativa existente) y adaptación de accesibilidad; sin desarrollo de software ni IA (PPT p. 1-3) (lectura del pliego, 2026-12-02)"
   },
   {
    "expediente": "2611MS04",
@@ -157,9 +157,9 @@
    "expediente": "962/2026",
    "grupo": "guia_17",
    "en_universo": true,
-   "decision": "PENDIENTE_PLIEGO",
+   "decision": "TECNOLOGIA_GENERAL",
    "nivel": null,
-   "motivo": "Mantenimiento de equipos y aplicaciones informáticas; hay que ver en el pliego qué parte es software (revisión conjunta, 2026-12-02)"
+   "motivo": "Mantenimiento hardware on-site en 4 lotes: servidores Huawei, librerías de cintas IBM, centralita Mitel y entorno HPE SimpliVity; el «software» es configuración y firmware de esos equipos (PPT p. 2-4) (lectura del pliego, 2026-12-02)"
   },
   {
    "expediente": "8004330008-2026-0011604",
@@ -320,7 +320,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.97"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20887150",
@@ -379,7 +380,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.96"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957945",
@@ -440,7 +442,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20982945",
@@ -505,7 +508,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007912",
@@ -571,7 +575,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008111",
@@ -630,7 +635,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008191",
@@ -692,7 +698,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008260",
@@ -753,7 +760,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008298",
@@ -812,7 +820,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008323",
@@ -875,7 +884,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008345",
@@ -934,7 +944,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008348",
@@ -993,7 +1004,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008351",
@@ -1052,7 +1064,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008367",
@@ -1114,7 +1127,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008485",
@@ -1175,7 +1189,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=0.99, P(software)=0.01"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008489",
@@ -1237,7 +1252,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008751",
@@ -1298,7 +1314,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008794",
@@ -1358,7 +1375,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008851",
@@ -1419,7 +1437,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927",
@@ -1479,15 +1498,16 @@
    },
    "jev_modelo": "jev-1.14.0",
    "decision": "INCLUIR",
-   "nivel": "nucleo",
-   "motivo": "Jev: P(software)=0.79 (núcleo 0.74, licencias 0.05)",
+   "nivel": "licencias",
+   "motivo": "Mantenimiento, licencias y soporte de software comercial (VIDsigner y Evalos 8), sin desarrollo; las tabletas son secundarias (PCAP p. 3, PPT p. 6-9) (lectura del pliego, 2026-12-02)",
    "marcas": [],
-   "origen": "automatica",
+   "origen": "revision_humana",
    "decision_automatica": {
     "decision": "INCLUIR",
     "nivel": "nucleo",
     "motivo": "Jev: P(software)=0.79 (núcleo 0.74, licencias 0.05)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009048",
@@ -1546,7 +1566,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009069",
@@ -1608,7 +1629,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009082",
@@ -1669,7 +1691,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009124",
@@ -1735,7 +1758,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009235",
@@ -1797,7 +1821,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.96"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009261",
@@ -1860,7 +1885,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009273",
@@ -1919,7 +1945,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009275",
@@ -1987,7 +2014,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009309",
@@ -2047,7 +2075,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009310",
@@ -2108,7 +2137,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009312",
@@ -2169,7 +2199,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009314",
@@ -2229,7 +2260,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009316",
@@ -2288,7 +2320,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009318",
@@ -2350,7 +2383,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009323",
@@ -2411,7 +2445,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "TIC adyacente: P(TIC adyacente)=0.92, mixto hardware/software=0.27"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009327",
@@ -2470,7 +2505,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009328",
@@ -2529,7 +2565,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.86"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009330",
@@ -2589,7 +2626,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.78"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009333",
@@ -2649,7 +2687,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009334",
@@ -2709,7 +2748,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.79"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009336",
@@ -2768,7 +2808,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009337",
@@ -2828,7 +2869,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.77"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009339",
@@ -2890,7 +2932,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009344",
@@ -2951,7 +2994,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009348",
@@ -3016,7 +3060,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009352",
@@ -3075,7 +3120,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.77"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009356",
@@ -3134,7 +3180,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009360",
@@ -3193,7 +3240,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009362",
@@ -3256,7 +3304,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009375",
@@ -3315,7 +3364,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009376",
@@ -3376,7 +3426,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009377",
@@ -3435,7 +3486,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009379",
@@ -3496,7 +3548,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.92"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380",
@@ -3578,7 +3631,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "TIC adyacente: P(TIC adyacente)=0.89, mixto hardware/software=0.97"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009384",
@@ -3640,7 +3694,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=0.98, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009385",
@@ -3699,7 +3754,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009386",
@@ -3758,7 +3814,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009388",
@@ -3825,7 +3882,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009389",
@@ -3889,7 +3947,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "TIC adyacente: P(TIC adyacente)=0.79, mixto hardware/software=0.10"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009394",
@@ -3950,7 +4009,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009395",
@@ -4010,7 +4070,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009397",
@@ -4069,7 +4130,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=0.96, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009401",
@@ -4136,15 +4198,16 @@
    },
    "jev_modelo": "jev-1.14.0",
    "decision": "INCLUIR",
-   "nivel": "licencias",
-   "motivo": "Jev: P(software)=1.00 (núcleo 0.31, licencias 0.69)",
+   "nivel": "nucleo",
+   "motivo": "Implantación del SaaS A3INNUVA: análisis funcional, configuración, migración de datos y puesta en funcionamiento, más mantenimiento (PPT p. 1-2) (lectura del pliego, 2026-12-02)",
    "marcas": [],
-   "origen": "automatica",
+   "origen": "revision_humana",
    "decision_automatica": {
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=1.00 (núcleo 0.31, licencias 0.69)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009406",
@@ -4204,7 +4267,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009410",
@@ -4264,7 +4328,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009412",
@@ -4323,7 +4388,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.74"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009413",
@@ -4382,7 +4448,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009416",
@@ -4441,7 +4508,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009420",
@@ -4502,7 +4570,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009423",
@@ -4564,7 +4633,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009424",
@@ -4626,7 +4696,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009426",
@@ -4685,7 +4756,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009427",
@@ -4747,7 +4819,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009429",
@@ -4804,7 +4877,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009433",
@@ -4865,7 +4939,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009435",
@@ -4925,7 +5000,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009438",
@@ -4990,7 +5066,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009440",
@@ -5050,7 +5127,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009444",
@@ -5116,7 +5194,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=0.98, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009446",
@@ -5175,7 +5254,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009447",
@@ -5237,7 +5317,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009448",
@@ -5299,7 +5380,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009451",
@@ -5360,7 +5442,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009454",
@@ -5421,7 +5504,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009455",
@@ -5482,7 +5566,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009456",
@@ -5545,7 +5630,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009457",
@@ -5604,7 +5690,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009461",
@@ -5669,7 +5756,8 @@
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009463",
@@ -5732,7 +5820,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009464",
@@ -5791,7 +5880,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009465",
@@ -5850,7 +5940,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009467",
@@ -5910,7 +6001,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009470",
@@ -5972,7 +6064,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009471",
@@ -6031,7 +6124,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009472",
@@ -6090,7 +6184,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009474",
@@ -6149,7 +6244,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009476",
@@ -6210,7 +6306,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009480",
@@ -6272,7 +6369,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009483",
@@ -6333,7 +6431,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009484",
@@ -6394,7 +6493,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009486",
@@ -6457,7 +6557,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009493",
@@ -6517,7 +6618,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009498",
@@ -6577,7 +6679,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009499",
@@ -6644,7 +6747,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009503",
@@ -6705,7 +6809,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009510",
@@ -6769,7 +6874,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009511",
@@ -6829,7 +6935,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009512",
@@ -6890,7 +6997,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009515",
@@ -6951,7 +7059,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009516",
@@ -7012,7 +7121,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009517",
@@ -7071,7 +7181,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009524",
@@ -7133,7 +7244,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.96"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009528",
@@ -7198,7 +7310,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009536",
@@ -7261,7 +7374,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009537",
@@ -7320,7 +7434,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009545",
@@ -7380,7 +7495,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009546",
@@ -7439,7 +7555,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=1.00, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009547",
@@ -7498,7 +7615,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009550",
@@ -7557,7 +7675,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009551",
@@ -7622,7 +7741,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009554",
@@ -7683,7 +7803,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009557",
@@ -7744,7 +7865,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009562",
@@ -7805,7 +7927,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009563",
@@ -7866,7 +7989,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009566",
@@ -7925,7 +8049,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009567",
@@ -7987,7 +8112,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009568",
@@ -8049,7 +8175,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009569",
@@ -8110,7 +8237,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009570",
@@ -8169,7 +8297,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009571",
@@ -8232,7 +8361,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009576",
@@ -8291,7 +8421,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009578",
@@ -8350,7 +8481,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009582",
@@ -8410,7 +8542,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009583",
@@ -8473,7 +8606,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009584",
@@ -8534,7 +8668,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009587",
@@ -8596,7 +8731,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009588",
@@ -8661,7 +8797,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009590",
@@ -8724,7 +8861,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009594",
@@ -8783,7 +8921,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009595",
@@ -8842,7 +8981,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009598",
@@ -8901,7 +9041,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009601",
@@ -8960,7 +9101,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009603",
@@ -9021,7 +9163,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009607",
@@ -9080,7 +9223,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=0.98, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009612",
@@ -9150,9 +9294,9 @@
     "mixed_hardware_software": 0.42
    },
    "jev_modelo": "jev-1.14.0",
-   "decision": "PENDIENTE_PLIEGO",
+   "decision": "TECNOLOGIA_GENERAL",
    "nivel": null,
-   "motivo": "Expediente de 675.000 € con lotes; hay que ver en el pliego qué lotes < 70.000 € son de software (revisión conjunta, 2026-12-02)",
+   "motivo": "Solo el lote C (redes, comunicaciones e información ciudadana; 68.471,13 € sin IVA) queda por debajo de 70.000 €, y es de redes y sistemas audiovisuales; el lote de software (E, plataforma municipal de gestión urbana) es de 96.038,57 € y no entra por importe (PPT p. 4 y 43) (lectura del pliego, 2026-12-02)",
    "marcas": [
     "tic_adyacente"
    ],
@@ -9161,7 +9305,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "TIC adyacente: P(TIC adyacente)=0.83, mixto hardware/software=0.42"
-   }
+   },
+   "pliego_leido": true
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009623",
@@ -9224,7 +9369,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009626",
@@ -9286,7 +9432,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=1.00, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009627",
@@ -9347,7 +9494,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009628",
@@ -9406,7 +9554,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009630",
@@ -9470,7 +9619,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=0.99, P(software)=0.01"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009631",
@@ -9530,7 +9680,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009633",
@@ -9591,7 +9742,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009634",
@@ -9653,7 +9805,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009641",
@@ -9712,7 +9865,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.71"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009644",
@@ -9773,7 +9927,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.74"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009647",
@@ -9833,7 +9988,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009658",
@@ -9893,7 +10049,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009660",
@@ -9958,7 +10115,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009662",
@@ -10017,7 +10175,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009673",
@@ -10078,7 +10237,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009676",
@@ -10137,7 +10297,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009677",
@@ -10202,7 +10363,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009679",
@@ -10259,7 +10421,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.98"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009688",
@@ -10321,7 +10484,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009697",
@@ -10383,7 +10547,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009698",
@@ -10443,7 +10608,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.74"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009702",
@@ -10505,7 +10671,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009703",
@@ -10564,7 +10731,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009706",
@@ -10623,7 +10791,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009707",
@@ -10682,7 +10851,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009709",
@@ -10744,7 +10914,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009712",
@@ -10807,7 +10978,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009723",
@@ -10869,7 +11041,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009729",
@@ -10928,7 +11101,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009738",
@@ -10987,7 +11161,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009739",
@@ -11047,7 +11222,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009743",
@@ -11106,7 +11282,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009745",
@@ -11165,7 +11342,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009748",
@@ -11228,7 +11406,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009749",
@@ -11293,7 +11472,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009752",
@@ -11354,7 +11534,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009758",
@@ -11418,7 +11599,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009764",
@@ -11478,7 +11660,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009765",
@@ -11540,7 +11723,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009773",
@@ -11603,7 +11787,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "TIC adyacente: P(TIC adyacente)=0.64, mixto hardware/software=0.12"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009775",
@@ -11662,7 +11847,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=0.99, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009784",
@@ -11723,7 +11909,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.98"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009785",
@@ -11782,7 +11969,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009786",
@@ -11841,7 +12029,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009788",
@@ -11906,7 +12095,8 @@
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009795",
@@ -11968,7 +12158,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009798",
@@ -12029,7 +12220,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009799",
@@ -12089,7 +12281,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009800",
@@ -12151,7 +12344,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009805",
@@ -12212,7 +12406,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009807",
@@ -12275,7 +12470,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009809",
@@ -12343,7 +12539,8 @@
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=0.99 (núcleo 0.08, licencias 0.91)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009810",
@@ -12404,7 +12601,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009813",
@@ -12465,7 +12663,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009818",
@@ -12524,7 +12723,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009820",
@@ -12591,7 +12791,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "TIC adyacente: P(TIC adyacente)=0.85, mixto hardware/software=0.12"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009822",
@@ -12650,7 +12851,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009825",
@@ -12709,7 +12911,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009826",
@@ -12771,7 +12974,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009829",
@@ -12840,7 +13044,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=1.00, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009831",
@@ -12900,7 +13105,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009832",
@@ -12965,7 +13171,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009839",
@@ -13026,7 +13233,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009851",
@@ -13089,7 +13297,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009852",
@@ -13148,7 +13357,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009854",
@@ -13207,7 +13417,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009860",
@@ -13266,7 +13477,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009865",
@@ -13327,7 +13539,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.98"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009868",
@@ -13389,7 +13602,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.89"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009874",
@@ -13450,7 +13664,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009879",
@@ -13513,15 +13728,16 @@
    },
    "jev_modelo": "jev-1.14.0",
    "decision": "INCLUIR",
-   "nivel": "licencias",
-   "motivo": "Jev: P(software)=0.97 (núcleo 0.33, licencias 0.64)",
+   "nivel": "nucleo",
+   "motivo": "Plataforma web en arrendamiento (SaaS) personalizada con la imagen corporativa, accesible (RD 1112/2018) y con mantenimiento, más licencias de ebooks (PPT p. 1-2) (lectura del pliego, 2026-12-02)",
    "marcas": [],
-   "origen": "automatica",
+   "origen": "revision_humana",
    "decision_automatica": {
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=0.97 (núcleo 0.33, licencias 0.64)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009881",
@@ -13583,7 +13799,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009886",
@@ -13647,7 +13864,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.97"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009889",
@@ -13706,7 +13924,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009890",
@@ -13765,7 +13984,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009896",
@@ -13824,7 +14044,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009899",
@@ -13886,7 +14107,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.94"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009900",
@@ -13945,7 +14167,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009904",
@@ -14008,7 +14231,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=1.00, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009909",
@@ -14069,7 +14293,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/19835264",
@@ -14131,7 +14356,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "TIC adyacente: P(TIC adyacente)=0.70, mixto hardware/software=0.13"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997549",
@@ -14195,7 +14421,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997550",
@@ -14256,7 +14483,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997569",
@@ -14319,7 +14547,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997578",
@@ -14380,7 +14609,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997580",
@@ -14442,7 +14672,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997586",
@@ -14505,7 +14736,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=0.99, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997587",
@@ -14570,7 +14802,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=1.00, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997589",
@@ -14637,7 +14870,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997596",
@@ -14698,7 +14932,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.89"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997601",
@@ -14759,7 +14994,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997602",
@@ -14823,7 +15059,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997603",
@@ -14884,7 +15121,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997607",
@@ -14945,7 +15183,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611",
@@ -15010,9 +15249,9 @@
     "mixed_hardware_software": 0.41
    },
    "jev_modelo": "jev-1.14.0",
-   "decision": "PENDIENTE_PLIEGO",
+   "decision": "TECNOLOGIA_GENERAL",
    "nivel": null,
-   "motivo": "Mantenimiento de equipos y aplicaciones informáticas; hay que ver en el pliego qué parte es software (revisión conjunta, 2026-12-02)",
+   "motivo": "Mantenimiento hardware on-site en 4 lotes: servidores Huawei, librerías de cintas IBM, centralita Mitel y entorno HPE SimpliVity; el «software» es configuración y firmware de esos equipos (PPT p. 2-4) (lectura del pliego, 2026-12-02)",
    "marcas": [
     "indeterminada"
    ],
@@ -15021,7 +15260,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "Banda indeterminada: P(software)=0.54, P(TIC adyacente)=0.44, P(no TIC)=0.00"
-   }
+   },
+   "pliego_leido": true
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997612",
@@ -15082,7 +15322,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997613",
@@ -15149,7 +15390,8 @@
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997615",
@@ -15211,7 +15453,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997616",
@@ -15272,7 +15515,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997622",
@@ -15334,7 +15578,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997625",
@@ -15397,7 +15642,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997632",
@@ -15467,7 +15713,8 @@
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997635",
@@ -15529,7 +15776,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997640",
@@ -15590,7 +15838,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997641",
@@ -15671,7 +15920,8 @@
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=1.00 (núcleo 0.12, licencias 0.88)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997644",
@@ -15732,7 +15982,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997655",
@@ -15793,7 +16044,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997658",
@@ -15854,7 +16106,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997661",
@@ -15925,7 +16178,8 @@
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997668",
@@ -16009,7 +16263,8 @@
     "decision": "INCLUIR",
     "nivel": "nucleo",
     "motivo": "Jev: P(software)=0.98 (núcleo 0.97, licencias 0.01)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997669",
@@ -16077,7 +16332,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997670",
@@ -16140,7 +16396,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=1.00, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997673",
@@ -16194,9 +16451,9 @@
     "mixed_hardware_software": 0.04
    },
    "jev_modelo": "jev-1.14.0",
-   "decision": "PENDIENTE_PLIEGO",
+   "decision": "TECNOLOGIA_GENERAL",
    "nivel": null,
-   "motivo": "Anonimización de documentos; hay que ver en el pliego si es un servicio manual o con herramientas de software o IA (revisión conjunta, 2026-12-02)",
+   "motivo": "Servicio de revisión y anonimización manual de documentos por unidad (con la herramienta corporativa existente) y adaptación de accesibilidad; sin desarrollo de software ni IA (PPT p. 1-3) (lectura del pliego, 2026-12-02)",
    "marcas": [
     "indeterminada"
    ],
@@ -16205,7 +16462,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "Banda indeterminada: P(software)=0.01, P(TIC adyacente)=0.47, P(no TIC)=0.43"
-   }
+   },
+   "pliego_leido": true
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997674",
@@ -16266,7 +16524,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997683",
@@ -16327,7 +16586,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997684",
@@ -16388,7 +16648,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997691",
@@ -16450,7 +16711,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997692",
@@ -16517,7 +16779,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "Banda indeterminada: P(software)=0.13, P(TIC adyacente)=0.04, P(no TIC)=0.60"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997697",
@@ -16578,7 +16841,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997702",
@@ -16642,7 +16906,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997703",
@@ -16707,7 +16972,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997704",
@@ -16768,7 +17034,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.98"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997707",
@@ -16830,7 +17097,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.94"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997714",
@@ -16893,7 +17161,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997716",
@@ -16954,7 +17223,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997717",
@@ -17015,7 +17285,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997719",
@@ -17077,7 +17348,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997727",
@@ -17139,7 +17411,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997730",
@@ -17201,7 +17474,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997733",
@@ -17268,7 +17542,8 @@
     "decision": "INCLUIR",
     "nivel": "licencias",
     "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997735",
@@ -17329,7 +17604,8 @@
     "decision": "TECNOLOGIA_GENERAL",
     "nivel": null,
     "motivo": "Tecnología general sin software (hardware, telecomunicaciones, redes o su mantenimiento): P(TIC adyacente)=0.98, P(software)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997736",
@@ -17404,7 +17680,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "Banda indeterminada: P(software)=0.28, P(TIC adyacente)=0.12, P(no TIC)=0.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997740",
@@ -17465,7 +17742,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=0.99"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997742",
@@ -17527,7 +17805,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997743",
@@ -17589,7 +17868,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997744",
@@ -17650,7 +17930,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997753",
@@ -17711,7 +17992,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997754",
@@ -17772,7 +18054,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997755",
@@ -17834,7 +18117,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997756",
@@ -17897,7 +18181,8 @@
     "decision": "REVISION",
     "nivel": null,
     "motivo": "TIC adyacente: P(TIC adyacente)=0.89, mixto hardware/software=0.22"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997759",
@@ -17958,7 +18243,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997762",
@@ -18019,7 +18305,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997764",
@@ -18080,7 +18367,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997767",
@@ -18141,7 +18429,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997777",
@@ -18202,7 +18491,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21030540",
@@ -18263,7 +18553,8 @@
     "decision": "EXCLUIR",
     "nivel": null,
     "motivo": "Jev: P(no TIC)=1.00"
-   }
+   },
+   "pliego_leido": false
   }
  ]
 }

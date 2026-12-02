@@ -1,4 +1,4 @@
-"""Etapa `docs`: descarga de pliegos de las candidatas (INCLUIR y PENDIENTE_PLIEGO).
+"""Etapa `docs`: descarga de pliegos de las candidatas (INCLUIR, PENDIENTE_PLIEGO y las decididas leyendo el pliego).
 
 Fuentes, por orden:
 - URIs del feed (`LegalDocumentReference`, `TechnicalDocumentReference`, `AdditionalDocumentReference`,
@@ -147,7 +147,7 @@ def guardar(data: bytes, destino: Path) -> list[str]:
 
 def run(fecha: date, **_: object) -> dict:
     clasif = read_json(CLASIFICACION)["expedientes"]
-    objetivo = {f["id"]: f for f in clasif if f["decision"] in (INCLUIR, PENDIENTE_PLIEGO)}
+    objetivo = {f["id"]: f for f in clasif if f["decision"] in (INCLUIR, PENDIENTE_PLIEGO) or f.get("pliego_leido")}
     dia = {e["id"]: e for e in read_json(dia_path(fecha))["expedientes"] if e["id"] in objetivo}
     previo = {(d["expediente_id"], d["url"]): d for d in read_json(DOCS_MANIFEST)["documentos"]} if DOCS_MANIFEST.exists() else {}
 

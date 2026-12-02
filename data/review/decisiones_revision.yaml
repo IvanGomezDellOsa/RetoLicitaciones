@@ -15,23 +15,26 @@
 
 - id: https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611
   expediente: 962/2026
-  decision: PENDIENTE_PLIEGO
-  motivo: Mantenimiento de equipos y aplicaciones informáticas; hay que ver en el pliego qué parte es software
-  autor: revisión conjunta
+  decision: TECNOLOGIA_GENERAL
+  pliego_leido: true
+  motivo: "Mantenimiento hardware on-site en 4 lotes: servidores Huawei, librerías de cintas IBM, centralita Mitel y entorno HPE SimpliVity; el «software» es configuración y firmware de esos equipos (PPT p. 2-4)"
+  autor: lectura del pliego
   fecha: 2026-12-02
 
 - id: https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997673
   expediente: PR-2027-50
-  decision: PENDIENTE_PLIEGO
-  motivo: Anonimización de documentos; hay que ver en el pliego si es un servicio manual o con herramientas de software o IA
-  autor: revisión conjunta
+  decision: TECNOLOGIA_GENERAL
+  pliego_leido: true
+  motivo: "Servicio de revisión y anonimización manual de documentos por unidad (con la herramienta corporativa existente) y adaptación de accesibilidad; sin desarrollo de software ni IA (PPT p. 1-3)"
+  autor: lectura del pliego
   fecha: 2026-12-02
 
 - id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009612
   expediente: P4103400J-2026/000463-PCA
-  decision: PENDIENTE_PLIEGO
-  motivo: Expediente de 675.000 € con lotes; hay que ver en el pliego qué lotes < 70.000 € son de software
-  autor: revisión conjunta
+  decision: TECNOLOGIA_GENERAL
+  pliego_leido: true
+  motivo: "Solo el lote C (redes, comunicaciones e información ciudadana; 68.471,13 € sin IVA) queda por debajo de 70.000 €, y es de redes y sistemas audiovisuales; el lote de software (E, plataforma municipal de gestión urbana) es de 96.038,57 € y no entra por importe (PPT p. 4 y 43)"
+  autor: lectura del pliego
   fecha: 2026-12-02
 
 - id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009380
@@ -88,4 +91,31 @@
   decision: TECNOLOGIA_GENERAL
   motivo: Sistema de videovigilancia (hardware de seguridad)
   autor: revisión conjunta
+  fecha: 2026-12-02
+
+# Niveles confirmados con el pliego (criterio: SaaS implantado o plataforma configurada = núcleo;
+# licencias, suscripción o soporte de software comercial sin desarrollo = licencias).
+
+- id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927
+  expediente: 2026000129/SERV/HAC
+  decision: INCLUIR
+  nivel: licencias
+  motivo: "Mantenimiento, licencias y soporte de software comercial (VIDsigner y Evalos 8), sin desarrollo; las tabletas son secundarias (PCAP p. 3, PPT p. 6-9)"
+  autor: lectura del pliego
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009401
+  expediente: 2026-065
+  decision: INCLUIR
+  nivel: nucleo
+  motivo: "Implantación del SaaS A3INNUVA: análisis funcional, configuración, migración de datos y puesta en funcionamiento, más mantenimiento (PPT p. 1-2)"
+  autor: lectura del pliego
+  fecha: 2026-12-02
+
+- id: https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009879
+  expediente: 300/2026/00590
+  decision: INCLUIR
+  nivel: nucleo
+  motivo: "Plataforma web en arrendamiento (SaaS) personalizada con la imagen corporativa, accesible (RD 1112/2018) y con mantenimiento, más licencias de ebooks (PPT p. 1-2)"
+  autor: lectura del pliego
   fecha: 2026-12-02
