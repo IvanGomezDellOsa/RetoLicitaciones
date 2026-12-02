@@ -31,6 +31,6 @@ Las tres extracciones (`data/out/extract/`) pasan `pipeline validate`: todas las
 | | Anormalidad art. 85 RGLCAP (p. 9) | Igual (p. 9) | Coincide |
 | | Burgos 30.942 frente a 30.492 € (§4.3) | Igual (p. 4) | Coincide |
 | | No consta | **Dos lotes**: lote 1 VIDsigner 11.925 €, lote 2 Evalos 8 13.275 € (sin IVA, 3 años) | Nuevo |
-| | No consta | Cierre: el feed dice 10/12/2026; con 10 días hábiles desde el 25/11 sin el festivo del 8/12 saldría el 09/12 | Nuevo (a confirmar) |
+| | No consta | Cierre: el feed dice 10/12/2026; con 10 días hábiles desde el 25/11 cuadra, porque el 07/12 es festivo en Castilla y León (traslado de la Constitución) y el 08/12 es nacional | Nuevo (resuelto) |
 | | No consta | El PPT fija el inicio de los lotes el 01/11 y el 15/11/2026, antes de la publicación | Nuevo |
 | | Tema | Mantenimiento, licencias y soporte de software comercial (VIDsigner, Evalos 8); las tabletas son secundarias | Nivel licencias, no núcleo |

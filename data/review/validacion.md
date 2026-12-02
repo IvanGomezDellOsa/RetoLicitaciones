@@ -60,7 +60,7 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 ## 2026000129/SERV/HAC — OK (19 citas)
 - Aviso: Incoherencia interna del importe con IVA: el texto dice 30.942,00 € y la tabla 30.492,00 € (PCAP p. 4); 25.200 × 1,21 = 30.492, que coincide con el feed. Se toma 30.492,00 €.
 - Aviso: La fórmula del precio define Ofx y Ofi como porcentajes de baja: tal como está escrita (Ofx/Ofi), la oferta con menor baja obtendría más puntos que la de mayor baja. Se transcribe sin corregir (guía §6.5).
-- Aviso: El PCAP da el plazo como regla (10 días hábiles desde el día siguiente a la publicación, 23:59; con errata «23;59»). La fecha 10/12/2026 sale del feed; contando de lunes a viernes sin el festivo nacional del 8 de diciembre saldría el 09/12/2026, así que la fecha conviene confirmarla en el anuncio de la plataforma.
+- Aviso: El PCAP da el plazo como regla (10 días hábiles desde el día siguiente a la publicación, 23:59; con errata «23;59»). La fecha 10/12/2026 del feed es coherente con la regla: en Castilla y León el lunes 07/12/2026 es festivo (traslado del Día de la Constitución, Decreto 9/2025 de calendario laboral) y el 08/12 es festivo nacional, así que el décimo día hábil desde el 25/11 es el 10/12.
 - Aviso: El PPT (p. 6) fija el inicio de los lotes el 01/11/2026 y el 15/11/2026, antes de la publicación; prevé el acta de inicio si la formalización es posterior.
 - Aviso: Dos lotes no reflejados en la guía: lote 1 = 11.925 € y lote 2 = 13.275 € sin IVA (3 anualidades).
 - Aviso: Nivel: mantenimiento, licencias y soporte de dos productos de software comercial (VIDsigner y Evalos 8), sin desarrollo; las tabletas son un elemento secundario del lote 1. Se reclasifica de núcleo a licencias.
@@ -87,6 +87,6 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 
 ## 310/26 — OK (21 citas)
 - Aviso: Los datos concretos están en el cuadro de características (documento adicional), no en el PCAP, que es un modelo.
-- Aviso: El cuadro da el plazo como regla (10 días hábiles desde la publicación, 23:59); la fecha 10/12/2026 sale del feed. Contando días hábiles de lunes a viernes desde el 25/11 sin el festivo del 8/12 saldría el 09/12: conviene confirmar la fecha en el anuncio.
+- Aviso: El cuadro da el plazo como regla (10 días hábiles desde la publicación, 23:59); la fecha 10/12/2026 sale del feed. Es coherente con la regla: en Cantabria el lunes 07/12/2026 es festivo (traslado del Día de la Constitución, calendario publicado en el BOC del 11/12/2025) y el 08/12 es festivo nacional, así que el décimo día hábil desde el 25/11 es el 10/12.
 - Aviso: El criterio de experiencia valora la trayectoria de la empresa (años como partner, entornos y técnicos certificados) y se puntúa por tramos.
 - Aviso: Nivel licencias: renovación de licencias de software comercial con una bolsa accesoria de horas; el PPT descarta expresamente pasar a SaaS.
