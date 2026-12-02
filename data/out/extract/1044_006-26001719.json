@@ -1,0 +1,97 @@
+{
+ "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997736",
+ "expediente": "006_26001719",
+ "base": "1044",
+ "carpeta": "1044_006-26001719",
+ "documentos": {
+  "PCAP": "01_PCAP_006-26001719-PCAP",
+  "PPT": "02_PPT_006-26001719-PPT"
+ },
+ "procedimiento_pliego": "Abierto (art. 156 LCSP) con varios criterios; sujeto a regulación armonizada",
+ "que_piden": {
+  "resumen": "Oficina técnica especializada que planifica, coordina y hace el seguimiento de los proyectos web del Institut de Cultura de Barcelona (ICUB) y da apoyo técnico para definir y validar soluciones tecnológicas digitales, con un ingeniero sénior/coordinador y un ingeniero júnior. El servicio no incluye en ningún caso la realización directa de desarrollos tecnológicos.",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 3, "cita": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment"},
+   {"doc": "PCAP", "pagina": 3, "cita": "sense incloure en cap cas la realització directa de desenvolupaments tecnològics"},
+   {"doc": "PPT", "pagina": 3, "cita": "garantir la correcta planificació, coordinació i seguiment dels projectes web de l’ICUB"}
+  ]
+ },
+ "cuanto_pagan": {
+  "sin_iva": 57953.80,
+  "con_iva": 70124.10,
+  "tipo_iva": "21%",
+  "valor_estimado": 278178.24,
+  "duracion": "1 año desde el 1 de enero de 2027 (o desde la fecha del acta de inicio, si es posterior)",
+  "prorrogas": "Hasta 3 años adicionales, obligatorias para la empresa si se avisan con 2 meses de antelación; prórroga excepcional de hasta 9 meses si no se ha formalizado el nuevo contrato",
+  "forma_pago": "Factura electrónica mensual por las prestaciones ejecutadas en el mes, a precios unitarios (máx. 66,44 €/h sénior/coordinador y 27,18 €/h júnior)",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 4, "cita": "és de 70.124,10 euros (IVA inclòs), amb el desglossament següent: • 57.953,80 euros, pressupost net"},
+   {"doc": "PCAP", "pagina": 4, "cita": "Preu hora enginyer sènior / coordinador: 66,44 €"},
+   {"doc": "PCAP", "pagina": 4, "cita": "Preu hora enginyer junior: 27,18 €"},
+   {"doc": "PCAP", "pagina": 6, "cita": "El VEC és de 278.178,24 euros (IVA exclòs)."},
+   {"doc": "PCAP", "pagina": 7, "cita": "La durada del contracte serà d’1 any comptador a partir del dia 1 de gener de 2027"},
+   {"doc": "PCAP", "pagina": 7, "cita": "Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals."},
+   {"doc": "PCAP", "pagina": 28, "cita": "La contractista ha de presentar la factura electrònica corresponent a les prestacions executades en el període d’un mes."}
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {"criterio": "B1. Propuesta metodológica y de organización del servicio", "tipo": "juicio_valor", "puntos": 15,
+    "como_se_calcula": "Plan de trabajo (máx. 15 páginas) valorado con la escala Excel·lent 100 %, Molt bona 80 %, Bona 60 %, Acceptable 40 %, Insuficient 0 %; subcriterios: metodología 6, organización 5, adaptación al contexto ICUB 4",
+    "fuentes": [{"doc": "PCAP", "pagina": 19, "cita": "10.3.1. CRITERI B1. Proposta metodològica i d’organització del servei. Puntuació màxima de 15 punts."},
+                {"doc": "PCAP", "pagina": 18, "cita": "Excel·lent 100% Molt bona 80% Bona 60% Acceptable 40% Insuficient 0%"}]},
+   {"criterio": "B2. Propuesta de coordinación y gobernanza del servicio", "tipo": "juicio_valor", "puntos": 15,
+    "como_se_calcula": "Misma escala; subcriterios: gobernanza y toma de decisiones 5, coordinación entre agentes 5, gestión de dependencias 5",
+    "fuentes": [{"doc": "PCAP", "pagina": 19, "cita": "10.3.2. CRITERI B2. Proposta de coordinació i governança del servei. Puntuació màxima de 15 punts."}]},
+   {"criterio": "B3. Propuesta técnica en definición de soluciones digitales", "tipo": "juicio_valor", "puntos": 15,
+    "como_se_calcula": "Misma escala; subcriterios: análisis de necesidades 5, criterios técnicos y calidad 6, integración en el ecosistema tecnológico 4",
+    "fuentes": [{"doc": "PCAP", "pagina": 20, "cita": "10.3.3. CRITERI B3. Proposta tècnica en definició de solucions digitals. Puntuació màxima de 15 punts."}]},
+   {"criterio": "C1. Oferta económica (precios unitarios)", "tipo": "formula", "puntos": 25,
+    "como_se_calcula": "15 puntos al precio/hora sénior-coordinador (máx. 66,44 €/h) y 10 al precio/hora júnior (máx. 27,18 €/h), cada uno con la fórmula lineal sobre el precio unitario máximo (ver formula_precio)",
+    "fuentes": [{"doc": "PCAP", "pagina": 21, "cita": "Preu/hora enginyer sènior/ coordinador 15 punts 66,44 €/h"},
+                {"doc": "PCAP", "pagina": 21, "cita": "Preu / hora enginyer junior 10 punts 27,18 €/h"}]},
+   {"criterio": "C2. Mejora en los mecanismos de seguimiento de los proyectos", "tipo": "formula", "puntos": 10,
+    "como_se_calcula": "Sí/no por compromiso: sistema de indicadores avanzado 5 puntos; monitorización automatizada (dashboards, integración) 5 puntos",
+    "fuentes": [{"doc": "PCAP", "pagina": 21, "cita": "10.4.2. CRITERI C2. Millora en els mecanismes de seguiment dels projectes Puntuació màxima de 10 punts."}]},
+   {"criterio": "C3. Mejora en la periodicidad y detalle del reporting", "tipo": "formula", "puntos": 10,
+    "como_se_calcula": "Informe quincenal adicional 3 puntos o semanal adicional 5 puntos; informes ejecutivos con riesgos, desviaciones y medidas correctoras 5 puntos",
+    "fuentes": [{"doc": "PCAP", "pagina": 22, "cita": "10.4.3. CRITERI C3. Millora en la periodicitat i detall del reporting Puntuació màxima de 10 punts."}]},
+   {"criterio": "C4. Mejora en la gestión de riesgos e incidencias", "tipo": "formula", "puntos": 10,
+    "como_se_calcula": "Clasificación y priorización de incidencias 3 puntos; procedimientos de respuesta y escalado 3 puntos; registro y trazabilidad integrado en herramientas corporativas 4 puntos",
+    "fuentes": [{"doc": "PCAP", "pagina": 22, "cita": "10.4.4. CRITERI C4. Millora en la gestió de riscos i incidències Puntuació màxima de 10 punts."}]}
+  ],
+  "total": 100,
+  "formula_precio": {
+   "texto": "((Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unitari ofert)) x Punts màx = Puntuació resultant",
+   "tipo_canonico": "lineal_presupuesto",
+   "fuentes": [{"doc": "PCAP", "pagina": 21, "origen": "imagen", "cita": "(Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unitari ofert) x Punts màx = Puntuació resultant"},
+               {"doc": "PCAP", "pagina": 21, "cita": "a la resta d’empreses licitadores la distribució de la puntuació es farà aplicant la següent fórmula"}]
+  },
+  "umbral_tecnico": "No consta en el pliego",
+  "anormalidad": {
+   "texto": "Presuntamente anormales las ofertas más de un 10 % por debajo de la media aritmética de las ofertas presentadas; con un único licitador, una baja superior al 20 % respecto del presupuesto neto de licitación",
+   "tipo": "media",
+   "fuentes": [{"doc": "PCAP", "pagina": 23, "cita": "aquelles que presentin un diferencial de 10% per sota de la mitjana aritmètica de les ofertes presentades i, en cas de tractar-se d’un únic licitador, aquelles que representin una baixada de preu superior al 20% respecte del pressupost net de licitació."}]
+  }
+ },
+ "cierre": {
+  "fecha": "2026-12-28",
+  "hora": "12:00",
+  "zona": "Europe/Madrid",
+  "donde": "Exclusivamente en el Portal de contratación electrónica del Ayuntamiento de Barcelona (seuelectronica.ajuntament.barcelona.cat/licitacioelectronica); no en PLACSP",
+  "fuentes": [
+   {"doc": "PCAP", "pagina": 14, "cita": "El límit horari per presentar les ofertes és les 12:00 hores del darrer dia establert com a data final del termini."},
+   {"doc": "PCAP", "pagina": 14, "cita": "La presentació de l’oferta es farà exclusivament a través del Portal de contractació electrònica de l’Ajuntament de Barcelona:"},
+   {"doc": "PCAP", "pagina": 14, "cita": "prevaldrà la indicada en el DOUE."},
+   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-28, EndTime 12:00:00"}
+  ]
+ },
+ "avisos": [
+  "El PCAP no fija la fecha de cierre: remite al anuncio del perfil (mínimo 30 días naturales desde el envío al DOUE) y fija la hora (12:00). La fecha 28/12/2026 sale del feed. Si el DOUE y el perfil difieren, prevalece el DOUE.",
+  "La fórmula del precio está pegada como imagen en el PCAP p. 21 (pdftotext no la ve); se transcribe desde la página renderizada, con la errata «unitati» del original.",
+  "Órgano: el feed dice «Institut de Cultura de Barcelona»; el PCAP (p. 7) dice que el órgano de contratación es la Gerència de l'ICUB por delegación.",
+  "Juicio de valor 45 % (> 40 %), justificado en el PCAP (p. 17) por tratarse de prestaciones intelectuales.",
+  "Con IVA (70.124,10 €) y valor estimado (278.178,24 €) superan 70.000 €; entra por el presupuesto sin IVA (decisión D4).",
+  "Incluida con la marca «sin desarrollo directo» (revisión conjunta): es una oficina técnica de proyectos web y el pliego excluye desarrollar."
+ ]
+}

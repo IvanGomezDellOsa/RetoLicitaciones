@@ -2,6 +2,23 @@
 
 Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra el pliego.
 
+## 006_26001719 — OK (26 citas)
+- Aviso: El PCAP no fija la fecha de cierre: remite al anuncio del perfil (mínimo 30 días naturales desde el envío al DOUE) y fija la hora (12:00). La fecha 28/12/2026 sale del feed. Si el DOUE y el perfil difieren, prevalece el DOUE.
+- Aviso: La fórmula del precio está pegada como imagen en el PCAP p. 21 (pdftotext no la ve); se transcribe desde la página renderizada, con la errata «unitati» del original.
+- Aviso: Órgano: el feed dice «Institut de Cultura de Barcelona»; el PCAP (p. 7) dice que el órgano de contratación es la Gerència de l'ICUB por delegación.
+- Aviso: Juicio de valor 45 % (> 40 %), justificado en el PCAP (p. 17) por tratarse de prestaciones intelectuales.
+- Aviso: Con IVA (70.124,10 €) y valor estimado (278.178,24 €) superan 70.000 €; entra por el presupuesto sin IVA (decisión D4).
+- Aviso: Incluida con la marca «sin desarrollo directo» (revisión conjunta): es una oficina técnica de proyectos web y el pliego excluye desarrollar.
+
+## 2026000129/SERV/HAC — OK (19 citas)
+- Aviso: Incoherencia interna del importe con IVA: el texto dice 30.942,00 € y la tabla 30.492,00 € (PCAP p. 4); 25.200 × 1,21 = 30.492, que coincide con el feed. Se toma 30.492,00 €.
+- Aviso: La fórmula del precio define Ofx y Ofi como porcentajes de baja: tal como está escrita (Ofx/Ofi), la oferta con menor baja obtendría más puntos que la de mayor baja. Se transcribe sin corregir (guía §6.5).
+- Aviso: El PCAP da el plazo como regla (10 días hábiles desde el día siguiente a la publicación, 23:59; con errata «23;59»). La fecha 10/12/2026 sale del feed; contando de lunes a viernes sin el festivo nacional del 8 de diciembre saldría el 09/12/2026, así que la fecha conviene confirmarla en el anuncio de la plataforma.
+- Aviso: El PPT (p. 6) fija el inicio de los lotes el 01/11/2026 y el 15/11/2026, antes de la publicación; prevé el acta de inicio si la formalización es posterior.
+- Aviso: Dos lotes no reflejados en la guía: lote 1 = 11.925 € y lote 2 = 13.275 € sin IVA (3 anualidades).
+- Aviso: Nivel: mantenimiento, licencias y soporte de dos productos de software comercial (VIDsigner y Evalos 8), sin desarrollo; las tabletas son un elemento secundario del lote 1. Se reclasifica de núcleo a licencias.
+- Aviso: ProcedureCode 14 en el feed: el PCAP confirma «Abierto Simplificado Abreviado (art. 159.6 LCSP)».
+
 ## 2026CONTRA000112 — OK (16 citas)
 - Aviso: El PCAP da el plazo como regla (15 días naturales desde el día siguiente a la publicación del 24/11/2026, es decir, hasta el 09/12/2026) y no fija hora; la hora 23:59 sale del feed.
 - Aviso: El PPT (p. 3) dice «tres suscripciones por tres meses» donde el PCAP (p. 4) dice «por tres años»: errata del PPT; manda el PCAP.
