@@ -6,7 +6,7 @@ Los namespaces se resuelven con `{*}` para no acoplarse a los prefijos. Las URIs
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Iterator
+from typing import BinaryIO, Iterator
 
 from lxml import etree
 
@@ -185,9 +185,9 @@ def parse_entry(entry: etree._Element) -> dict:
     }
 
 
-def iter_feed(path: Path) -> Iterator[tuple[str, dict]]:
-    """Recorre un .atom en streaming. Devuelve ("entry", {id, version}) o ("deleted", {ref, when, tipo})."""
-    for _, el in etree.iterparse(str(path), events=("end",), tag=(ATOM_ENTRY, TOMBSTONE), huge_tree=True):
+def iter_feed(path: Path | BinaryIO) -> Iterator[tuple[str, dict]]:
+    """Recorre un .atom (ruta o archivo abierto, p. ej. dentro de un ZIP) en streaming. Devuelve ("entry", {id, version}) o ("deleted", {ref, when, tipo})."""
+    for _, el in etree.iterparse(str(path) if isinstance(path, Path) else path, events=("end",), tag=(ATOM_ENTRY, TOMBSTONE), huge_tree=True):
         if el.tag == TOMBSTONE:
             comment = el.find("{*}comment")
             yield "deleted", {"ref": el.get("ref"), "when": el.get("when"),

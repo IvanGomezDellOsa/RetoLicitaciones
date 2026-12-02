@@ -10,7 +10,7 @@ from datetime import date
 import pytest
 
 from pipeline import ingest, selection
-from pipeline.paths import FEEDS, RAW, read_json
+from pipeline.paths import FEEDS, RAW, read_json, read_jsonl_gz
 
 FECHA = date(2026, 11, 24)
 pytestmark = pytest.mark.skipif(not all((RAW / d).is_dir() for d in FEEDS.values()), reason="falta data/raw")
@@ -69,3 +69,11 @@ def test_historial_sobrescrito_excluido(dia):
 
 def test_diferencia_con_la_copia_de_la_guia(dia):
     assert "CUCDCV-2026-19" in expedientes(dia)
+
+
+def test_doue_frente_a_perfil_cambia_cuatro_expedientes():
+    """Usando solo la fecha del perfil del contratante el total no cambia, pero 4 expedientes cambian de día."""
+    dia = FECHA.isoformat()
+    cambian = {e["actual"]["expediente"] for e in read_jsonl_gz(ingest.EXPEDIENTES)
+               if (selection.fecha_publicacion(e) == dia) != (selection.fecha_publicacion(e, solo_perfil=True) == dia)}
+    assert cambian == {"A/SUM-034878/2026", "A/SUM-022251/2026", "PcPG/2026/829643", "PcPG/2026/829642"}

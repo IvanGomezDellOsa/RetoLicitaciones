@@ -626,6 +626,11 @@
    "sha256": "ff8c829a916a1b2a05d6e5813e93f8f62045065f28486b8fa743771fb995a20b"
   },
   {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202610.zip",
+   "bytes": 14837358,
+   "sha256": "2419be204a2df4ec6e15cc2fb9347b525e4cbef7f289580560a3901b86d01a9f"
+  },
+  {
    "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores.atom",
    "bytes": 4109400,
    "sha256": "311d1baf7eb7a36a8af99bb0b1e12913970fc82c63482686ab476ae79dc25bb5"
