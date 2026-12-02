@@ -8,56 +8,143 @@
   "PPT": "02_PPT_5994839-CO-Pliego-Prescripciones-Tecnicas-Particulares"
  },
  "procedimiento_pliego": "Abierto supersimplificado (abreviado, art. 159.6 LCSP), tramitación anticipada",
+ "objeto_corto": "Soporte y mantenimiento 2027-2029 de 10 licencias perpetuas de la herramienta de desarrollo CA Plex 7",
  "que_piden": {
   "resumen": "Soporte y mantenimiento de primer nivel, en castellano, de 10 licencias perpetuas de CA Plex 7 (herramienta de desarrollo con la que el Ayuntamiento de Vitoria-Gasteiz mantiene aplicaciones propias) del 1 de enero de 2027 al 31 de diciembre de 2029. El adjudicatario debe ser distribuidor autorizado y estar homologado por Broadcom.",
   "fuentes": [
-   {"doc": "PPT", "pagina": 2, "cita": "el 31 de diciembre de 2029 de 10 licencias CA-Plex 7 perpetuas que el Ayuntamiento de Vitoria-Gasteiz tiene en"},
-   {"doc": "PPT", "pagina": 2, "cita": "El Ayuntamiento de Vitoria-Gasteiz dispone de patrimonio de aplicaciones en CA Plex 7.2.x de las que es"},
-   {"doc": "PPT", "pagina": 2, "cita": "Que la empresa esté homologada por Broadcom para dar soporte de CA-Plex."}
+   {
+    "doc": "PPT",
+    "pagina": 2,
+    "cita": "el 31 de diciembre de 2029 de 10 licencias CA-Plex 7 perpetuas que el Ayuntamiento de Vitoria-Gasteiz tiene en"
+   },
+   {
+    "doc": "PPT",
+    "pagina": 2,
+    "cita": "El Ayuntamiento de Vitoria-Gasteiz dispone de patrimonio de aplicaciones en CA Plex 7.2.x de las que es"
+   },
+   {
+    "doc": "PPT",
+    "pagina": 2,
+    "cita": "Que la empresa esté homologada por Broadcom para dar soporte de CA-Plex."
+   }
   ]
  },
  "cuanto_pagan": {
   "sin_iva": 44628.09,
-  "con_iva": 54000.00,
+  "con_iva": 54000.0,
   "tipo_iva": "21%",
   "valor_estimado": 44628.09,
   "duracion": "36 meses, del 1 de enero de 2027 al 31 de diciembre de 2029",
   "prorrogas": "No",
   "forma_pago": "Pago anual, sin abonos a cuenta (18.000 € con IVA por anualidad), con factura electrónica",
   "fuentes": [
-   {"doc": "PCAP", "pagina": 6, "cita": "Tipo de licitación: 44.628,09 €"},
-   {"doc": "PCAP", "pagina": 6, "cita": "IVA: 9.371,91 €"},
-   {"doc": "PCAP", "pagina": 6, "cita": "54.000,00 €"},
-   {"doc": "PCAP", "pagina": 6, "cita": "Valor estimado del contrato (IVA excluido) 44.628,09 €"},
-   {"doc": "PCAP", "pagina": 6, "cita": "Plazos de ejecución y plazos parciales: 36 meses desde el 1 de enero de 2027 al 31 de diciembre de 2029."},
-   {"doc": "PCAP", "pagina": 6, "cita": "Prórrogas: No."},
-   {"doc": "PCAP", "pagina": 8, "cita": "Periodicidad del pago: Pago anual"}
+   {
+    "doc": "PCAP",
+    "pagina": 6,
+    "cita": "Tipo de licitación: 44.628,09 €"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 6,
+    "cita": "IVA: 9.371,91 €"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 6,
+    "cita": "54.000,00 €"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 6,
+    "cita": "Valor estimado del contrato (IVA excluido) 44.628,09 €"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 6,
+    "cita": "Plazos de ejecución y plazos parciales: 36 meses desde el 1 de enero de 2027 al 31 de diciembre de 2029."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 6,
+    "cita": "Prórrogas: No."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 8,
+    "cita": "Periodicidad del pago: Pago anual"
+   }
   ]
  },
  "baremo": {
   "criterios": [
-   {"criterio": "Oferta económica", "tipo": "formula", "puntos": 75,
+   {
+    "criterio": "Oferta económica",
+    "tipo": "formula",
+    "puntos": 75,
     "como_se_calcula": "Puntuación = puntuación máxima × (baja de la oferta / baja máxima); si la mayor baja es inferior al 10 %, se toma 10 %",
-    "fuentes": [{"doc": "PCAP", "pagina": 11, "cita": "CRITERIO : Oferta económica Puntuación Máxima: máximo 75,00 puntos"}]},
-   {"criterio": "Mejora 2.1: años de experiencia por encima de 5", "tipo": "formula", "puntos": 10,
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 11,
+      "cita": "CRITERIO : Oferta económica Puntuación Máxima: máximo 75,00 puntos"
+     }
+    ]
+   },
+   {
+    "criterio": "Mejora 2.1: años de experiencia por encima de 5",
+    "tipo": "formula",
+    "puntos": 10,
     "como_se_calcula": "2 puntos por cada año de experiencia que supere los 5 (sin fracciones)",
-    "fuentes": [{"doc": "PCAP", "pagina": 11, "cita": "2.1. 2 puntos por año de experiencia que supere los 5 años (no se admiten fracciones de año)"}]},
-   {"criterio": "Mejora 2.2: consultas fuera del soporte oficial", "tipo": "formula", "puntos": 15,
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 11,
+      "cita": "2.1. 2 puntos por año de experiencia que supere los 5 años (no se admiten fracciones de año)"
+     }
+    ]
+   },
+   {
+    "criterio": "Mejora 2.2: consultas fuera del soporte oficial",
+    "tipo": "formula",
+    "puntos": 15,
     "como_se_calcula": "0,5 puntos por cada consulta que pueda hacerse fuera del soporte oficial durante el contrato",
-    "fuentes": [{"doc": "PCAP", "pagina": 11, "cita": "2.2. 0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de"}]}
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 11,
+      "cita": "2.2. 0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de"
+     }
+    ]
+   }
   ],
   "total": 100,
   "formula_precio": {
    "texto": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima). Baja oferta = porcentaje de baja de la oferta a valorar; Baja máxima = mayor porcentaje de baja de las ofertas presentadas; si es inferior a un 10 %, el parámetro será 10 %",
    "tipo_canonico": "lineal_presupuesto",
-   "fuentes": [{"doc": "PCAP", "pagina": 11, "cita": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima)"},
-               {"doc": "PCAP", "pagina": 11, "cita": "Cuando el mayor porcentaje de baja ofertado por las ofertas admitidas sea inferior a un 10% el valor de este"}]
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 11,
+     "cita": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima)"
+    },
+    {
+     "doc": "PCAP",
+     "pagina": 11,
+     "cita": "Cuando el mayor porcentaje de baja ofertado por las ofertas admitidas sea inferior a un 10% el valor de este"
+    }
+   ]
   },
   "umbral_tecnico": "No procede (sin criterios de juicio de valor)",
   "anormalidad": {
    "texto": "Art. 85 RGLCAP por remisión del PCAP (art. 149 LCSP); en grupos de empresas solo cuenta la oferta más baja",
    "tipo": "rglcap85_remision",
-   "fuentes": [{"doc": "PCAP", "pagina": 13, "cita": "en aplicación de los criterios objetivos establecidos en el artículo 85 del RGLCSP."}]
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 13,
+     "cita": "en aplicación de los criterios objetivos establecidos en el artículo 85 del RGLCSP."
+    }
+   ]
   }
  },
  "cierre": {
@@ -66,8 +153,16 @@
   "zona": "Europe/Madrid",
   "donde": "Solo electrónicamente en la Plataforma de Contratación Pública de Euskadi (www.contratacion.euskadi.eus), con certificado digital, antes de la fecha y hora del anuncio",
   "fuentes": [
-   {"doc": "PCAP", "pagina": 5, "cita": "de forma electrónica a través de la Plataforma de contratación de Euskadi antes de la fecha y hora"},
-   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-16, EndTime 14:00:00"}
+   {
+    "doc": "PCAP",
+    "pagina": 5,
+    "cita": "de forma electrónica a través de la Plataforma de contratación de Euskadi antes de la fecha y hora"
+   },
+   {
+    "doc": "feed",
+    "pagina": null,
+    "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-16, EndTime 14:00:00"
+   }
   ]
  },
  "avisos": [

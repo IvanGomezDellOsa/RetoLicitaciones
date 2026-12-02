@@ -8,46 +8,97 @@
   "PPT": "02_PPT_PPT-2611MS04"
  },
  "procedimiento_pliego": "Obert més simplificat (abreujat, art. 159.6 LCSP)",
+ "objeto_corto": "Renovación por un año de las suscripciones de Red Hat Enterprise Linux (17) y JBoss EAP (1)",
  "que_piden": {
   "resumen": "Renovación por un año más de las suscripciones de Red Hat de la Corporació Catalana de Mitjans Audiovisuals: 17 Red Hat Enterprise Linux Server Standard y 1 Red Hat JBoss Enterprise Application Platform de 16 núcleos, cuyo mantenimiento vence el 14/01/2027.",
   "fuentes": [
-   {"doc": "PCAP", "pagina": 18, "cita": "del subministrament de la subscripció de les llicències dels productes de RedHat."},
-   {"doc": "PPT", "pagina": 1, "cita": "Renovar per una any més les subscripcions de les llicències de RedHat."},
-   {"doc": "PPT", "pagina": 1, "cita": "17 Red Hat Enterprise Linux Server, Standard (Physical or 14/01/2027"}
+   {
+    "doc": "PCAP",
+    "pagina": 18,
+    "cita": "del subministrament de la subscripció de les llicències dels productes de RedHat."
+   },
+   {
+    "doc": "PPT",
+    "pagina": 1,
+    "cita": "Renovar per una any més les subscripcions de les llicències de RedHat."
+   },
+   {
+    "doc": "PPT",
+    "pagina": 1,
+    "cita": "17 Red Hat Enterprise Linux Server, Standard (Physical or 14/01/2027"
+   }
   ]
  },
  "cuanto_pagan": {
-  "sin_iva": 22000.00,
-  "con_iva": 26620.00,
+  "sin_iva": 22000.0,
+  "con_iva": 26620.0,
   "tipo_iva": "21%",
-  "valor_estimado": 22000.00,
+  "valor_estimado": 22000.0,
   "duracion": "1 año",
   "prorrogas": "No",
   "forma_pago": "Transferencia el día 30 del mes siguiente al de la factura (factura electrónica por e.FACT); sin condiciones especiales de pago",
   "fuentes": [
-   {"doc": "PCAP", "pagina": 18, "cita": "B1. Valor estimat del contracte: 22.000,00 €, IVA no inclòs."},
-   {"doc": "PCAP", "pagina": 18, "cita": "B2. Pressupost base de licitació: 22.000,00 € + 21% IVA = 26.620,00€"},
-   {"doc": "PCAP", "pagina": 19, "cita": "Durada inicial: 1 any"},
-   {"doc": "PCAP", "pagina": 8, "cita": "La CCMA, SA efectuarà els pagaments per transferència bancària al compte indicat per l’adjudicatari, el dia 30 del mes següent al de la data de la factura."}
+   {
+    "doc": "PCAP",
+    "pagina": 18,
+    "cita": "B1. Valor estimat del contracte: 22.000,00 €, IVA no inclòs."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 18,
+    "cita": "B2. Pressupost base de licitació: 22.000,00 € + 21% IVA = 26.620,00€"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 19,
+    "cita": "Durada inicial: 1 any"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 8,
+    "cita": "La CCMA, SA efectuarà els pagaments per transferència bancària al compte indicat per l’adjudicatari, el dia 30 del mes següent al de la data de la factura."
+   }
   ]
  },
  "baremo": {
   "criterios": [
-   {"criterio": "Preu (proposició econòmica)", "tipo": "formula", "puntos": 100,
+   {
+    "criterio": "Preu (proposició econòmica)",
+    "tipo": "formula",
+    "puntos": 100,
     "como_se_calcula": "P = N · (Om / Ov): máxima puntuación a la oferta más baja y el resto proporcional; una oferta de 0 € se toma como 1 €",
-    "fuentes": [{"doc": "PCAP", "pagina": 20, "cita": "Criteris automàtics: Preu Fins a 100 punts"}]}
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 20,
+      "cita": "Criteris automàtics: Preu Fins a 100 punts"
+     }
+    ]
+   }
   ],
   "total": 100,
   "formula_precio": {
    "texto": "P = N·(Om/Ov), on P representa la puntuació resultant, N és la puntuació màxima que es pot obtenir, Om és l’oferta més econòmica i Ov el preu de l’oferta que s’està puntuant.",
    "tipo_canonico": "proporcional_inversa",
-   "fuentes": [{"doc": "PCAP", "pagina": 20, "cita": "fórmula: P = N·(Om/Ov), on P representa la puntuació resultant, N és la puntuació màxima que es pot obtenir, Om és l’oferta més econòmica i Ov el preu de l’oferta que s’està puntuant."}]
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 20,
+     "cita": "fórmula: P = N·(Om/Ov), on P representa la puntuació resultant, N és la puntuació màxima que es pot obtenir, Om és l’oferta més econòmica i Ov el preu de l’oferta que s’està puntuant."
+    }
+   ]
   },
   "umbral_tecnico": "No procede (criterio único: precio)",
   "anormalidad": {
    "texto": "Oferta presuntamente anormal si es un 20 % inferior a la media de las ofertas presentadas (art. 149 LCSP); 5 días hábiles para justificar",
    "tipo": "media",
-   "fuentes": [{"doc": "PCAP", "pagina": 21, "cita": "quan una oferta sigui un 20% inferior al de la mitjana de les ofertes presentades"}]
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 21,
+     "cita": "quan una oferta sigui un 20% inferior al de la mitjana de les ofertes presentades"
+    }
+   ]
   }
  },
  "cierre": {
@@ -56,9 +107,21 @@
   "zona": "Europe/Madrid",
   "donde": "Solo por vía telemática en la Plataforma de Serveis de Contractació Pública de la Generalitat (perfil de contratante de la CCMA), con la herramienta Sobre Digital",
   "fuentes": [
-   {"doc": "PCAP", "pagina": 4, "cita": "Les propostes es podran presentar fins a les 13:00:59 hores del dia 9 de desembre del 2026"},
-   {"doc": "PCAP", "pagina": 4, "cita": "telemàtic a la Plataforma de la Contractació Pública de la Generalitat de Catalunya des del perfil del contractant de la CCMA, SA."},
-   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-09, EndTime 13:00:59"}
+   {
+    "doc": "PCAP",
+    "pagina": 4,
+    "cita": "Les propostes es podran presentar fins a les 13:00:59 hores del dia 9 de desembre del 2026"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 4,
+    "cita": "telemàtic a la Plataforma de la Contractació Pública de la Generalitat de Catalunya des del perfil del contractant de la CCMA, SA."
+   },
+   {
+    "doc": "feed",
+    "pagina": null,
+    "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-09, EndTime 13:00:59"
+   }
   ]
  },
  "avisos": [

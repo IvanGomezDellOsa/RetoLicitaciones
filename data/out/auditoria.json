@@ -3,7 +3,7 @@
  "criterios": {
   "fecha": "Primer anuncio de licitación (DOC_CN) del día, uniendo todas las versiones del expediente (643 + 1044)",
   "importe": "Presupuesto base de licitación sin IVA < 70.000 €",
-  "tema": "Desarrollo web, software e IA: niveles núcleo y licencias en la lista principal; hardware, administración de sistemas, redes y telecomunicaciones en Tecnología general"
+  "tema": "Desarrollo web, software e IA: niveles «Desarrollo, plataformas e IA» y «Licencias y suscripciones de software» en la lista principal; hardware, administración de sistemas, redes y telecomunicaciones en Tecnología general"
  },
  "conteos": {
   "por_base": {

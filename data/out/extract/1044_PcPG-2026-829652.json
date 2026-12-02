@@ -8,53 +8,133 @@
   "PPT": "02_PPT_FTC829652-1"
  },
  "procedimiento_pliego": "Abierto simplificado sumario (art. 159.6 LCSP), tramitación anticipada",
+ "objeto_corto": "Suscripción 2027-2029 a Invox Medical (dictado, transcripción e informes con IA) para el Instituto de Medicina Legal",
  "que_piden": {
   "resumen": "Renovación para 2027, 2028 y 2029 de la suscripción anual a Invox Medical (dictado por voz, transcripción automática de audio a texto y generación de informes estructurados con inteligencia artificial: Invox Dictation e Invox Aura) para el Instituto de Medicina Legal de Galicia, hasta 10 usuarios concurrentes o 3.000 informes al año. La solución ya está implantada y el pliego justifica la referencia a esta marca por continuidad.",
   "fuentes": [
-   {"doc": "PPT", "pagina": 4, "cita": "El objeto de esta contratación es el suministro de las suscripciones anuales de la solución comercial “Invox Medical”"},
-   {"doc": "PPT", "pagina": 3, "cita": "la transcripción automática de audio a texto en tiempo real y la generación"},
-   {"doc": "PCAP", "pagina": 2, "cita": "generación asistida de informes estructurados mediante inteligencia artificial."},
-   {"doc": "PPT", "pagina": 4, "cita": "suministro para las anualidades 2027, 2028 y 2029, mediante la tramitación anticipada del gasto."}
+   {
+    "doc": "PPT",
+    "pagina": 4,
+    "cita": "El objeto de esta contratación es el suministro de las suscripciones anuales de la solución comercial “Invox Medical”"
+   },
+   {
+    "doc": "PPT",
+    "pagina": 3,
+    "cita": "la transcripción automática de audio a texto en tiempo real y la generación"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 2,
+    "cita": "generación asistida de informes estructurados mediante inteligencia artificial."
+   },
+   {
+    "doc": "PPT",
+    "pagina": 4,
+    "cita": "suministro para las anualidades 2027, 2028 y 2029, mediante la tramitación anticipada del gasto."
+   }
   ]
  },
  "cuanto_pagan": {
-  "sin_iva": 24000.00,
-  "con_iva": 29040.00,
+  "sin_iva": 24000.0,
+  "con_iva": 29040.0,
   "tipo_iva": "21%",
-  "valor_estimado": 24000.00,
+  "valor_estimado": 24000.0,
   "duracion": "3 años desde la activación de las suscripciones (fecha del acta de recepción)",
   "prorrogas": "No",
   "forma_pago": "3 facturas, una por anualidad (9.680 € con IVA cada una), tras confirmarse la activación anual del software; precio por precios unitarios",
   "fuentes": [
-   {"doc": "PCAP", "pagina": 2, "cita": "24,000.00 €"},
-   {"doc": "PCAP", "pagina": 2, "cita": "2.2. IVA 5.040,00 €"},
-   {"doc": "PCAP", "pagina": 3, "cita": "Valor estimado: 24.000,00 €"},
-   {"doc": "PCAP", "pagina": 4, "cita": "2027 9,680.00 €"},
-   {"doc": "PCAP", "pagina": 1, "cita": "Prórroga: No"},
-   {"doc": "PCAP", "pagina": 7, "cita": "La vigencia del contrato será de 3 años a contar desde el día en"},
-   {"doc": "PCAP", "pagina": 9, "cita": "El pago se hará en 3 facturas, correspondiendo a las 3 anualidades previstas,"}
+   {
+    "doc": "PCAP",
+    "pagina": 2,
+    "cita": "24,000.00 €"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 2,
+    "cita": "2.2. IVA 5.040,00 €"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 3,
+    "cita": "Valor estimado: 24.000,00 €"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 4,
+    "cita": "2027 9,680.00 €"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 1,
+    "cita": "Prórroga: No"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 7,
+    "cita": "La vigencia del contrato será de 3 años a contar desde el día en"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 9,
+    "cita": "El pago se hará en 3 facturas, correspondiendo a las 3 anualidades previstas,"
+   }
   ]
  },
  "baremo": {
   "criterios": [
-   {"criterio": "Precio", "tipo": "formula", "puntos": 100,
+   {
+    "criterio": "Precio",
+    "tipo": "formula",
+    "puntos": 100,
     "como_se_calcula": "Con una sola oferta, 100 puntos; con 2 a 5 ofertas, Vi = 100 × (Bi/Be)^(1/(8−n)); con más de 5, Vi = 100 × (Bi/Be)^(1/2), siendo Bi la baja de la oferta, Be la baja más alta y n el número de ofertas admitidas",
-    "fuentes": [{"doc": "PCAP", "pagina": 6, "cita": "En función de la proposición económica, las ofertas se puntuarán entre 0 y 100 puntos"},
-                {"doc": "PCAP", "pagina": 6, "cita": "Be = Baja de la propuesta más económica de todas las admitidas"}]}
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 6,
+      "cita": "En función de la proposición económica, las ofertas se puntuarán entre 0 y 100 puntos"
+     },
+     {
+      "doc": "PCAP",
+      "pagina": 6,
+      "cita": "Be = Baja de la propuesta más económica de todas las admitidas"
+     }
+    ]
+   }
   ],
   "total": 100,
   "formula_precio": {
    "texto": "2 a 5 ofertas: Vi = 100 × (Bi / Be)^(1/(8−n)); más de 5: Vi = 100 × (Bi / Be)^(1/2). Vi = valoración en escala 0-100; Bi = baja de la propuesta; Be = baja de la propuesta más económica; n = número de propuestas admitidas",
    "tipo_canonico": "no_lineal",
-   "fuentes": [{"doc": "PCAP", "pagina": 6, "origen": "imagen", "cita": "Vi = 100 × (Bi/Be)^(1/(8−n)) ∀ Bi; Vi = 100 × (Bi/Be)^(1/2) ∀ Bi"},
-               {"doc": "PCAP", "pagina": 6, "cita": "Bi = Baja de la propuesta para a que se quiere determinar la puntuación"}]
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 6,
+     "origen": "imagen",
+     "cita": "Vi = 100 × (Bi/Be)^(1/(8−n)) ∀ Bi; Vi = 100 × (Bi/Be)^(1/2) ∀ Bi"
+    },
+    {
+     "doc": "PCAP",
+     "pagina": 6,
+     "cita": "Bi = Baja de la propuesta para a que se quiere determinar la puntuación"
+    }
+   ]
   },
   "umbral_tecnico": "No procede (criterio único: precio); la propuesta técnica solo verifica mínimos del PPT y su incumplimiento excluye",
   "anormalidad": {
    "texto": "Presunción de temeridad si la baja Bi excede en 10 o más unidades porcentuales la «baja de referencia» Br. Con 5 o menos ofertas, Br es la baja media; con más de 5, la media de las bajas dentro del intervalo baja media ± desviación típica",
    "tipo": "media_desviacion",
-   "fuentes": [{"doc": "PCAP", "pagina": 8, "cita": "las proposiciones con una Bi que exceda en 10 o mas"},
-               {"doc": "PCAP", "pagina": 8, "cita": "En caso de que existan 5 o menos propuestas admitidas en el procedimiento de contratación:"}]
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 8,
+     "cita": "las proposiciones con una Bi que exceda en 10 o mas"
+    },
+    {
+     "doc": "PCAP",
+     "pagina": 8,
+     "cita": "En caso de que existan 5 o menos propuestas admitidas en el procedimiento de contratación:"
+    }
+   ]
   }
  },
  "cierre": {
@@ -63,9 +143,21 @@
   "zona": "Europe/Madrid",
   "donde": "Electrónicamente en el Sistema de Licitación Electrónica de la Xunta de Galicia (SILEX), www.conselleriadefacenda.es/silex",
   "fuentes": [
-   {"doc": "PCAP", "pagina": 7, "cita": "14:00 horas del día indicado en la publicación oficial"},
-   {"doc": "PCAP", "pagina": 7, "cita": "www.conselleriadefacenda.es/silex"},
-   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-11, EndTime 14:00:00"}
+   {
+    "doc": "PCAP",
+    "pagina": 7,
+    "cita": "14:00 horas del día indicado en la publicación oficial"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 7,
+    "cita": "www.conselleriadefacenda.es/silex"
+   },
+   {
+    "doc": "feed",
+    "pagina": null,
+    "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-11, EndTime 14:00:00"
+   }
   ]
  },
  "avisos": [

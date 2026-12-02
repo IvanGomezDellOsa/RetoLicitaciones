@@ -4,13 +4,13 @@
  "criterios": {
   "fecha": "Publicadas el día: primer anuncio de licitación (DOC_CN) en esa fecha, uniendo todas las versiones del expediente en los conjuntos 643 y 1044 de PLACSP.",
   "importe": "Presupuesto base de licitación sin IVA inferior a 70.000,00 €. Se muestran siempre sin IVA, con IVA y valor estimado; las banderas marcan lo que cruza el umbral por otra vía.",
-  "tema": "Desarrollo web, software e IA. Lista principal con dos niveles: «Desarrollo (núcleo)» (desarrollo, implantación, plataformas, IA) y «Licencias y suscripciones de software». Hardware, administración de sistemas, redes, telecomunicaciones y su mantenimiento van aparte, en «Tecnología general».",
+  "tema": "Desarrollo web, software e IA. Lista principal con dos niveles: «Desarrollo, plataformas e IA» (desarrollo, implantación, plataformas, IA) y «Licencias y suscripciones de software». Hardware, administración de sistemas, redes, telecomunicaciones y su mantenimiento van aparte, en «Tecnología general».",
   "fuentes_de_los_bloques": "Cada dato de los 4 bloques sale del pliego (PCAP, PPT, cuadro de características o anexos) con documento, página y cita literal; «No consta en el pliego» cuando no aparece."
  },
  "resumen": {
   "lista_principal": 13,
   "por_nivel": {
-   "Desarrollo (núcleo)": 4,
+   "Desarrollo, plataformas e IA": 4,
    "Licencias y suscripciones de software": 9
   },
   "tecnologia_general": 26,
@@ -53,8 +53,9 @@
    "motivo": "Jev: P(software)=0.98 (núcleo 0.97, licencias 0.01)",
    "origen_decision": "automatica",
    "nivel": "nucleo",
-   "nivel_texto": "Desarrollo (núcleo)",
+   "nivel_texto": "Desarrollo, plataformas e IA",
    "marcas": [],
+   "objeto_corto": "Sistema con IA para digitalizar y clasificar el archivo de RRHH y chatbot con IA generativa en la intranet municipal",
    "jev": {
     "core_software": 0.97,
     "software_license": 0.01,
@@ -303,8 +304,9 @@
    "motivo": "Plataforma web en arrendamiento (SaaS) personalizada con la imagen corporativa, accesible (RD 1112/2018) y con mantenimiento, más licencias de ebooks (PPT p. 1-2) (lectura del pliego, 2026-12-02)",
    "origen_decision": "revision_humana",
    "nivel": "nucleo",
-   "nivel_texto": "Desarrollo (núcleo)",
+   "nivel_texto": "Desarrollo, plataformas e IA",
    "marcas": [],
+   "objeto_corto": "Plataforma web de clubes de lectura virtuales para las bibliotecas municipales, con licencias de libros electrónicos",
    "jev": {
     "core_software": 0.33,
     "software_license": 0.64,
@@ -597,11 +599,12 @@
    "motivo": "Oficina técnica de los proyectos web del ICUB; el PPT excluye la realización directa de desarrollos tecnológicos (revisión conjunta, 2026-12-02)",
    "origen_decision": "revision_humana",
    "nivel": "nucleo",
-   "nivel_texto": "Desarrollo (núcleo)",
+   "nivel_texto": "Desarrollo, plataformas e IA",
    "marcas": [
     "indeterminada",
     "sin_desarrollo_directo"
    ],
+   "objeto_corto": "Oficina técnica para planificar, coordinar y dar seguimiento a los proyectos web del Institut de Cultura de Barcelona",
    "jev": {
     "core_software": 0.28,
     "software_license": 0.0,
@@ -908,8 +911,9 @@
    "motivo": "Implantación del SaaS A3INNUVA: análisis funcional, configuración, migración de datos y puesta en funcionamiento, más mantenimiento (PPT p. 1-2) (lectura del pliego, 2026-12-02)",
    "origen_decision": "revision_humana",
    "nivel": "nucleo",
-   "nivel_texto": "Desarrollo (núcleo)",
+   "nivel_texto": "Desarrollo, plataformas e IA",
    "marcas": [],
+   "objeto_corto": "Migración e implantación del SaaS de nóminas y RRHH A3INNUVA, con mantenimiento, soporte y formación",
    "jev": {
     "core_software": 0.31,
     "software_license": 0.69,
@@ -1202,6 +1206,7 @@
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
+   "objeto_corto": "Renovación por un año de la licencia ChemDraw (151 a 300 usuarios) para docencia, con soporte y actualizaciones",
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -1412,6 +1417,7 @@
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
+   "objeto_corto": "Renovación por un año de las suscripciones de Red Hat Enterprise Linux (17) y JBoss EAP (1)",
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -1595,6 +1601,7 @@
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
+   "objeto_corto": "Renovación de licencias de la plataforma documental DocuWare (2027-2029) con una bolsa de 50 horas técnicas",
    "jev": {
     "core_software": 0.08,
     "software_license": 0.91,
@@ -1832,6 +1839,7 @@
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
+   "objeto_corto": "Mantenimiento y soporte del software de firma biométrica VIDsigner y de control de presencia Evalos 8 (dos lotes)",
    "jev": {
     "core_software": 0.74,
     "software_license": 0.05,
@@ -2071,6 +2079,7 @@
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
+   "objeto_corto": "Suscripción 2027-2029 a Invox Medical (dictado, transcripción e informes con IA) para el Instituto de Medicina Legal",
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -2302,6 +2311,7 @@
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
+   "objeto_corto": "Suscripción de 36 meses a BIMcollab Zoom Pro (2 licencias) y BIMcollab Nexus (50 usuarios)",
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -2512,6 +2522,7 @@
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
+   "objeto_corto": "Suscripción de 3 años a tres licencias Autodesk AEC Collection para Urbanismo, con soporte técnico",
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -2714,6 +2725,7 @@
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
+   "objeto_corto": "Soporte y mantenimiento 2027-2029 de 10 licencias perpetuas de la herramienta de desarrollo CA Plex 7",
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -2943,6 +2955,7 @@
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
+   "objeto_corto": "Plataforma GLPI de tiques e inventario en SaaS durante 4 años para la Diputació y tres consejos comarcales",
    "jev": {
     "core_software": 0.12,
     "software_license": 0.88,

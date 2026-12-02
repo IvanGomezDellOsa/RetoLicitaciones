@@ -93,11 +93,14 @@ jev:
   reintentos: 5
   coste_usd_por_mtok_input: 0.042
 
-# Lista principal (decisión de alcance del 02/12/2026): núcleo (desarrollo, implantación, plataformas, IA) +
+# Lista principal (decisión de alcance del 02/12/2026): «Desarrollo, plataformas e IA» (código nucleo) +
 # licencias (suscripción, renovación o soporte de software comercial). El nivel se muestra siempre y la web ofrece
-# un filtro «solo desarrollo» (= nivel núcleo).
+# un filtro «solo desarrollo» (= nivel nucleo).
 lista_principal:
   niveles: [nucleo, licencias]
+  etiquetas:                 # texto que ven el Excel, el Markdown, el JSON y la web
+    nucleo: Desarrollo, plataformas e IA
+    licencias: Licencias y suscripciones de software
   filtro_solo_desarrollo: [nucleo]
 
 # Criterio de alcance: el reto pide «desarrollo web, software e inteligencia artificial». Hardware,

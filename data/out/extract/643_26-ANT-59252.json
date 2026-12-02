@@ -9,50 +9,117 @@
   "Anexos": "05_Adicional_04-ANEXOS-PCAP"
  },
  "procedimiento_pliego": "Abierto simplificado con valor estimado inferior a 60.000 € (supuesto del abreviado del art. 159.6 LCSP, deducido del umbral)",
+ "objeto_corto": "Renovación por un año de la licencia ChemDraw (151 a 300 usuarios) para docencia, con soporte y actualizaciones",
  "que_piden": {
   "resumen": "Renovación por un año de la licencia Signals ChemDraw University Edition Medium (151 a 300 usuarios) para la docencia en varios centros de la Universidad de Sevilla, con soporte técnico telefónico y actualizaciones automáticas de versión durante la vigencia.",
   "fuentes": [
-   {"doc": "Anexos", "pagina": 1, "cita": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte"},
-   {"doc": "PPT", "pagina": 1, "cita": "Soporte técnico telefónico para la Universidad durante la duración del contrato."},
-   {"doc": "PPT", "pagina": 1, "cita": "Actualización de versiones automáticas del software durante la vigencia del contrato."}
+   {
+    "doc": "Anexos",
+    "pagina": 1,
+    "cita": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte"
+   },
+   {
+    "doc": "PPT",
+    "pagina": 1,
+    "cita": "Soporte técnico telefónico para la Universidad durante la duración del contrato."
+   },
+   {
+    "doc": "PPT",
+    "pagina": 1,
+    "cita": "Actualización de versiones automáticas del software durante la vigencia del contrato."
+   }
   ]
  },
  "cuanto_pagan": {
-  "sin_iva": 21098.00,
+  "sin_iva": 21098.0,
   "con_iva": 25528.58,
   "tipo_iva": "21%",
-  "valor_estimado": 21098.00,
+  "valor_estimado": 21098.0,
   "duracion": "Entrega el 11/11/2026 o en la formalización, si es posterior; vigencia hasta el 10/11/2027",
   "prorrogas": "No procede",
   "forma_pago": "Facturación anual anticipada a partir del 1 de enero de 2027, por FACe; precio a tanto alzado",
   "fuentes": [
-   {"doc": "Anexos", "pagina": 1, "cita": "a) Importe neto: 21.098,00 €"},
-   {"doc": "Anexos", "pagina": 1, "cita": "c) Importe total: 25.528,58 €"},
-   {"doc": "Anexos", "pagina": 1, "cita": "05.- VALOR ESTIMADO DEL CONTRATO (sin incluir IVA)"},
-   {"doc": "Anexos", "pagina": 1, "cita": "Entrega/puesta a disposición: 11/11/2026 o fecha de formalización si fuese posterior"},
-   {"doc": "Anexos", "pagina": 1, "cita": "Duración: Hasta el 10/11/2027"},
-   {"doc": "Anexos", "pagina": 1, "cita": "13.- POSIBILIDAD DE PRÓRROGA - No procede"},
-   {"doc": "Anexos", "pagina": 1, "cita": "Facturación anual anticipada a partir del 1 de enero de 2027"}
+   {
+    "doc": "Anexos",
+    "pagina": 1,
+    "cita": "a) Importe neto: 21.098,00 €"
+   },
+   {
+    "doc": "Anexos",
+    "pagina": 1,
+    "cita": "c) Importe total: 25.528,58 €"
+   },
+   {
+    "doc": "Anexos",
+    "pagina": 1,
+    "cita": "05.- VALOR ESTIMADO DEL CONTRATO (sin incluir IVA)"
+   },
+   {
+    "doc": "Anexos",
+    "pagina": 1,
+    "cita": "Entrega/puesta a disposición: 11/11/2026 o fecha de formalización si fuese posterior"
+   },
+   {
+    "doc": "Anexos",
+    "pagina": 1,
+    "cita": "Duración: Hasta el 10/11/2027"
+   },
+   {
+    "doc": "Anexos",
+    "pagina": 1,
+    "cita": "13.- POSIBILIDAD DE PRÓRROGA - No procede"
+   },
+   {
+    "doc": "Anexos",
+    "pagina": 1,
+    "cita": "Facturación anual anticipada a partir del 1 de enero de 2027"
+   }
   ]
  },
  "baremo": {
   "criterios": [
-   {"criterio": "Valoración económica del precio", "tipo": "formula", "puntos": 100,
+   {
+    "criterio": "Valoración económica del precio",
+    "tipo": "formula",
+    "puntos": 100,
     "como_se_calcula": "Puntos = puntuación máxima × oferta más baja / oferta del licitador; no hay criterios de juicio de valor",
-    "fuentes": [{"doc": "Anexos", "pagina": 5, "cita": "Valoración económica del precio: máximo 100 puntos"},
-                {"doc": "Anexos", "pagina": 5, "cita": "A. NO PROCEDEN CRITERIOS VALORADOS MEDIANTE UN JUICIO DE VALOR"}]}
+    "fuentes": [
+     {
+      "doc": "Anexos",
+      "pagina": 5,
+      "cita": "Valoración económica del precio: máximo 100 puntos"
+     },
+     {
+      "doc": "Anexos",
+      "pagina": 5,
+      "cita": "A. NO PROCEDEN CRITERIOS VALORADOS MEDIANTE UN JUICIO DE VALOR"
+     }
+    ]
+   }
   ],
   "total": 100,
   "formula_precio": {
    "texto": "Puntos = Puntuación máxima x Oferta más baja / Oferta licitador",
    "tipo_canonico": "proporcional_inversa",
-   "fuentes": [{"doc": "Anexos", "pagina": 5, "cita": "Fórmula de la valoración económica: Puntos = Puntuación máxima x Oferta más baja / Oferta licitador"}]
+   "fuentes": [
+    {
+     "doc": "Anexos",
+     "pagina": 5,
+     "cita": "Fórmula de la valoración económica: Puntos = Puntuación máxima x Oferta más baja / Oferta licitador"
+    }
+   ]
   },
   "umbral_tecnico": "No procede (sin criterios de juicio de valor)",
   "anormalidad": {
    "texto": "Art. 85 RGLCAP por remisión del Anexo III del PCAP",
    "tipo": "rglcap85_remision",
-   "fuentes": [{"doc": "Anexos", "pagina": 5, "cita": "establecidos en el artículo 85 del Real Decreto 1098/2001 por el que se aprueba el Reglamento General de la Ley de Contratos de las Administraciones Públicas."}]
+   "fuentes": [
+    {
+     "doc": "Anexos",
+     "pagina": 5,
+     "cita": "establecidos en el artículo 85 del Real Decreto 1098/2001 por el que se aprueba el Reglamento General de la Ley de Contratos de las Administraciones Públicas."
+    }
+   ]
   }
  },
  "cierre": {
@@ -61,9 +128,21 @@
   "zona": "Europe/Madrid",
   "donde": "Exclusivamente de forma electrónica, con la herramienta de preparación y presentación de ofertas de la Plataforma de Contratación del Sector Público",
   "fuentes": [
-   {"doc": "Anexos", "pagina": 4, "cita": "Las proposiciones, junto con la documentación preceptiva se presentarán, dentro del plazo señalado en el anuncio,"},
-   {"doc": "Anexos", "pagina": 4, "cita": "exclusivamente de forma electrónica a través de la Herramienta de Preparación y Presentación de ofertas que la Plataforma de Contratación del Sector Público pone a disposición de"},
-   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-10, EndTime 18:00:00"}
+   {
+    "doc": "Anexos",
+    "pagina": 4,
+    "cita": "Las proposiciones, junto con la documentación preceptiva se presentarán, dentro del plazo señalado en el anuncio,"
+   },
+   {
+    "doc": "Anexos",
+    "pagina": 4,
+    "cita": "exclusivamente de forma electrónica a través de la Herramienta de Preparación y Presentación de ofertas que la Plataforma de Contratación del Sector Público pone a disposición de"
+   },
+   {
+    "doc": "feed",
+    "pagina": null,
+    "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-10, EndTime 18:00:00"
+   }
   ]
  },
  "avisos": [

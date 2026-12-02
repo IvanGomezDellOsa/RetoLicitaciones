@@ -8,12 +8,25 @@
   "PPT": "02_PPT_29250643-PPTClubLecturaVirtualfirmado-2026102"
  },
  "procedimiento_pliego": "Abierto simplificado sumario (art. 159.6 LCSP), sin lotes",
+ "objeto_corto": "Plataforma web de clubes de lectura virtuales para las bibliotecas municipales, con licencias de libros electrónicos",
  "que_piden": {
   "resumen": "Arrendamiento de una plataforma web para gestionar clubes de lectura virtuales de las bibliotecas municipales de Madrid (al menos 3 clubes simultáneos de 500 usuarios cada uno, salas, chat, foro, buscador e histórico), personalizable con la imagen del Ayuntamiento y accesible según el RD 1112/2018, con su mantenimiento, más las licencias de libros electrónicos en préstamo para atender hasta 900 lectores al mes.",
   "fuentes": [
-   {"doc": "PPT", "pagina": 1, "cita": "Es objeto del presente contrato el arrendamiento de una plataforma para la gestión de clubes de lectura virtual, que incluirá tanto las salas de lectura, las licencias de libros electrónicos que sean necesarias para su desarrollo, como el mantenimiento de la plataforma."},
-   {"doc": "PPT", "pagina": 2, "cita": "Permitirá el desarrollo de al menos 3 clubes de lectura de forma simultánea para 500 usuarios/as concurrentes por cada uno."},
-   {"doc": "PPT", "pagina": 1, "cita": "Será personalizable para adaptarla a los requisitos de imagen corporativa del Ayuntamiento de Madrid."}
+   {
+    "doc": "PPT",
+    "pagina": 1,
+    "cita": "Es objeto del presente contrato el arrendamiento de una plataforma para la gestión de clubes de lectura virtual, que incluirá tanto las salas de lectura, las licencias de libros electrónicos que sean necesarias para su desarrollo, como el mantenimiento de la plataforma."
+   },
+   {
+    "doc": "PPT",
+    "pagina": 2,
+    "cita": "Permitirá el desarrollo de al menos 3 clubes de lectura de forma simultánea para 500 usuarios/as concurrentes por cada uno."
+   },
+   {
+    "doc": "PPT",
+    "pagina": 1,
+    "cita": "Será personalizable para adaptarla a los requisitos de imagen corporativa del Ayuntamiento de Madrid."
+   }
   ]
  },
  "cuanto_pagan": {
@@ -25,52 +38,173 @@
   "prorrogas": "Hasta 24 meses; duración máxima con la prórroga de 4 años",
   "forma_pago": "Factura trimestral por el importe adjudicado dividido entre 8 (FACe si supera 5.000 €); precio a tanto alzado",
   "fuentes": [
-   {"doc": "PCAP", "pagina": 37, "cita": "Presupuesto (IVA excluido): 28.820,96 euros"},
-   {"doc": "PCAP", "pagina": 37, "cita": "Presupuesto base de licitación: 34.873,36 euros, IVA incluido."},
-   {"doc": "PCAP", "pagina": 37, "cita": "Valor estimado: 57.641,92 euros, IVA excluido."},
-   {"doc": "PCAP", "pagina": 39, "cita": "Plazo Total: 24 meses, computables desde la fecha establecida en la notificación de la adjudicación, estando previsto su inicio el 1 de diciembre de 2026."},
-   {"doc": "PCAP", "pagina": 39, "cita": "Prórroga: Podrá prorrogarse hasta 24 meses."},
-   {"doc": "PCAP", "pagina": 38, "cita": "Se formalizará una factura con periodicidad trimestral. El importe de la factura será el resultado de dividir el importe adjudicado entre 8."}
+   {
+    "doc": "PCAP",
+    "pagina": 37,
+    "cita": "Presupuesto (IVA excluido): 28.820,96 euros"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 37,
+    "cita": "Presupuesto base de licitación: 34.873,36 euros, IVA incluido."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 37,
+    "cita": "Valor estimado: 57.641,92 euros, IVA excluido."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 39,
+    "cita": "Plazo Total: 24 meses, computables desde la fecha establecida en la notificación de la adjudicación, estando previsto su inicio el 1 de diciembre de 2026."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 39,
+    "cita": "Prórroga: Podrá prorrogarse hasta 24 meses."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 38,
+    "cita": "Se formalizará una factura con periodicidad trimestral. El importe de la factura será el resultado de dividir el importe adjudicado entre 8."
+   }
   ]
  },
  "baremo": {
   "criterios": [
-   {"criterio": "1. Oferta económica (porcentaje de descuento sobre el PBL)", "tipo": "formula", "puntos": 35,
+   {
+    "criterio": "1. Oferta económica (porcentaje de descuento sobre el PBL)",
+    "tipo": "formula",
+    "puntos": 35,
     "como_se_calcula": "Y = M × X / K: 35 puntos al mayor descuento, 0 a quien no descuenta, el resto proporcional",
-    "fuentes": [{"doc": "PCAP", "pagina": 40, "cita": "1.Oferta económica. Hasta 35 puntos"},
-                {"doc": "PCAP", "pagina": 40, "cita": "Se asignarán 35 puntos a la proposición que oferte el mayor porcentaje de descuento y cero puntos a la oferta que no realice ningún porcentaje de descuento."}]},
-   {"criterio": "2.1.1 Respuesta a incidencias de gravedad alta (máximo PPT: 3 horas)", "tipo": "formula", "puntos": 12,
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 40,
+      "cita": "1.Oferta económica. Hasta 35 puntos"
+     },
+     {
+      "doc": "PCAP",
+      "pagina": 40,
+      "cita": "Se asignarán 35 puntos a la proposición que oferte el mayor porcentaje de descuento y cero puntos a la oferta que no realice ningún porcentaje de descuento."
+     }
+    ]
+   },
+   {
+    "criterio": "2.1.1 Respuesta a incidencias de gravedad alta (máximo PPT: 3 horas)",
+    "tipo": "formula",
+    "puntos": 12,
     "como_se_calcula": "Por tramos: menos de 1 h, 12 puntos; de 1 a 2 h, 10; de 2 a 3 h, 8",
-    "fuentes": [{"doc": "PCAP", "pagina": 41, "cita": "Respuesta en menos de 1 hora: 12 puntos."}]},
-   {"criterio": "2.1.2 Respuesta a incidencias de gravedad media (máximo PPT: 24 horas)", "tipo": "formula", "puntos": 6,
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 41,
+      "cita": "Respuesta en menos de 1 hora: 12 puntos."
+     }
+    ]
+   },
+   {
+    "criterio": "2.1.2 Respuesta a incidencias de gravedad media (máximo PPT: 24 horas)",
+    "tipo": "formula",
+    "puntos": 6,
     "como_se_calcula": "Por tramos: menos de 8 h, 6 puntos; de 8 a 12 h, 4; de 12 a 24 h, 3",
-    "fuentes": [{"doc": "PCAP", "pagina": 41, "cita": "Respuesta en menos de 8 horas: 6 puntos."}]},
-   {"criterio": "2.1.3 Respuesta a incidencias de gravedad baja (máximo PPT: 72 horas)", "tipo": "formula", "puntos": 2,
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 41,
+      "cita": "Respuesta en menos de 8 horas: 6 puntos."
+     }
+    ]
+   },
+   {
+    "criterio": "2.1.3 Respuesta a incidencias de gravedad baja (máximo PPT: 72 horas)",
+    "tipo": "formula",
+    "puntos": 2,
     "como_se_calcula": "Por tramos: menos de 24 h, 2 puntos; de 24 a 72 h, 1",
-    "fuentes": [{"doc": "PCAP", "pagina": 42, "cita": "Respuesta en menos de 24 horas: 2 puntos."}]},
-   {"criterio": "2.2 Plazo de disponibilidad de libros electrónicos (máximo PPT: 24 horas)", "tipo": "formula", "puntos": 15,
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 42,
+      "cita": "Respuesta en menos de 24 horas: 2 puntos."
+     }
+    ]
+   },
+   {
+    "criterio": "2.2 Plazo de disponibilidad de libros electrónicos (máximo PPT: 24 horas)",
+    "tipo": "formula",
+    "puntos": 15,
     "como_se_calcula": "Por tramos: menos de 8 h, 15 puntos; 8-12 h, 10; 12-16 h, 5; 16-20 h, 3; 20-24 h, 1; 24 h, 0",
-    "fuentes": [{"doc": "PCAP", "pagina": 42, "cita": "2.2 Plazo de disponibilidad de libros electrónicos: Hasta 15 puntos"}]},
-   {"criterio": "2.3 Contenidos adicionales de la plataforma", "tipo": "formula", "puntos": 30,
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 42,
+      "cita": "2.2 Plazo de disponibilidad de libros electrónicos: Hasta 15 puntos"
+     }
+    ]
+   },
+   {
+    "criterio": "2.3 Contenidos adicionales de la plataforma",
+    "tipo": "formula",
+    "puntos": 30,
     "como_se_calcula": "7,5 puntos por cada uno: alojamiento audiovisual (mp3, mp4, AVI, MOV), sala de videoconferencia, programación de contenidos en las salas y foro permanente general",
-    "fuentes": [{"doc": "PCAP", "pagina": 42, "cita": "2.3 Contenidos adicionales de la plataforma: Hasta 30 puntos"},
-                {"doc": "PCAP", "pagina": 43, "cita": "Disponibilidad de sala de conexión por videoconferencia: 7,5 puntos."}]}
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 42,
+      "cita": "2.3 Contenidos adicionales de la plataforma: Hasta 30 puntos"
+     },
+     {
+      "doc": "PCAP",
+      "pagina": 43,
+      "cita": "Disponibilidad de sala de conexión por videoconferencia: 7,5 puntos."
+     }
+    ]
+   }
   ],
   "total": 100,
   "formula_precio": {
    "texto": "Y = M x X / K. Siendo: Y: Puntuación resultante de la oferta a valorar; M= Máxima puntuación a otorgar (35 puntos); X: Descuento ofertado sobre el PBL sin IVA; K: Mayor descuento ofertado de las ofertas admitidas",
    "tipo_canonico": "lineal_presupuesto",
-   "fuentes": [{"doc": "PCAP", "pagina": 41, "origen": "imagen", "cita": "Y = M x X / K"},
-               {"doc": "PCAP", "pagina": 41, "cita": "X: Descuento ofertado sobre el PBL sin IVA."},
-               {"doc": "PCAP", "pagina": 41, "cita": "K: Mayor descuento ofertado de las ofertas admitidas"}]
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 41,
+     "origen": "imagen",
+     "cita": "Y = M x X / K"
+    },
+    {
+     "doc": "PCAP",
+     "pagina": 41,
+     "cita": "X: Descuento ofertado sobre el PBL sin IVA."
+    },
+    {
+     "doc": "PCAP",
+     "pagina": 41,
+     "cita": "K: Mayor descuento ofertado de las ofertas admitidas"
+    }
+   ]
   },
   "umbral_tecnico": "No procede (todos los criterios se valoran en cifras o porcentajes)",
   "anormalidad": {
    "texto": "Se valora la oferta en su conjunto: a la baja en precio se suman bajas equivalentes por los demás criterios (p. ej. 0,40 % por responder en menos de 1 hora a incidencias graves). Anormal si: un licitador, baja total > 25 unidades porcentuales; dos, la que supere en 20 a la otra; tres o más, la que exceda en al menos 10 unidades la media aritmética de las bajas totales. 5 días hábiles para justificar",
    "tipo": "combinada",
-   "fuentes": [{"doc": "PCAP", "pagina": 43, "cita": "Para la identificación de una baja anormal, se considerará la oferta en su conjunto"},
-               {"doc": "PCAP", "pagina": 44, "cita": "Cuando, concurriendo un solo licitador, la baja total de su oferta sea superior a 25 unidades porcentuales."},
-               {"doc": "PCAP", "pagina": 44, "cita": "Cuando concurran tres o más licitadores, las ofertas cuya baja total exceda al menos en 10 unidades porcentuales a la media aritmética de las bajas totales de todas las ofertas admitidas."}]
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 43,
+     "cita": "Para la identificación de una baja anormal, se considerará la oferta en su conjunto"
+    },
+    {
+     "doc": "PCAP",
+     "pagina": 44,
+     "cita": "Cuando, concurriendo un solo licitador, la baja total de su oferta sea superior a 25 unidades porcentuales."
+    },
+    {
+     "doc": "PCAP",
+     "pagina": 44,
+     "cita": "Cuando concurran tres o más licitadores, las ofertas cuya baja total exceda al menos en 10 unidades porcentuales a la media aritmética de las bajas totales de todas las ofertas admitidas."
+    }
+   ]
   }
  },
  "cierre": {
@@ -79,9 +213,21 @@
   "zona": "Europe/Madrid",
   "donde": "Oferta electrónica en un único archivo a través de la Plataforma de Contratación del Sector Público, en los términos del anuncio de licitación",
   "fuentes": [
-   {"doc": "PCAP", "pagina": 11, "cita": "De conformidad con el artículo 159 LCSP, las proposiciones deberán presentarse en los términos que figuren en el anuncio de licitación."},
-   {"doc": "PCAP", "pagina": 40, "cita": "Las proposiciones deberán presentarse en un Único sobre o archivo electrónico de declaración responsable y oferta de criterios valorables en cifras o porcentajes."},
-   {"doc": "feed", "pagina": null, "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-11, EndTime 23:59:00"}
+   {
+    "doc": "PCAP",
+    "pagina": 11,
+    "cita": "De conformidad con el artículo 159 LCSP, las proposiciones deberán presentarse en los términos que figuren en el anuncio de licitación."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 40,
+    "cita": "Las proposiciones deberán presentarse en un Único sobre o archivo electrónico de declaración responsable y oferta de criterios valorables en cifras o porcentajes."
+   },
+   {
+    "doc": "feed",
+    "pagina": null,
+    "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-11, EndTime 23:59:00"
+   }
   ]
  },
  "avisos": [

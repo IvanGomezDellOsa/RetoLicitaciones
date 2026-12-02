@@ -303,7 +303,7 @@ def unificar(fecha: date, cruces: dict) -> dict:
         "criterios": {
             "fecha": "Primer anuncio de licitación (DOC_CN) del día, uniendo todas las versiones del expediente (643 + 1044)",
             "importe": f"Presupuesto base de licitación sin IVA < {rules.load()['importe']['umbral']:,.0f} €".replace(",", "."),
-            "tema": "Desarrollo web, software e IA: niveles núcleo y licencias en la lista principal; hardware, administración de sistemas, redes y telecomunicaciones en Tecnología general",
+            "tema": f"Desarrollo web, software e IA: niveles «{rules.load()['lista_principal']['etiquetas']['nucleo']}» y «{rules.load()['lista_principal']['etiquetas']['licencias']}» en la lista principal; hardware, administración de sistemas, redes y telecomunicaciones en Tecnología general",
         },
         "conteos": {
             "por_base": dict(Counter(e["base"] for e in canon)),

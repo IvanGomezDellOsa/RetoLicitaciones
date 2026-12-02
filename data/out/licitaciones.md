@@ -4,34 +4,34 @@
 
 - **Fecha.** Publicadas el día: primer anuncio de licitación (DOC_CN) en esa fecha, uniendo todas las versiones del expediente en los conjuntos 643 y 1044 de PLACSP.
 - **Importe.** Presupuesto base de licitación sin IVA inferior a 70.000,00 €. Se muestran siempre sin IVA, con IVA y valor estimado; las banderas marcan lo que cruza el umbral por otra vía.
-- **Tema.** Desarrollo web, software e IA. Lista principal con dos niveles: «Desarrollo (núcleo)» (desarrollo, implantación, plataformas, IA) y «Licencias y suscripciones de software». Hardware, administración de sistemas, redes, telecomunicaciones y su mantenimiento van aparte, en «Tecnología general».
+- **Tema.** Desarrollo web, software e IA. Lista principal con dos niveles: «Desarrollo, plataformas e IA» (desarrollo, implantación, plataformas, IA) y «Licencias y suscripciones de software». Hardware, administración de sistemas, redes, telecomunicaciones y su mantenimiento van aparte, en «Tecnología general».
 - **Fuentes de los bloques.** Cada dato de los 4 bloques sale del pliego (PCAP, PPT, cuadro de características o anexos) con documento, página y cita literal; «No consta en el pliego» cuando no aparece.
 
 ## Resultado
 
 - Publicadas el día en PLACSP (643 + 1044): 566; por debajo del umbral o sin importe: 291.
-- **Lista principal: 13** (4 desarrollo (núcleo), 9 licencias y suscripciones de software).
+- **Lista principal: 13** (4 desarrollo, plataformas e ia, 9 licencias y suscripciones de software).
 - Tecnología general (fuera de la lista): 26. Excluidas por tema: 252.
 
 | Nivel | Expediente | Órgano | Objeto | Sin IVA | Cierre |
 |---|---|---|---|---|---|
-| Desarrollo (núcleo) | [CONMIX-0310/2026](https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441) | Ajuntament de Reus | Contrato mixto para el área de Recursos Humanos del Ayuntamiento: (1) un sistema en la nube que digitaliza y c… | 28.181,76 € | 2026-12-09 23:59 |
-| Desarrollo (núcleo) | [300/2026/00590](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D) | Área de Gobierno de Cultura, Turismo y Deporte | Arrendamiento de una plataforma web para gestionar clubes de lectura virtuales de las bibliotecas municipales … | 28.820,96 € | 2026-12-11 23:59 |
-| Desarrollo (núcleo) | [006_26001719](https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888) | Institut de Cultura de Barcelona | Oficina técnica especializada que planifica, coordina y hace el seguimiento de los proyectos web del Institut … | 57.953,80 € | 2026-12-28 12:00 |
-| Desarrollo (núcleo) | [2026-065](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D) | Gerencia Calviá 2000 | Migración de la aplicación de nóminas actual (A3EQUIPO) a A3INNUVA Laboral-Nóminas en modalidad SaaS (hasta 80… | 60.450,00 € | 2026-12-09 23:59 |
-| Licencias y suscripciones de software | [26/ANT/59252](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D) | Rectorado de la Universidad de Sevilla | Renovación por un año de la licencia Signals ChemDraw University Edition Medium (151 a 300 usuarios) para la d… | 21.098,00 € | 2026-12-10 18:00 |
-| Licencias y suscripciones de software | [2611MS04](https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898) | Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA) | Renovación por un año más de las suscripciones de Red Hat de la Corporació Catalana de Mitjans Audiovisuals: 1… | 22.000,00 € | 2026-12-09 13:00:59 |
-| Licencias y suscripciones de software | [310/26](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D) | Junta de Gobierno del Ayuntamiento de Santander | Renovación de las licencias, suscripciones, actualizaciones y componentes de la plataforma de gestión document… | 23.170,00 € | 2026-12-10 23:59 |
-| Licencias y suscripciones de software | [2026000129/SERV/HAC](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D) | Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos | Mantenimiento, soporte técnico y actualización de dos productos de software comerciales del Ayuntamiento, en d… | 25.200,00 € | 2026-12-10 23:59 |
-| Licencias y suscripciones de software | [PcPG/2026/829652](https://www.contratosdegalicia.gal/licitacion?N=829652) | Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA) | Renovación para 2027, 2028 y 2029 de la suscripción anual a Invox Medical (dictado por voz, transcripción auto… | 24.000,00 € | 2026-12-11 14:00 |
-| Licencias y suscripciones de software | [914787/26](https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704) | Àrea Metropolitana de Barcelona | Renovación durante 36 meses de las suscripciones de BIMcollab que usan los técnicos BIM del Àrea Metropolitana… | 32.793,00 € | 2026-12-09 14:00 |
-| Licencias y suscripciones de software | [2026CONTRA000112](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D) | Teniente de Alcalde de Contratación del Ayuntamiento de Antequera | Suscripción durante tres años a tres licencias de Autodesk Architecture, Engineering and Construction Collecti… | 33.600,00 € | 2026-12-09 23:59 |
-| Licencias y suscripciones de software | [2026/CO_SSUM/0046](https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html) | Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración | Soporte y mantenimiento de primer nivel, en castellano, de 10 licencias perpetuas de CA Plex 7 (herramienta de… | 44.628,09 € | 2026-12-16 14:00 |
-| Licencias y suscripciones de software | [8004330008-2026-0011604](https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818) | Diputació de Tarragona | Suscripción durante 4 años a la plataforma de tiques e inventario GLPI en modalidad SaaS (licencias, alojamien… | 57.600,00 € | 2026-12-02 14:00 |
+| Desarrollo, plataformas e IA | [CONMIX-0310/2026](https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441) | Ajuntament de Reus | Sistema con IA para digitalizar y clasificar el archivo de RRHH y chatbot con IA generativa en la intranet municipal | 28.181,76 € | 2026-12-09 23:59 |
+| Desarrollo, plataformas e IA | [300/2026/00590](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D) | Área de Gobierno de Cultura, Turismo y Deporte | Plataforma web de clubes de lectura virtuales para las bibliotecas municipales, con licencias de libros electrónicos | 28.820,96 € | 2026-12-11 23:59 |
+| Desarrollo, plataformas e IA | [006_26001719](https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888) | Institut de Cultura de Barcelona | Oficina técnica para planificar, coordinar y dar seguimiento a los proyectos web del Institut de Cultura de Barcelona | 57.953,80 € | 2026-12-28 12:00 |
+| Desarrollo, plataformas e IA | [2026-065](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D) | Gerencia Calviá 2000 | Migración e implantación del SaaS de nóminas y RRHH A3INNUVA, con mantenimiento, soporte y formación | 60.450,00 € | 2026-12-09 23:59 |
+| Licencias y suscripciones de software | [26/ANT/59252](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D) | Rectorado de la Universidad de Sevilla | Renovación por un año de la licencia ChemDraw (151 a 300 usuarios) para docencia, con soporte y actualizaciones | 21.098,00 € | 2026-12-10 18:00 |
+| Licencias y suscripciones de software | [2611MS04](https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898) | Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA) | Renovación por un año de las suscripciones de Red Hat Enterprise Linux (17) y JBoss EAP (1) | 22.000,00 € | 2026-12-09 13:00:59 |
+| Licencias y suscripciones de software | [310/26](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D) | Junta de Gobierno del Ayuntamiento de Santander | Renovación de licencias de la plataforma documental DocuWare (2027-2029) con una bolsa de 50 horas técnicas | 23.170,00 € | 2026-12-10 23:59 |
+| Licencias y suscripciones de software | [2026000129/SERV/HAC](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D) | Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos | Mantenimiento y soporte del software de firma biométrica VIDsigner y de control de presencia Evalos 8 (dos lotes) | 25.200,00 € | 2026-12-10 23:59 |
+| Licencias y suscripciones de software | [PcPG/2026/829652](https://www.contratosdegalicia.gal/licitacion?N=829652) | Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA) | Suscripción 2027-2029 a Invox Medical (dictado, transcripción e informes con IA) para el Instituto de Medicina Legal | 24.000,00 € | 2026-12-11 14:00 |
+| Licencias y suscripciones de software | [914787/26](https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704) | Àrea Metropolitana de Barcelona | Suscripción de 36 meses a BIMcollab Zoom Pro (2 licencias) y BIMcollab Nexus (50 usuarios) | 32.793,00 € | 2026-12-09 14:00 |
+| Licencias y suscripciones de software | [2026CONTRA000112](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D) | Teniente de Alcalde de Contratación del Ayuntamiento de Antequera | Suscripción de 3 años a tres licencias Autodesk AEC Collection para Urbanismo, con soporte técnico | 33.600,00 € | 2026-12-09 23:59 |
+| Licencias y suscripciones de software | [2026/CO_SSUM/0046](https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html) | Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración | Soporte y mantenimiento 2027-2029 de 10 licencias perpetuas de la herramienta de desarrollo CA Plex 7 | 44.628,09 € | 2026-12-16 14:00 |
+| Licencias y suscripciones de software | [8004330008-2026-0011604](https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818) | Diputació de Tarragona | Plataforma GLPI de tiques e inventario en SaaS durante 4 años para la Diputació y tres consejos comarcales | 57.600,00 € | 2026-12-02 14:00 |
 
 ## CONMIX-0310/2026 · Ajuntament de Reus
 
-*Desarrollo (núcleo)* · Cataluña · [ficha](https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441)
+*Desarrollo, plataformas e IA* · Cataluña · [ficha](https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441)
 
 **Qué piden.** Contrato mixto para el área de Recursos Humanos del Ayuntamiento: (1) un sistema en la nube que digitaliza y clasifica automáticamente con IA los documentos del archivo en papel de RRHH, con funcionamiento y soporte durante un año mientras el personal termina la digitalización; y (2) un asistente virtual o chatbot web integrado en el espacio laboral de la intranet que responde consultas sobre normativa, instrucciones y convenio laboral a partir de la documentación cargada, con IA generativa. 6 meses de implantación y 1 año de soporte y mantenimiento en la nube; exige certificación ENS de categoría media.
 
@@ -60,7 +60,7 @@ Avisos:
 
 ## 300/2026/00590 · Área de Gobierno de Cultura, Turismo y Deporte
 
-*Desarrollo (núcleo)* · Comunidad de Madrid · [ficha](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D)
+*Desarrollo, plataformas e IA* · Comunidad de Madrid · [ficha](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D)
 
 **Qué piden.** Arrendamiento de una plataforma web para gestionar clubes de lectura virtuales de las bibliotecas municipales de Madrid (al menos 3 clubes simultáneos de 500 usuarios cada uno, salas, chat, foro, buscador e histórico), personalizable con la imagen del Ayuntamiento y accesible según el RD 1112/2018, con su mantenimiento, más las licencias de libros electrónicos en préstamo para atender hasta 900 lectores al mes.
 
@@ -93,7 +93,7 @@ Avisos:
 
 ## 006_26001719 · Institut de Cultura de Barcelona
 
-*Desarrollo (núcleo)* · Cataluña · [ficha](https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888)
+*Desarrollo, plataformas e IA* · Cataluña · [ficha](https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888)
 
 **Qué piden.** Oficina técnica especializada que planifica, coordina y hace el seguimiento de los proyectos web del Institut de Cultura de Barcelona (ICUB) y da apoyo técnico para definir y validar soluciones tecnológicas digitales, con un ingeniero sénior/coordinador y un ingeniero júnior. El servicio no incluye en ningún caso la realización directa de desarrollos tecnológicos.
 
@@ -128,7 +128,7 @@ Avisos:
 
 ## 2026-065 · Gerencia Calviá 2000
 
-*Desarrollo (núcleo)* · Illes Balears · [ficha](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D)
+*Desarrollo, plataformas e IA* · Illes Balears · [ficha](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D)
 
 **Qué piden.** Migración de la aplicación de nóminas actual (A3EQUIPO) a A3INNUVA Laboral-Nóminas en modalidad SaaS (hasta 800 trabajadores, 8 usuarios concurrentes), con los módulos de formación y WebServices. Incluye el análisis funcional, la configuración, la migración de datos y la puesta en marcha, más el mantenimiento y soporte durante el contrato, las actualizaciones y la formación de los usuarios. Exige ser Partner Gold de Wolters Kluwer.
 

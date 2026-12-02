@@ -20,7 +20,6 @@ from .selection import dia_path
 from .validate import EXTRACT, VALIDACION_JSON
 
 JSON_OUT, XLSX_OUT, MD_OUT, ICS_OUT = (OUT / f for f in ("licitaciones.json", "licitaciones.xlsx", "licitaciones.md", "cierres.ics"))
-NIVEL = {"nucleo": "Desarrollo (núcleo)", "licencias": "Licencias y suscripciones de software"}
 
 
 def eur(v) -> str:
@@ -29,11 +28,16 @@ def eur(v) -> str:
     return f"{v:,.2f} €".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
+def etiquetas() -> dict[str, str]:
+    return rules.load()["lista_principal"]["etiquetas"]
+
+
 def criterios(umbral: float) -> dict:
+    NIVEL = etiquetas()
     return {
         "fecha": "Publicadas el día: primer anuncio de licitación (DOC_CN) en esa fecha, uniendo todas las versiones del expediente en los conjuntos 643 y 1044 de PLACSP.",
         "importe": f"Presupuesto base de licitación sin IVA inferior a {eur(umbral)}. Se muestran siempre sin IVA, con IVA y valor estimado; las banderas marcan lo que cruza el umbral por otra vía.",
-        "tema": "Desarrollo web, software e IA. Lista principal con dos niveles: «Desarrollo (núcleo)» (desarrollo, implantación, plataformas, IA) y «Licencias y suscripciones de software». "
+        "tema": f"Desarrollo web, software e IA. Lista principal con dos niveles: «{NIVEL['nucleo']}» (desarrollo, implantación, plataformas, IA) y «{NIVEL['licencias']}». "
                 "Hardware, administración de sistemas, redes, telecomunicaciones y su mantenimiento van aparte, en «Tecnología general».",
         "fuentes_de_los_bloques": "Cada dato de los 4 bloques sale del pliego (PCAP, PPT, cuadro de características o anexos) con documento, página y cita literal; «No consta en el pliego» cuando no aparece.",
     }
@@ -50,6 +54,7 @@ def resumen_baremo(b: dict) -> str:
 
 def construir(fecha: date) -> dict:
     cfg = rules.load()
+    NIVEL = etiquetas()
     clasif = read_json(CLASIFICACION)
     dia = {e["id"]: e for e in read_json(dia_path(fecha))["expedientes"]}
     extracts = {e["id"]: e for e in (read_json(p) for p in sorted(EXTRACT.glob("*.json")))}
@@ -65,6 +70,7 @@ def construir(fecha: date) -> dict:
             ext = extracts.get(f["id"])
             principal.append(base | {
                 "nivel": f["nivel"], "nivel_texto": NIVEL[f["nivel"]], "marcas": f["marcas"],
+                "objeto_corto": ext.get("objeto_corto") if ext else None,
                 "jev": f["jev"], "senales": {k: f["senales"][k] for k in ("fuerza", "cpv_nucleo", "lexico")},
                 "bloques": {k: ext[k] for k in ("que_piden", "cuanto_pagan", "baremo", "cierre")} if ext else None,
                 "documentos": ext["documentos"] if ext else None, "avisos": ext["avisos"] if ext else [],
@@ -114,17 +120,17 @@ def escribir_xlsx(data: dict, auditoria: dict, decisiones: list[dict]) -> None:
     for p in data["lista_principal"]:
         b = p["bloques"] or {}
         cp, br, ci = b.get("cuanto_pagan", {}), b.get("baremo", {}), b.get("cierre", {})
-        rows.append([p["nivel_texto"], p["base"], p["expediente"], p["organo"], p["comunidad"], p["titulo"], p["link"],
+        rows.append([p["nivel_texto"], p["base"], p["expediente"], p["organo"], p["comunidad"], p["objeto_corto"], p["titulo"], p["link"],
                      cp.get("sin_iva"), cp.get("con_iva"), cp.get("valor_estimado"), ", ".join(p["banderas_importe"]),
                      b.get("que_piden", {}).get("resumen"), cp.get("duracion"), cp.get("prorrogas"), cp.get("forma_pago"),
                      resumen_baremo(br) if br else None, (br.get("formula_precio") or {}).get("texto"),
                      (br.get("anormalidad") or {}).get("texto"), ci.get("fecha"), ci.get("hora"), ci.get("donde"),
                      ", ".join(p["marcas"]), " | ".join(p["avisos"])])
-    hoja(ws, ["Nivel", "Base", "Expediente", "Órgano", "Comunidad", "Título", "Enlace", "Sin IVA (€)", "Con IVA (€)",
+    hoja(ws, ["Nivel", "Base", "Expediente", "Órgano", "Comunidad", "Objeto", "Título original", "Enlace", "Sin IVA (€)", "Con IVA (€)",
               "Valor estimado (€)", "Banderas de importe", "Qué piden", "Duración", "Prórrogas", "Forma de pago", "Baremo",
               "Fórmula del precio", "Anormalidad", "Cierre (fecha)", "Cierre (hora)", "Dónde se presenta", "Marcas", "Avisos"],
-         rows, [22, 6, 22, 30, 16, 50, 30, 12, 12, 14, 22, 60, 30, 25, 40, 50, 45, 45, 12, 8, 40, 20, 60])
-    for row in ws.iter_rows(min_row=2, min_col=8, max_col=10):
+         rows, [26, 6, 22, 30, 16, 50, 50, 30, 12, 12, 14, 22, 60, 30, 25, 40, 50, 45, 45, 12, 8, 40, 20, 60])
+    for row in ws.iter_rows(min_row=2, min_col=9, max_col=11):
         for c in row:
             c.number_format = '#,##0.00 "€"'
 
@@ -188,7 +194,7 @@ def escribir_md(data: dict, auditoria: dict) -> None:
           "| Nivel | Expediente | Órgano | Objeto | Sin IVA | Cierre |", "|---|---|---|---|---|---|"]
     for p in data["lista_principal"]:
         ci = (p["bloques"] or {}).get("cierre", {})
-        L.append(f"| {p['nivel_texto']} | [{p['expediente']}]({p['link']}) | {p['organo']} | {(p['bloques'] or {}).get('que_piden', {}).get('resumen', '')[:110]}… "
+        L.append(f"| {p['nivel_texto']} | [{p['expediente']}]({p['link']}) | {p['organo']} | {p['objeto_corto'] or ''} "
                  f"| {eur(importe_sin_iva(p))} | {ci.get('fecha', '')} {ci.get('hora', '')} |")
     L.append("")
     for p in data["lista_principal"]:

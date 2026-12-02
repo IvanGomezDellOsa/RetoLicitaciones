@@ -6,7 +6,7 @@ Criterios de la lista:
 
 - **Fecha:** primera publicación del anuncio de licitación (`DOC_CN`) el día pedido, uniendo todas las versiones del expediente en los conjuntos 643 y 1044 de PLACSP.
 - **Importe:** presupuesto base de licitación sin IVA inferior a 70.000 €. Se muestran siempre las tres cifras (sin IVA, con IVA y valor estimado) y se marca lo que cruza el umbral por otra vía.
-- **Tema:** desarrollo web, software e IA. La lista principal tiene dos niveles visibles: *núcleo* (desarrollo, implantación, plataformas, IA) y *licencias* (suscripción, renovación o soporte de software comercial), con un filtro «solo desarrollo». Hardware, administración de sistemas, redes, telecomunicaciones y su mantenimiento van aparte, en *Tecnología general*.
+- **Tema:** desarrollo web, software e IA. La lista principal tiene dos niveles visibles: *Desarrollo, plataformas e IA* (desarrollo, implantación, plataformas, IA) y *Licencias y suscripciones de software* (suscripción, renovación o soporte de software comercial), con un filtro «solo desarrollo». Hardware, administración de sistemas, redes, telecomunicaciones y su mantenimiento van aparte, en *Tecnología general*.
 
 Revisión de la guía técnica, decisiones y plan: [docs/01-revision-guia-y-plan.md](docs/01-revision-guia-y-plan.md).
 
