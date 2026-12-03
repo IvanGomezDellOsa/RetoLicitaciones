@@ -8,11 +8,11 @@ export function SiteHeader({ current }: { current?: "lista" | "auditoria" | "met
     <header className="site-header">
       <div className="wrap">
         <Link href="/" className="site-name">
-          Licitaciones TIC · 24/11/2026
+          Licitaciones · 24/11/2026
         </Link>
         <nav className="site-nav" aria-label="Secciones">
           <Link href="/" {...aria("lista")}>Licitaciones</Link>
-          <Link href="/auditoria" {...aria("auditoria")}>Completitud</Link>
+          <Link href="/auditoria" {...aria("auditoria")}>Cómo sabemos que están todas</Link>
           <Link href="/metodo" {...aria("metodo")}>Cómo se hizo</Link>
         </nav>
         <IdiomaToggle />

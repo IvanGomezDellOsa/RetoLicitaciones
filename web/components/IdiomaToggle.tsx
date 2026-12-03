@@ -25,7 +25,7 @@ export function IdiomaToggle() {
         <button type="button" aria-pressed={idioma === "original"} onClick={() => elegir("original")}>Original</button>
       </span>
       <Help id="idioma" label="Idioma de los datos">
-        <p><strong>Español</strong>: todo en castellano. Los títulos y las citas en catalán o gallego se muestran traducidos, y el objeto aparece resumido.</p>
+        <p><strong>Español</strong>: todo en castellano. Los títulos, criterios, fórmulas y citas en catalán o gallego se muestran traducidos.</p><p>Euskadi publica sus anuncios en castellano, así que no hay textos en euskera que traducir.</p>
         <p><strong>Original</strong>: el título oficial y las citas del pliego tal como se publicaron, sin traducir.</p>
         <p>La traducción no se usa para decidir nada: los datos se extraen y se citan siempre del original.</p>
       </Help>

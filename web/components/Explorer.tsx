@@ -24,6 +24,27 @@ export type Fila = {
   ia: boolean;
   motivo: string;
   link: string;
+  tituloOficial?: Txt;
+  bloques?: BloquesVista;
+};
+export type Txt = { es: string; original: string };
+export type BloquesVista = {
+  que: string;
+  sinIva: number | null;
+  conIva: number | null;
+  tipoIva: string;
+  estimado: number | null;
+  duracion: string;
+  prorrogas: string;
+  pago: string;
+  criterios: { criterio: Txt; tipo: string; puntos: number | null; como: Txt }[];
+  total: number | null;
+  formula: Txt;
+  formulaTipo: string;
+  anormalidad: Txt;
+  cierreFecha: string | null;
+  cierreHora: string | null;
+  donde: string;
 };
 export type FilaDescarte = { expediente: string; titulo: string; tituloOriginal: string; motivo: string };
 
@@ -61,6 +82,116 @@ function Cierre({ f, ahora }: { f: Fila; ahora: number | null }) {
   );
 }
 
+const TIPO_CRITERIO: Record<string, string> = { formula: "Fórmula", juicio_valor: "Juicio de valor" };
+
+function Tarjeta({ f, ahora }: { f: Fila; ahora: number | null }) {
+  const b = f.bloques!;
+  return (
+    <article className="card" aria-labelledby={`t-${f.slug}`}>
+      <header className="card-head">
+        <p className="t-meta card-kicker">
+          {f.nivelTexto}
+          {f.ia && " · Incluye IA"}
+        </p>
+        <h3 id={`t-${f.slug}`} className="t-h20 card-title">{f.objeto}</h3>
+        <p className="t-compact card-official">
+          <span className="t-meta">Título oficial: </span>
+          <Bi es={f.tituloOficial!.es} original={f.tituloOficial!.original} />
+        </p>
+        <dl className="card-facts t-compact">
+          <div><dt>Expediente</dt><dd className="mono">{f.expediente}</dd></div>
+          <div><dt>Órgano de contratación</dt><dd>{f.organo}</dd></div>
+          <div><dt>Comunidad</dt><dd>{f.comunidad}</dd></div>
+          <div><dt>Enlace directo</dt><dd><a href={f.link} target="_blank" rel="noopener">Ficha oficial ↗</a></dd></div>
+        </dl>
+        {f.banderas.length > 0 && (
+          <div className="flags flags-row">
+            {f.banderas.map((x) => (
+              <span key={x} className="flag">{x}</span>
+            ))}
+          </div>
+        )}
+      </header>
+
+      <div className="card-blocks">
+        <section className="cb cb-que">
+          <h4 className="t-label cb-title">Qué piden</h4>
+          <p className="t-compact">{b.que}</p>
+        </section>
+
+        <section className="cb cb-pagan">
+          <h4 className="t-label cb-title">Cuánto pagan</h4>
+          <dl className="kv kv-compact t-compact">
+            <dt>Sin IVA</dt><dd className="num">{eur(b.sinIva)}</dd>
+            <dt>Con IVA</dt><dd className="num">{eur(b.conIva)}{b.tipoIva ? ` (${b.tipoIva})` : ""}</dd>
+            <dt>Valor estimado</dt><dd className="num">{eur(b.estimado)}</dd>
+            <dt>Duración</dt><dd>{b.duracion}</dd>
+            <dt>Prórrogas</dt><dd>{b.prorrogas}</dd>
+            <dt>Forma de pago</dt><dd>{b.pago}</dd>
+          </dl>
+        </section>
+
+        <section className="cb cb-baremo">
+          <h4 className="t-label cb-title">Baremo{b.total !== null ? ` · ${b.total} puntos` : ""}</h4>
+          <div className="table-wrap">
+            <table className="t-compact baremo-table">
+              <thead>
+                <tr>
+                  <th scope="col">Criterio</th>
+                  <th scope="col" className="n">Puntos</th>
+                  <th scope="col">Cómo se calcula</th>
+                </tr>
+              </thead>
+              <tbody>
+                {b.criterios.map((c, i) => (
+                  <tr key={i}>
+                    <td>
+                      <Bi es={c.criterio.es} original={c.criterio.original} />
+                      <div className="t-meta">{TIPO_CRITERIO[c.tipo] ?? c.tipo}</div>
+                    </td>
+                    <td className="n">{c.puntos ?? "No consta"}</td>
+                    <td><Bi es={c.como.es} original={c.como.original} /></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="t-compact"><strong className="cb-sub">Fórmula del precio ({b.formulaTipo}):</strong></p>
+          <p className="formula"><Bi es={b.formula.es} original={b.formula.original} /></p>
+          <p className="t-compact"><strong className="cb-sub">Anormalidad o baja temeraria:</strong> <Bi es={b.anormalidad.es} original={b.anormalidad.original} /></p>
+        </section>
+
+        <section className="cb cb-cierre">
+          <h4 className="t-label cb-title">Cierre</h4>
+          <dl className="kv kv-compact t-compact">
+            <dt>Fecha y hora</dt>
+            <dd><Cierre f={{ ...f, cierreFecha: b.cierreFecha, cierreHora: b.cierreHora }} ahora={ahora} /> <span className="t-meta">hora peninsular</span></dd>
+            <dt>Dónde se presenta</dt><dd>{b.donde}</dd>
+          </dl>
+        </section>
+      </div>
+
+      <footer className="card-foot">
+        <Link href={`/licitacion/${f.slug}`} className="btn">Ver ficha y citas completas →</Link>
+        <span className="t-meta">Citas literales en el idioma original con su página, enlaces a cada PDF, scores del clasificador y avisos del validador.</span>
+      </footer>
+    </article>
+  );
+}
+
+const IconoExcel = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <rect x="2" y="3" width="20" height="18" rx="2.5" fill="#107C41" />
+    <path d="M7.2 7.5h2.3l1.9 3.2 1.9-3.2h2.2l-3 4.6 3.2 4.9h-2.3l-2-3.4-2 3.4H7.1l3.2-4.9z" fill="#fff" />
+  </svg>
+);
+const IconoCalendario = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+    <rect x="3.5" y="5" width="17" height="15" rx="2" />
+    <path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2" />
+  </svg>
+);
+
 export function Explorer({ principales, tecnologia, descartes }: { principales: Fila[]; tecnologia: Fila[]; descartes: FilaDescarte[] }) {
   const [tab, setTab] = useState<Pestana>("principal");
   const [q, setQ] = useState("");
@@ -70,6 +201,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
   const [frontera, setFrontera] = useState(false);
   const [soloIa, setSoloIa] = useState(false);
   const [orden, setOrden] = useState<"nivel" | "importe" | "cierre">("nivel");
+  const [vista, setVista] = useState<"completa" | "compacta">("completa");
   // La hora actual solo se conoce en el navegador: evita diferencias entre servidor y cliente.
   const [ahora, setAhora] = useState<number | null>(null);
   useEffect(() => setAhora(Date.now()), []);
@@ -127,12 +259,12 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
     },
     {
       id: "tecnologia",
-      texto: "Tecnología general",
+      texto: "Tecnología general (no software)",
       n: tecnologia.length,
       ayuda: (
         <p>
-          Contratos de tecnología que no son software: hardware, redes, telecomunicaciones, audiovisual y su mantenimiento. El reto pide
-          desarrollo web, software e IA, así que quedan fuera de la lista pero visibles, con el motivo.
+          No forman parte de lo pedido. Son contratos de tecnología que no son software (hardware, redes, telecomunicaciones, audiovisual y su
+          mantenimiento), separados de las demás descartadas para que se vea por qué quedaron fuera, con el motivo de cada uno.
         </p>
       ),
     },
@@ -153,8 +285,9 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
     <section aria-labelledby="explorar" className="explorer">
       <h2 id="explorar" className="skip">Explorar licitaciones</h2>
       <div className="tabs" role="tablist" aria-label="Conjuntos">
-        {pestanas.map((p) => (
-          <span key={p.id} className="help-wrap">
+        {pestanas.map((p, i) => (
+          <span key={p.id} className={`help-wrap${p.id !== "principal" ? " tab-out" : ""}`}>
+            {i === 1 && <span className="tabs-sep t-meta" aria-hidden="true">Fuera de la consigna:</span>}
             <button
               type="button"
               role="tab"
@@ -264,15 +397,27 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
               Quitar filtros
             </button>
           </p>
+          {tab === "principal" && (
+            <span className="seg" role="group" aria-label="Vista">
+              <button type="button" aria-pressed={vista === "completa"} onClick={() => setVista("completa")}>Vista completa</button>
+              <button type="button" aria-pressed={vista === "compacta"} onClick={() => setVista("compacta")}>Vista compacta</button>
+            </span>
+          )}
           <div className="downloads">
             <span className="help-wrap">
-              <a className="btn" href="/descargas/licitaciones.xlsx" download>Descargar Excel</a>
+              <a className="btn" href="/descargas/licitaciones.xlsx" download><IconoExcel />Descargar Excel</a>
               <Help id="dl" label="Descargas">
                 <p>El Excel tiene una fila por licitación con los 4 bloques, y hojas con el baremo, las citas de cada dato, tecnología general, descartes y la auditoría.</p>
                 <p>También hay versión <a href="/descargas/licitaciones.md">Markdown</a>, <a href="/descargas/licitaciones.json">JSON</a> y un <a href="/descargas/cierres.ics">calendario de cierres</a> para importar en Google Calendar u Outlook.</p>
               </Help>
             </span>
-            <a className="btn" href="/descargas/cierres.ics" download>Cierres (.ics)</a>
+            <span className="help-wrap">
+              <a className="btn" href="/descargas/cierres.ics" download><IconoCalendario />Añadir los cierres a mi calendario</a>
+              <Help id="ics" label="Calendario de cierres">
+                <p>Descarga un archivo de calendario (.ics) con la fecha y hora de cierre de las {principales.length} licitaciones, cada una con su objeto, dónde se presenta y el enlace oficial.</p>
+                <p>Ábrelo o impórtalo en Google Calendar, Outlook o Apple Calendar y tendrás los plazos como eventos.</p>
+              </Help>
+            </span>
           </div>
         </div>
 
@@ -300,6 +445,12 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
           </div>
         ) : filas.length === 0 ? (
           <p className="empty">Ninguna licitación cumple estos filtros.</p>
+        ) : tab === "principal" && vista === "completa" ? (
+          <div className="cards">
+            {filas.map((f) => (
+              <Tarjeta key={f.slug} f={f} ahora={ahora} />
+            ))}
+          </div>
         ) : (
           <div className="table-wrap">
             <table className="cards-on-mobile">
