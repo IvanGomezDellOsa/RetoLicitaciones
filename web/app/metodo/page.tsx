@@ -86,15 +86,13 @@ export default function Metodo() {
           </div>
         </section>
 
-        <section className="section" aria-labelledby="prototipo">
+        <section className="section" aria-labelledby="alcance">
           <div className="section-head">
-            <h2 id="prototipo" className="t-h24">Prototipo vs. producción</h2>
-            <p className="t-body t-meta">Esta es una corrida puntual para un día. Qué se simplificó y cómo se automatizaría.</p>
+            <h2 id="alcance" className="t-h24">Alcance de esta corrida</h2>
+            <p className="t-body t-meta">Una corrida puntual para el 24/11/2026. Esto es lo que se hizo y cómo.</p>
           </div>
-          <div className="cols-2">
-            <div className="prose">
-              <h3 className="t-h16">En esta corrida</h3>
-              <ul>
+          <div className="prose">
+            <ul>
                 <li>Una sola ingesta: los conjuntos de datos del mes, filtrados al 24/11/2026.</li>
                 <li>
                   La traducción previa de los textos en catalán y gallego y la lectura de los {c.lista_principal} pliegos se hicieron en una sesión
@@ -103,16 +101,6 @@ export default function Metodo() {
                 <li>La revisión humana de los casos dudosos se hizo en la misma sesión y quedó escrita en la configuración con su motivo.</li>
                 <li>Los cruces con fuentes autonómicas se hicieron una vez; Andalucía y Navarra, por muestreo.</li>
               </ul>
-            </div>
-            <div className="prose">
-              <h3 className="t-h16">En producción</h3>
-              <ul>
-                <li>Una tarea programada cada mañana descarga el día anterior, lo procesa y publica. Cada etapa es idempotente: repetirla no duplica nada.</li>
-                <li>La traducción y la extracción de los 4 bloques pasan a una API de modelo de lenguaje con salida tipada, y las valida el mismo validador de citas, importes y puntos.</li>
-                <li>Los casos dudosos llegan a una cola de revisión; lo que decide una persona se guarda y ajusta los umbrales.</li>
-                <li>Cada fuente autonómica es un adaptador al mismo formato, y un cruce que encuentra una licitación de software ausente avisa antes de publicar.</li>
-              </ul>
-            </div>
           </div>
         </section>
 
