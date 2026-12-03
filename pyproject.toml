@@ -1,0 +1,27 @@
+[project]
+name = "retolicitaciones"
+version = "0.1.0"
+description = "Licitaciones de software, web e IA publicadas en España en un día dado, a partir de PLACSP"
+requires-python = ">=3.11"
+dependencies = [
+    "lxml",
+    "httpx",
+    "pydantic>=2",
+    "pyyaml",
+    "python-dotenv",
+    "openpyxl",
+    "pymupdf",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pipeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

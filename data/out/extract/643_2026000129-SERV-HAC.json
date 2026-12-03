@@ -1,0 +1,180 @@
+{
+ "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927",
+ "expediente": "2026000129/SERV/HAC",
+ "base": "643",
+ "carpeta": "643_2026000129-SERV-HAC",
+ "documentos": {
+  "PCAP": "01_PCAP_PCAP",
+  "PPT": "02_PPT_PPT"
+ },
+ "procedimiento_pliego": "Abierto simplificado abreviado (art. 159.6 LCSP)",
+ "objeto_corto": "Mantenimiento y soporte del software de firma biométrica VIDsigner y de control de presencia Evalos 8 (dos lotes)",
+ "lotes": [
+  {
+   "lote": "1",
+   "objeto": "Mantenimiento del sistema de firma electrónica biométrica VIDsigner (Validated ID)",
+   "sin_iva": 11925.0,
+   "sin_iva_anual": 3975.0
+  },
+  {
+   "lote": "2",
+   "objeto": "Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)",
+   "sin_iva": 13275.0,
+   "sin_iva_anual": 4425.0
+  }
+ ],
+ "que_piden": {
+  "resumen": "Mantenimiento, soporte técnico y actualización de dos productos de software comerciales del Ayuntamiento, en dos lotes. Lote 1: la solución de firma biométrica VIDsigner, con sus licencias, actualizaciones, correctivo, soporte a usuarios y reposición de las tabletas de firma averiadas. Lote 2: la aplicación de control de presencia Evalos 8 (portal del empleado y servicios web, hasta 3.000 usuarios), con licencias, nuevas versiones y una bolsa de 50 horas anuales de servicio técnico.",
+  "fuentes": [
+   {
+    "doc": "PCAP",
+    "pagina": 3,
+    "cita": "El objeto del presente contrato es la prestación del servicio de mantenimiento, soporte técnico y actualización de los sistemas de firma electrónica biométrica y de control de presencia del Ayuntamiento de Burgos"
+   },
+   {
+    "doc": "PPT",
+    "pagina": 6,
+    "cita": "actualización de la solución de firma electrónica biométrica VIDsigner, de Validated ID, incluyendo el servicio de firma en la modalidad contratada y el soporte sobre las tabletas de captura de firma"
+   },
+   {
+    "doc": "PPT",
+    "pagina": 7,
+    "cita": "Sustitución o reparación de las tabletas de firma que resulten averiadas por causas no imputables a un uso indebido."
+   },
+   {
+    "doc": "PPT",
+    "pagina": 9,
+    "cita": "durante el plazo de duración del contrato, incluyendo el mantenimiento de las licencias, el soporte técnico, el suministro de nuevas versiones y una bolsa de horas de servicio técnico especializado."
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "sin_iva": 25200.0,
+  "con_iva": 30492.0,
+  "tipo_iva": "21%",
+  "valor_estimado": 42000.0,
+  "duracion": "3 años por lote desde la fecha que fije la adjudicación (el PPT prevé el inicio el 01/11/2026 en el lote 1 y el 15/11/2026 en el lote 2, o el acta de inicio si la formalización es posterior)",
+  "prorrogas": "Prórroga anual hasta un máximo de 2 años en ambos lotes (art. 29.2 LCSP)",
+  "forma_pago": "Abonos mensuales según las prestaciones realizadas, previa factura conformada",
+  "fuentes": [
+   {
+    "doc": "PCAP",
+    "pagina": 4,
+    "cita": "25.200,00 € 5.292,00 € 30.492,00 €"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 4,
+    "cita": "asciende a 30.942,00 Euros (IVA incluido)."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 4,
+    "cita": "El valor estimado del contrato asciende a 42.000,00 euros (IVA no incluido)."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 5,
+    "cita": "El contrato tendrá una duración de tres (3) años"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 5,
+    "cita": "En ambos lotes se contempla la posibilidad de prórroga anual hasta un máximo dos (2) años"
+   },
+   {
+    "doc": "PPT",
+    "pagina": 6,
+    "cita": "1 1 de noviembre de 2026 3 años 2 anuales"
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 15,
+    "cita": "El pago del servicio se efectuará mediante abonos mensuales según las prestaciones realizadas, previa presentación de factura debidamente conformada."
+   }
+  ]
+ },
+ "baremo": {
+  "criterios": [
+   {
+    "criterio": "Proposición económica (precio por anualidad, en cada lote)",
+    "tipo": "formula",
+    "puntos": 100,
+    "como_se_calcula": "Pi = Pmax (Ofx/Ofi), con Ofx = mayor porcentaje de baja que no incurra en temeridad y Ofi = porcentaje de baja de la oferta a valorar",
+    "fuentes": [
+     {
+      "doc": "PCAP",
+      "pagina": 8,
+      "cita": "Proposición económica: Hasta 100 puntos. Se valorará en ambos lotes por la siguiente fórmula en función del precio por anualidad:"
+     }
+    ]
+   }
+  ],
+  "total": 100,
+  "formula_precio": {
+   "texto": "Pi = Pmax (Ofx/Ofi). Siendo: Pi: puntuación de la oferta a valorar; Pmax: puntuación máxima del criterio (100 puntos); Ofx: mayor porcentaje de baja que no incurra en temeridad; Ofi: porcentaje de baja de la oferta a valorar",
+   "tipo_canonico": "desconocida",
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 8,
+     "cita": "Pi = Pmax (Ofx/Ofi)"
+    },
+    {
+     "doc": "PCAP",
+     "pagina": 8,
+     "cita": "Ofx: mayor porcentaje de baja que no incurra en temeridad"
+    },
+    {
+     "doc": "PCAP",
+     "pagina": 8,
+     "cita": "Ofi: porcentaje de baja de la oferta a valorar"
+    }
+   ]
+  },
+  "umbral_tecnico": "No consta en el pliego (criterio único: precio)",
+  "anormalidad": {
+   "texto": "Art. 85 RGLCAP por remisión del PCAP; procedimiento del art. 149.4 LCSP",
+   "tipo": "rglcap85_remision",
+   "fuentes": [
+    {
+     "doc": "PCAP",
+     "pagina": 9,
+     "cita": "se aplicarán los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas"
+    }
+   ]
+  }
+ },
+ "cierre": {
+  "fecha": "2026-12-10",
+  "hora": "23:59",
+  "zona": "Europe/Madrid",
+  "donde": "Solo electrónicamente en la Plataforma de Contratación del Sector Público (herramienta de preparación y presentación de ofertas); no se admite el registro electrónico del Ayuntamiento. Solo licitadores inscritos en el ROLECE (o con la inscripción solicitada)",
+  "fuentes": [
+   {
+    "doc": "PCAP",
+    "pagina": 9,
+    "cita": "El plazo de presentación de proposiciones finalizará a las 23;59 horas del décimo (10) día hábil a contar desde el siguiente al que aparezca publicado el anuncio en la Plataforma de Contratación del Sector Público."
+   },
+   {
+    "doc": "PCAP",
+    "pagina": 9,
+    "cita": "sin que puedan presentarse a través del Registro electrónico del Ayuntamiento."
+   },
+   {
+    "doc": "feed",
+    "pagina": null,
+    "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-10, EndTime 23:59:00"
+   }
+  ]
+ },
+ "avisos": [
+  "Incoherencia interna del importe con IVA: el texto dice 30.942,00 € y la tabla 30.492,00 € (PCAP p. 4); 25.200 × 1,21 = 30.492, que coincide con el feed. Se toma 30.492,00 €.",
+  "La fórmula del precio define Ofx y Ofi como porcentajes de baja: tal como está escrita (Ofx/Ofi), la oferta con menor baja obtendría más puntos que la de mayor baja. Se transcribe sin corregir (guía §6.5).",
+  "El PCAP da el plazo como regla (10 días hábiles desde el día siguiente a la publicación, 23:59; con errata «23;59»). La fecha 10/12/2026 del feed es coherente con la regla: en Castilla y León el lunes 07/12/2026 es festivo (traslado del Día de la Constitución, Decreto 9/2025 de calendario laboral) y el 08/12 es festivo nacional, así que el décimo día hábil desde el 25/11 es el 10/12.",
+  "El PPT (p. 6) fija el inicio de los lotes el 01/11/2026 y el 15/11/2026, antes de la publicación; prevé el acta de inicio si la formalización es posterior.",
+  "Dos lotes no reflejados en la guía: lote 1 = 11.925 € y lote 2 = 13.275 € sin IVA (3 anualidades).",
+  "Nivel: mantenimiento, licencias y soporte de dos productos de software comercial (VIDsigner y Evalos 8), sin desarrollo; las tabletas son un elemento secundario del lote 1. Se reclasifica de núcleo a licencias.",
+  "ProcedureCode 14 en el feed: el PCAP confirma «Abierto Simplificado Abreviado (art. 159.6 LCSP)»."
+ ]
+}

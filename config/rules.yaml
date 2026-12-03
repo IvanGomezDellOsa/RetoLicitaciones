@@ -1,0 +1,117 @@
+# Reglas del pipeline. Cambiar un umbral o una lista aquí cambia el resultado sin tocar código.
+# Cada expediente guarda qué regla disparó, así que el efecto de un cambio se puede medir.
+
+importe:
+  # Presupuesto base de licitación sin IVA, inferior estricto (decisión D4).
+  umbral: 70000
+  # "Cerca del umbral" con IVA: con IVA (o sin IVA x 1,21 si el feed no lo trae) desde umbral x factor.
+  cerca_umbral_factor: 0.95
+  iva_general: 0.21
+
+# Señales de reglas: son rasgos para el enrutamiento y para auditar, no deciden solas (guía §5.2, plan punto M).
+cpv:
+  nucleo:            # software, web y datos: prefijos
+    - "722"     # programación y consultoría de software (rama 72200000)
+    - "7224"    # análisis y programación de sistemas
+    - "7226"    # servicios relacionados con el software
+    - "7242"    # desarrollo de Internet / intranet
+    - "72413"   # diseño de sitios web
+    - "72416"   # proveedores de servicios de aplicaciones (ASP)
+    - "72316"   # análisis de datos
+    - "72320"   # servicios de bases de datos
+    - "72322"
+    - "48"      # paquetes de software y sistemas de información
+  falsos_positivos:  # dentro de 72/48 pero normalmente no son software (revisar)
+    "48952000": megafonía
+    "48760000": antivirus
+    "48761000": antivirus
+    "72250000": servicios de sistemas y apoyo (CAU)
+    "72253000": servicios de asistencia (CAU)
+    "72611000": apoyo técnico informático
+    "72100000": consultoría de equipo informático
+    "72700000": servicios de red
+    "72710000": red de área local
+    "72720000": red de área extensa
+    "72415000": hospedaje web
+    "72800000": auditoría y pruebas informáticas
+    "72900000": copias de seguridad
+    "72512000": gestión documental (a menudo digitalización)
+    "72310000": tratamiento de datos (tabulación)
+    "72311000": tabulación
+    "72312000": entrada de datos
+    "72313000": captura de datos
+    "72314000": recogida y cotejo de datos
+  falsos_positivos_prefijos:
+    "488": hardware y servidores dentro de la división 48
+  perifericos:       # a veces esconden software (pilotos de IA, marketing con web, mantenimiento)
+    "731": investigación y desarrollo
+    "732": consultoría de I+D
+    "733": diseño y ejecución de I+D
+    "79342": marketing
+    "79341": publicidad
+    "7933": estadística
+    "50312": mantenimiento de equipo informático
+    "5032": reparación y mantenimiento de ordenadores
+    "80533": formación informática
+    "302": equipo informático
+
+# Léxico multilingüe (es/ca/eu/gl). Se busca en título + objeto, sin distinguir mayúsculas y con límites de palabra.
+# Las expresiones son regex de Python. `fuertes` cuentan solas como señal; `ambiguas` solo suman con otra señal.
+lexico:
+  fuertes:
+    software: '\bsoftware\w*|\bprogramari\b|\bsoftwarea\b'
+    aplicacion_informatica: '\baplicaci[oó]n(es)? (inform[aá]tica|m[oó]vil|web)\w*|\baplicaci[oó]ns? (inform[aà]tica|m[oò]bil|web)\w*|\baplicatiu\w*|\baplikazio\w*|\bapps?\b'
+    web: '\b(p[aá]gina|sitio|portal|p[aà]gina|lloc|p[aá]xina)s? web\b|\bweb[- ]?(orri|gune)\w*|\bwebs?\b|\bwordpress\b|\bdrupal\b|\bintranet\b|\bgeoportal\w*|\bsede electr[oó]nica\b|\bseu electr[oò]nica\b'
+    ia: '\binteligencia artificial\b|\binte(l·l|l\.l|ŀl|ll)ig[eè]ncia artificial\b|\bintelixencia artificial\b|\badimen artifizial\w*|\baprendizaje autom[aá]tico\b|\bmachine learning\b|\bchatbots?\b|\basistente virtual\b|\bprocesamiento del lenguaje\b|\bvisi[oó]n artificial\b|\bIA generativa\b|\bLLM\w*\b|\bdeep learning\b'
+    datos: '\bbig data\b|\bbusiness intelligence\b|\bcuadros? de mando\b|\banal[ií]tica (de datos|predictiva|web)\b|\bdata ?warehouse\b'
+    gestion: '\bERP\b|\bCRM\b|\bSaaS\b|\bgestor(es)? de contenidos\b|\bCMS\b|\bRPA\b|\bautomatizaci[oó]n de procesos\b|\bSIG\b|\bGIS\b|\blms\b|\bmoodle\b|\be-?learning\b|\btramitaci[oó]n electr[oó]nica\b|\badministraci[oó]n electr[oó]nica\b|\bexpediente electr[oó]nico\b|\bfirma electr[oó]nica\b'
+    desarrollo_sw: '\bdesarrollo de (software|aplicaci\w+|sistemas|plataforma\w*|portal\w*)\b|\bdesenvolupament (de |d.)(programari|aplicaci\w+|sistemes|plataform\w+)\b|\bprogramaci[oó]n\b|\bmantenimiento (evolutivo|correctivo|adaptativo)\b|\bciberseguridad\b|\bciberseguretat\b|\baccesibilidad web\b|\bplataforma (digital|tecnol[oó]gica|web|online|en l[ií]nea)\b|\bplataforma de gesti[oó]n\b'
+    licencias: '\blicencias? (de )?(software|uso de software)\b|\bllic[eè]ncies? (de )?programari\b|\blizentzi\w*\b|\bsuscripci[oó]n(es)? (de|del) software\b|\bsubscripci[oó] (de|del) programari\b'
+    tic_generico: '\binform[aá]tic\w*|\binform[aà]tic\w*|\btelem[aá]tic\w*|\binformatiko\w*'
+  # IA en mayúsculas, sensible a mayúsculas: no captura "vía", "media" ni "ia" dentro de palabras.
+  ia_sigla: '\bIA\b'
+  ambiguas:
+    licencia: '\blicencias?\b|\bllic[eè]ncies?\b'
+    aplicacion: '\baplicaci[oó]n\w*|\baplicaci[oó]\b'
+    plataforma: '\bplataformas?\b|\bplataform\w*'
+    desarrollo: '\bdesarrollo\b|\bdesenvolupament\b|\bgarapen\w*|\bdesenvolvemento\b'
+    digital: '\bdigital\w*|\bdigitaliz\w*|\bdigitalitz\w*'
+    sistema: '\bsistemas? de (informaci[oó]n|gesti[oó]n)\b|\bsistema d.informaci[oó]\b'
+
+# Prefiltro de la guía §8.2, solo como control (debe seguir dando 53 y 27 el 24/11/2026).
+prefiltro_guia:
+  cpv_prefijos: ["72", "48"]
+  palabras: ["software", "aplicación", "aplicacion", "página web", "pagina web", "sitio web", "portal", "web",
+             "inteligencia artificial", "desarrollo", "plataforma", "programari", "aplicatiu", "lizentzia",
+             "softwarea", "chatbot", "digital"]
+
+jev:
+  model: jev-1.14.0          # versión fijada, no el alias
+  url: https://api.typesafe.ai/v1/systemone
+  concurrencia: 4
+  timeout_s: 60
+  reintentos: 5
+  coste_usd_por_mtok_input: 0.042
+
+# Lista principal (decisión de alcance del 02/12/2026): «Desarrollo, plataformas e IA» (código nucleo) +
+# licencias (suscripción, renovación o soporte de software comercial). El nivel se muestra siempre y la web ofrece
+# un filtro «solo desarrollo» (= nivel nucleo).
+lista_principal:
+  niveles: [nucleo, licencias]
+  etiquetas:                 # texto que ven el Excel, el Markdown, el JSON y la web
+    nucleo: Desarrollo, plataformas e IA
+    licencias: Licencias y suscripciones de software
+  filtro_solo_desarrollo: [nucleo]
+
+# Criterio de alcance: el reto pide «desarrollo web, software e inteligencia artificial». Hardware,
+# administración de sistemas, telecomunicaciones, redes y su mantenimiento no entran en la lista principal: van a TECNOLOGIA_GENERAL (solapa
+# aparte). Un expediente mixto entra solo si el pliego muestra que el software es la parte principal; si no,
+# TECNOLOGIA_GENERAL con motivo «mixto con predominio de hardware» (se decide en la revisión, no aquí).
+enrutamiento:
+  tecnologia_general_p_ict_adjacent: 0.95   # automático: TIC adyacente casi segura...
+  tecnologia_general_max_p_tech: 0.05       # ...y sin rastro de software
+  incluir_p_tech: 0.70        # P(core_software) + P(software_license)
+  excluir_p_not_ict: 0.70
+  revisar_p_ict_adjacent: 0.50
+  revisar_mixed: 0.70
+  forzar_core_ai_web: 0.70    # involves_ai o involves_web por encima de esto -> nivel núcleo aunque gane licencia

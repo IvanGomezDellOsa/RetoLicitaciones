@@ -1,0 +1,238 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RetoLicitaciones//cierres//ES
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20997668@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261209T235900
+DTEND;TZID=Europe/Madrid:20261209T235900
+SUMMARY:Cierre licitación CONMIX-0310/2026 · Ajuntament de Reus
+DESCRIPTION:Contrato mixto para el área de Recursos Humanos del Ayuntamien
+ to: (1) un sistema en la nube que digitaliza y clasifica automáticamente 
+ con IA los documentos del archivo en papel de RRHH\, con funcionamiento y 
+ soporte durante un año mientras el personal termina la digitalización\; 
+ y (2) un asistente vi Dónde: Solo electrónicamente\, con la herramienta 
+ de presentación telemática de ofertas del perfil del contratante del Ayu
+ ntamiento de Reus en la Plataforma de Serveis de Contractació Pública
+URL:https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d
+ -b1c7-4766eb3b33f6/300948441
+END:VEVENT
+BEGIN:VEVENT
+UID:21009879@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T235900
+DTEND;TZID=Europe/Madrid:20261211T235900
+SUMMARY:Cierre licitación 300/2026/00590 · Área de Gobierno de Cultura\,
+  Turismo y Deporte
+DESCRIPTION:Arrendamiento de una plataforma web para gestionar clubes de le
+ ctura virtuales de las bibliotecas municipales de Madrid (al menos 3 clube
+ s simultáneos de 500 usuarios cada uno\, salas\, chat\, foro\, buscador e
+  histórico)\, personalizable con la imagen del Ayuntamiento y accesible s
+ egún el RD 1112/2018\,  Dónde: Oferta electrónica en un único archivo 
+ a través de la Plataforma de Contratación del Sector Público\, en los t
+ érminos del anuncio de licitación
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:20997736@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261228T120000
+DTEND;TZID=Europe/Madrid:20261228T120000
+SUMMARY:Cierre licitación 006_26001719 · Institut de Cultura de Barcelona
+DESCRIPTION:Oficina técnica especializada que planifica\, coordina y hace 
+ el seguimiento de los proyectos web del Institut de Cultura de Barcelona (
+ ICUB) y da apoyo técnico para definir y validar soluciones tecnológicas 
+ digitales\, con un ingeniero sénior/coordinador y un ingeniero júnior. E
+ l servicio no incluye  Dónde: Exclusivamente en el Portal de contratació
+ n electrónica del Ayuntamiento de Barcelona (seuelectronica.ajuntament.ba
+ rcelona.cat/licitacioelectronica)\; no en PLACSP
+URL:https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e
+ -9986-2ff66b62ef0f/300946888
+END:VEVENT
+BEGIN:VEVENT
+UID:21009401@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261209T235900
+DTEND;TZID=Europe/Madrid:20261209T235900
+SUMMARY:Cierre licitación 2026-065 · Gerencia Calviá 2000
+DESCRIPTION:Migración de la aplicación de nóminas actual (A3EQUIPO) a A3
+ INNUVA Laboral-Nóminas en modalidad SaaS (hasta 800 trabajadores\, 8 usua
+ rios concurrentes)\, con los módulos de formación y WebServices. Incluye
+  el análisis funcional\, la configuración\, la migración de datos y la 
+ puesta en marcha\, más el man Dónde: Licitación electrónica en la Plat
+ aforma de Contratación del Sector Público
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:21009788@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261210T180000
+DTEND;TZID=Europe/Madrid:20261210T180000
+SUMMARY:Cierre licitación 26/ANT/59252 · Rectorado de la Universidad de S
+ evilla
+DESCRIPTION:Renovación por un año de la licencia Signals ChemDraw Univers
+ ity Edition Medium (151 a 300 usuarios) para la docencia en varios centros
+  de la Universidad de Sevilla\, con soporte técnico telefónico y actuali
+ zaciones automáticas de versión durante la vigencia. Dónde: Exclusivame
+ nte de forma electrónica\, con la herramienta de preparación y presentac
+ ión de ofertas de la Plataforma de Contratación del Sector Público
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:20997733@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261209T130000
+DTEND;TZID=Europe/Madrid:20261209T130000
+SUMMARY:Cierre licitación 2611MS04 · Corporació Catalana de Mitjans Audi
+ ovisuals\, SA (CCMA\, SA)
+DESCRIPTION:Renovación por un año más de las suscripciones de Red Hat de
+  la Corporació Catalana de Mitjans Audiovisuals: 17 Red Hat Enterprise Li
+ nux Server Standard y 1 Red Hat JBoss Enterprise Application Platform de 1
+ 6 núcleos\, cuyo mantenimiento vence el 14/01/2027. Dónde: Solo por vía
+  telemática en la Plataforma de Serveis de Contractació Pública de la G
+ eneralitat (perfil de contratante de la CCMA)\, con la herramienta Sobre D
+ igital
+URL:https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb
+ -abf9-fda32fbc0089/300947898
+END:VEVENT
+BEGIN:VEVENT
+UID:21009809@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261210T235900
+DTEND;TZID=Europe/Madrid:20261210T235900
+SUMMARY:Cierre licitación 310/26 · Junta de Gobierno del Ayuntamiento de 
+ Santander
+DESCRIPTION:Renovación de las licencias\, suscripciones\, actualizaciones 
+ y componentes de la plataforma de gestión documental DocuWare que el Ayun
+ tamiento ya tiene implantada en local (on-premise)\, para 2027-2029\, más
+  una bolsa accesoria de 50 horas de consultoría técnica para actualizar\
+ , adaptar o migrar la pla Dónde: En formato electrónico en la Plataforma
+  de Contratación del Sector Público
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:21008927@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261210T235900
+DTEND;TZID=Europe/Madrid:20261210T235900
+SUMMARY:Cierre licitación 2026000129/SERV/HAC · Concejalía Delegada de M
+ odernización Administrativa y Digitalización del Ayuntamiento de Burgos
+DESCRIPTION:Mantenimiento\, soporte técnico y actualización de dos produc
+ tos de software comerciales del Ayuntamiento\, en dos lotes. Lote 1: la so
+ lución de firma biométrica VIDsigner\, con sus licencias\, actualizacion
+ es\, correctivo\, soporte a usuarios y reposición de las tabletas de firm
+ a averiadas. Lote 2: la ap Dónde: Solo electrónicamente en la Plataforma
+  de Contratación del Sector Público (herramienta de preparación y prese
+ ntación de ofertas)\; no se admite el registro electrónico del Ayuntamie
+ nto. Solo licitadores inscritos en el ROLECE (o con la inscripción solici
+ tada)
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:20997632@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T140000
+DTEND;TZID=Europe/Madrid:20261211T140000
+SUMMARY:Cierre licitación PcPG/2026/829652 · Axencia para a Modernizació
+ n Tecnolóxica de Galicia (AMTEGA)
+DESCRIPTION:Renovación para 2027\, 2028 y 2029 de la suscripción anual a 
+ Invox Medical (dictado por voz\, transcripción automática de audio a tex
+ to y generación de informes estructurados con inteligencia artificial: In
+ vox Dictation e Invox Aura) para el Instituto de Medicina Legal de Galicia
+ \, hasta 10 usuarios co Dónde: Electrónicamente en el Sistema de Licitac
+ ión Electrónica de la Xunta de Galicia (SILEX)\, www.conselleriadefacend
+ a.es/silex
+URL:https://www.contratosdegalicia.gal/licitacion?N=829652
+END:VEVENT
+BEGIN:VEVENT
+UID:20997661@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261209T140000
+DTEND;TZID=Europe/Madrid:20261209T140000
+SUMMARY:Cierre licitación 914787/26 · Àrea Metropolitana de Barcelona
+DESCRIPTION:Renovación durante 36 meses de las suscripciones de BIMcollab 
+ que usan los técnicos BIM del Àrea Metropolitana de Barcelona: 2 licenci
+ as flotantes de BIMcollab Zoom Pro (detección de colisiones e incidencias
+  en modelos BIM) y 50 usuarios de BIMcollab Nexus Premium Plan. El adjudic
+ atario debe ser dis Dónde: En la forma\, plazo y lugar del anuncio de lic
+ itación del perfil del contratante del AMB en la Plataforma de Serveis de
+  Contractació Pública (herramienta Sobre Digital)
+URL:https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26
+ -89d0-4990beadccff/300948704
+END:VEVENT
+BEGIN:VEVENT
+UID:21009461@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261209T235900
+DTEND;TZID=Europe/Madrid:20261209T235900
+SUMMARY:Cierre licitación 2026CONTRA000112 · Teniente de Alcalde de Contr
+ atación del Ayuntamiento de Antequera
+DESCRIPTION:Suscripción durante tres años a tres licencias de Autodesk Ar
+ chitecture\, Engineering and Construction Collection (Revit\, Civil 3D\, A
+ utoCAD\, InfraWorks\, Navisworks y otros) para el departamento de Urbanism
+ o\, para implantar la metodología BIM\, más el soporte técnico de insta
+ lación y mantenimiento dura Dónde: Electrónicamente\, solo con la herra
+ mienta de preparación y presentación de ofertas de la Plataforma de Cont
+ ratación del Sector Público
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:20997613@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261216T140000
+DTEND;TZID=Europe/Madrid:20261216T140000
+SUMMARY:Cierre licitación 2026/CO_SSUM/0046 · Ayuntamiento de Vitoria-Gas
+ teiz-Concejala Delegada del Departamento de Modernización de la Administr
+ ación
+DESCRIPTION:Soporte y mantenimiento de primer nivel\, en castellano\, de 10
+  licencias perpetuas de CA Plex 7 (herramienta de desarrollo con la que el
+  Ayuntamiento de Vitoria-Gasteiz mantiene aplicaciones propias) del 1 de e
+ nero de 2027 al 31 de diciembre de 2029. El adjudicatario debe ser distrib
+ uidor autorizado  Dónde: Solo electrónicamente en la Plataforma de Contr
+ atación Pública de Euskadi (www.contratacion.euskadi.eus)\, con certific
+ ado digital\, antes de la fecha y hora del anuncio
+URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
+ uncio_contratacion/expjaso766529/es_doc/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:20997641@retolicitaciones
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Madrid:20261202T140000
+DTEND;TZID=Europe/Madrid:20261202T140000
+SUMMARY:Cierre licitación 8004330008-2026-0011604 · Diputació de Tarrago
+ na
+DESCRIPTION:Suscripción durante 4 años a la plataforma de tiques e invent
+ ario GLPI en modalidad SaaS (licencias\, alojamiento en la nube y mantenim
+ iento y soporte avanzado) para la Diputació de Tarragona y los consejos c
+ omarcales del Camp de Tarragona\, Terres de l'Ebre y Baix Penedès\, para 
+ hasta 50 técnicos. Dis Dónde: Oferta electrónica en la plataforma de co
+ ntratación electrónica de la Diputació de Tarragona (registro previo de
+  licitadores)\, con fecha y hora del anuncio del perfil del contratante
+URL:https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd
+ -b7a7-de98a64f5c05/300948818
+END:VEVENT
+END:VCALENDAR

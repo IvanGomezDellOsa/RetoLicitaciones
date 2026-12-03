@@ -1,0 +1,676 @@
+{
+ "descripcion": "Traducciones al castellano de los textos oficiales que no están en castellano (títulos, citas de pliego, fórmulas). Se indexan por el texto original exacto: si el original cambia, la traducción deja de aplicarse y el texto se muestra sin traducir. Los originales no se modifican nunca.",
+ "origen": "Prototipo: traducción hecha por Claude en la sesión de trabajo y revisable. En producción, una etapa del pipeline con un servicio de traducción que rellena este mismo archivo.",
+ "traducciones": [
+  {
+   "idioma": "ca",
+   "original": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+   "es": "El objeto del contrato es el suministro de un sistema de digitalización y clasificación automática de documentos del archivo en papel de recursos humanos (RRHH) y de un chatbot para el espacio laboral.  El objeto del contrato incluye lo siguiente:  - Suministro de un sistema de digitalización y clasificación automatizada de documentos en formato papel del archivo de RRHH usando IA y garantizar su funcionamiento y soporte técnico en la nube durante 1 año hasta que finalice el proceso de digitalización que hará el personal de RRHH.  - Suministro de un Asistente Virtual web o Chatbot conversacional integrado en el espacio laboral de la intranet municipal para realizar consultas sobre la normativa, instrucciones y convenio laboral, explotando de forma inteligente la documentación previamente cargada usando IA Generativa."
+  },
+  {
+   "idioma": "ca",
+   "original": "Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA",
+   "es": "Suministro de un sistema de digitalización y clasificación automatizada de documentos en formato papel del archivo de RRHH usando IA"
+  },
+  {
+   "idioma": "ca",
+   "original": "Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal",
+   "es": "Suministro de un Asistente Virtual web o Chatbot conversacional integrado en el espacio laboral de la intranet municipal"
+  },
+  {
+   "idioma": "ca",
+   "original": "el valor estimat del contracte és de 33.818,11 euros",
+   "es": "el valor estimado del contrato es de 33.818,11 euros"
+  },
+  {
+   "idioma": "ca",
+   "original": "La durada del contracte és d’un any i sis mesos, a comptar des de l’endemà de la formalització del contracte administratiu (acceptació de l’adjudicació).",
+   "es": "La duración del contrato es de un año y seis meses, a contar desde el día siguiente a la formalización del contrato administrativo (aceptación de la adjudicación)."
+  },
+  {
+   "idioma": "ca",
+   "original": "El termini de lliurament serà de 6 mesos pel subministrament dels sistemes objecte del contracte i 1 any posterior de suport i manteniment amb el servei al núvol.",
+   "es": "El plazo de entrega será de 6 meses para el suministro de los sistemas objeto del contrato y 1 año posterior de soporte y mantenimiento con el servicio en la nube."
+  },
+  {
+   "idioma": "ca",
+   "original": "El pagament a l’empresa contractista s’efectuarà contra presentació de factura expedida d’acord amb la normativa vigent sobre factura electrònica",
+   "es": "El pago a la empresa contratista se efectuará contra presentación de factura expedida de acuerdo con la normativa vigente sobre factura electrónica"
+  },
+  {
+   "idioma": "ca",
+   "original": "Data límit de presentació d'ofertes: 10 dies hàbils a comptar des de l’endemà de la publicació de l’anunci de licitació al perfil del contractant.",
+   "es": "Fecha límite de presentación de ofertas: 10 días hábiles a contar desde el día siguiente a la publicación del anuncio de licitación en el perfil del contratante."
+  },
+  {
+   "idioma": "ca",
+   "original": "La presentació de les ofertes serà mitjançant l’eina denominada «presentació telemàtica d’ofertes» disponible al Perfil del Contractant de l’Ajuntament de Reus.",
+   "es": "La presentación de las ofertas será mediante la herramienta denominada «presentación telemática de ofertas» disponible en el Perfil del Contratante del Ayuntamiento de Reus."
+  },
+  {
+   "idioma": "ca",
+   "original": "fins a 67 punts",
+   "es": "hasta 67 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "fins a 13 punts",
+   "es": "hasta 13 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "IVA) fins a 20 punts",
+   "es": "IVA) hasta 20 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "Pi = Pmax * (IMax – Ov ) / (IMax – Om). Pmax = puntuació màxima del criteri; Pi = puntuació obtinguda per cada licitador; Om = import total més baix ofert pels licitadors (IVA exclòs); Ov = import total del licitador que es valora (IVA exclòs); IMax = imports màxim de licitació (IVA exclòs). Arrodoniment a dos decimals",
+   "es": "Pi = Pmax * (IMax – Ov ) / (IMax – Om). Pmax = puntuación máxima del criterio; Pi = puntuación obtenida por cada licitador; Om = importe total más bajo ofertado por los licitadores (IVA excluido); Ov = importe total del licitador que se valora (IVA excluido); IMax = importe máximo de licitación (IVA excluido). Redondeo a dos decimales"
+  },
+  {
+   "idioma": "ca",
+   "original": "IMax = Imports màxim de licitació (IVA exclòs)",
+   "es": "IMax = Importe máximo de licitación (IVA excluido)"
+  },
+  {
+   "idioma": "ca",
+   "original": "Quan concorrin quatre o més licitadors, les que siguin inferiors en més de 10 unitats percentuals a la mitja aritmètica de les ofertes presentades.",
+   "es": "Cuando concurran cuatro o más licitadores, las que sean inferiores en más de 10 unidades porcentuales a la media aritmética de las ofertas presentadas."
+  },
+  {
+   "idioma": "ca",
+   "original": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital.",
+   "es": "Las prestaciones consisten en el servicio de oficina técnica especializada para dar soporte a la planificación, coordinación y seguimiento de los proyectos web impulsados por el Institut de Cultura de Barcelona (ICUB), así como para aportar capacidad de análisis y soporte técnico en la definición de soluciones tecnológicas en el ámbito digital."
+  },
+  {
+   "idioma": "ca",
+   "original": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment",
+   "es": "Las prestaciones consisten en el servicio de oficina técnica especializada para dar soporte a la planificación, coordinación y seguimiento"
+  },
+  {
+   "idioma": "ca",
+   "original": "garantir la correcta planificació, coordinació i seguiment dels projectes web de l’ICUB",
+   "es": "garantizar la correcta planificación, coordinación y seguimiento de los proyectos web del ICUB"
+  },
+  {
+   "idioma": "ca",
+   "original": "és de 70.124,10 euros (IVA inclòs), amb el desglossament següent: • 57.953,80 euros, pressupost net",
+   "es": "es de 70.124,10 euros (IVA incluido), con el desglose siguiente: • 57.953,80 euros, presupuesto neto"
+  },
+  {
+   "idioma": "ca",
+   "original": "Preu hora enginyer sènior / coordinador: 66,44 €",
+   "es": "Precio hora ingeniero sénior / coordinador: 66,44 €"
+  },
+  {
+   "idioma": "ca",
+   "original": "Preu hora enginyer junior: 27,18 €",
+   "es": "Precio hora ingeniero júnior: 27,18 €"
+  },
+  {
+   "idioma": "ca",
+   "original": "El VEC és de 278.178,24 euros (IVA exclòs).",
+   "es": "El VEC es de 278.178,24 euros (IVA excluido)."
+  },
+  {
+   "idioma": "ca",
+   "original": "La durada del contracte serà d’1 any comptador a partir del dia 1 de gener de 2027",
+   "es": "La duración del contrato será de 1 año contado a partir del día 1 de enero de 2027"
+  },
+  {
+   "idioma": "ca",
+   "original": "Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals.",
+   "es": "Se prevé la posibilidad de prorrogar el contrato hasta 3 años adicionales."
+  },
+  {
+   "idioma": "ca",
+   "original": "La contractista ha de presentar la factura electrònica corresponent a les prestacions executades en el període d’un mes.",
+   "es": "La contratista debe presentar la factura electrónica correspondiente a las prestaciones ejecutadas en el periodo de un mes."
+  },
+  {
+   "idioma": "ca",
+   "original": "El límit horari per presentar les ofertes és les 12:00 hores del darrer dia establert com a data final del termini.",
+   "es": "El límite horario para presentar las ofertas es las 12:00 horas del último día establecido como fecha final del plazo."
+  },
+  {
+   "idioma": "ca",
+   "original": "La presentació de l’oferta es farà exclusivament a través del Portal de contractació electrònica de l’Ajuntament de Barcelona:",
+   "es": "La presentación de la oferta se hará exclusivamente a través del Portal de contratación electrónica del Ayuntamiento de Barcelona:"
+  },
+  {
+   "idioma": "ca",
+   "original": "10.3.1. CRITERI B1. Proposta metodològica i d’organització del servei. Puntuació màxima de 15 punts.",
+   "es": "10.3.1. CRITERIO B1. Propuesta metodológica y de organización del servicio. Puntuación máxima de 15 puntos."
+  },
+  {
+   "idioma": "ca",
+   "original": "10.3.2. CRITERI B2. Proposta de coordinació i governança del servei. Puntuació màxima de 15 punts.",
+   "es": "10.3.2. CRITERIO B2. Propuesta de coordinación y gobernanza del servicio. Puntuación máxima de 15 puntos."
+  },
+  {
+   "idioma": "ca",
+   "original": "10.3.3. CRITERI B3. Proposta tècnica en definició de solucions digitals. Puntuació màxima de 15 punts.",
+   "es": "10.3.3. CRITERIO B3. Propuesta técnica en definición de soluciones digitales. Puntuación máxima de 15 puntos."
+  },
+  {
+   "idioma": "ca",
+   "original": "Preu/hora enginyer sènior/ coordinador 15 punts 66,44 €/h",
+   "es": "Precio/hora ingeniero sénior/ coordinador 15 puntos 66,44 €/h"
+  },
+  {
+   "idioma": "ca",
+   "original": "Preu / hora enginyer junior 10 punts 27,18 €/h",
+   "es": "Precio / hora ingeniero júnior 10 puntos 27,18 €/h"
+  },
+  {
+   "idioma": "ca",
+   "original": "10.4.2. CRITERI C2. Millora en els mecanismes de seguiment dels projectes Puntuació màxima de 10 punts.",
+   "es": "10.4.2. CRITERIO C2. Mejora en los mecanismos de seguimiento de los proyectos Puntuación máxima de 10 puntos."
+  },
+  {
+   "idioma": "ca",
+   "original": "10.4.3. CRITERI C3. Millora en la periodicitat i detall del reporting Puntuació màxima de 10 punts.",
+   "es": "10.4.3. CRITERIO C3. Mejora en la periodicidad y detalle del reporting Puntuación máxima de 10 puntos."
+  },
+  {
+   "idioma": "ca",
+   "original": "10.4.4. CRITERI C4. Millora en la gestió de riscos i incidències Puntuació màxima de 10 punts.",
+   "es": "10.4.4. CRITERIO C4. Mejora en la gestión de riesgos e incidencias Puntuación máxima de 10 puntos."
+  },
+  {
+   "idioma": "ca",
+   "original": "((Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unitari ofert)) x Punts màx = Puntuació resultant",
+   "es": "((Precio unitario máx. − precio unitario ofertado) / (precio unitario máx − mejor precio unitario ofertado)) x Puntos máx = Puntuación resultante"
+  },
+  {
+   "idioma": "ca",
+   "original": "(Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unitari ofert) x Punts màx = Puntuació resultant",
+   "es": "(Precio unitario máx. − precio unitario ofertado) / (precio unitario máx − mejor precio unitario ofertado) x Puntos máx = Puntuación resultante"
+  },
+  {
+   "idioma": "ca",
+   "original": "a la resta d’empreses licitadores la distribució de la puntuació es farà aplicant la següent fórmula",
+   "es": "al resto de empresas licitadoras la distribución de la puntuación se hará aplicando la siguiente fórmula"
+  },
+  {
+   "idioma": "ca",
+   "original": "aquelles que presentin un diferencial de 10% per sota de la mitjana aritmètica de les ofertes presentades i, en cas de tractar-se d’un únic licitador, aquelles que representin una baixada de preu superior al 20% respecte del pressupost net de licitació.",
+   "es": "aquellas que presenten un diferencial del 10 % por debajo de la media aritmética de las ofertas presentadas y, en caso de tratarse de un único licitador, aquellas que representen una bajada de precio superior al 20 % respecto del presupuesto neto de licitación."
+  },
+  {
+   "idioma": "ca",
+   "original": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard",
+   "es": "Renovar por un año más la suscripción de las licencias de RedHat actuales. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard"
+  },
+  {
+   "idioma": "ca",
+   "original": "del subministrament de la subscripció de les llicències dels productes de RedHat.",
+   "es": "del suministro de la suscripción de las licencias de los productos de RedHat."
+  },
+  {
+   "idioma": "ca",
+   "original": "Renovar per una any més les subscripcions de les llicències de RedHat.",
+   "es": "Renovar por un año más las suscripciones de las licencias de RedHat."
+  },
+  {
+   "idioma": "ca",
+   "original": "B1. Valor estimat del contracte: 22.000,00 €, IVA no inclòs.",
+   "es": "B1. Valor estimado del contrato: 22.000,00 €, IVA no incluido."
+  },
+  {
+   "idioma": "ca",
+   "original": "La CCMA, SA efectuarà els pagaments per transferència bancària al compte indicat per l’adjudicatari, el dia 30 del mes següent al de la data de la factura.",
+   "es": "La CCMA, SA efectuará los pagos por transferencia bancaria a la cuenta indicada por el adjudicatario, el día 30 del mes siguiente al de la fecha de la factura."
+  },
+  {
+   "idioma": "ca",
+   "original": "Les propostes es podran presentar fins a les 13:00:59 hores del dia 9 de desembre del 2026",
+   "es": "Las propuestas se podrán presentar hasta las 13:00:59 horas del día 9 de diciembre de 2026"
+  },
+  {
+   "idioma": "ca",
+   "original": "Preu (proposició econòmica)",
+   "es": "Precio (proposición económica)"
+  },
+  {
+   "idioma": "ca",
+   "original": "Criteris automàtics: Preu Fins a 100 punts",
+   "es": "Criterios automáticos: Precio Hasta 100 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "P = N·(Om/Ov), on P representa la puntuació resultant, N és la puntuació màxima que es pot obtenir, Om és l’oferta més econòmica i Ov el preu de l’oferta que s’està puntuant.",
+   "es": "P = N·(Om/Ov), donde P representa la puntuación resultante, N es la puntuación máxima que se puede obtener, Om es la oferta más económica y Ov el precio de la oferta que se está puntuando."
+  },
+  {
+   "idioma": "ca",
+   "original": "fórmula: P = N·(Om/Ov), on P representa la puntuació resultant, N és la puntuació màxima que es pot obtenir, Om és l’oferta més econòmica i Ov el preu de l’oferta que s’està puntuant.",
+   "es": "fórmula: P = N·(Om/Ov), donde P representa la puntuación resultante, N es la puntuación máxima que se puede obtener, Om es la oferta más económica y Ov el precio de la oferta que se está puntuando."
+  },
+  {
+   "idioma": "ca",
+   "original": "quan una oferta sigui un 20% inferior al de la mitjana de les ofertes presentades",
+   "es": "cuando una oferta sea un 20 % inferior a la media de las ofertas presentadas"
+  },
+  {
+   "idioma": "ca",
+   "original": "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+   "es": "Contrato administrativo de suministro consistente en la suscripción de licencias del software BIMcollab"
+  },
+  {
+   "idioma": "ca",
+   "original": "El pressupost màxim de licitació és de 32.793,00 euros, sense incloure-hi l’impost sobre el valor afegit (IVA).",
+   "es": "El presupuesto máximo de licitación es de 32.793,00 euros, sin incluir el impuesto sobre el valor añadido (IVA)."
+  },
+  {
+   "idioma": "ca",
+   "original": "32.793,00 euros + 6.886,53 euros (21 % de l’IVA) = 39.679,53 euros.",
+   "es": "32.793,00 euros + 6.886,53 euros (21 % de IVA) = 39.679,53 euros."
+  },
+  {
+   "idioma": "ca",
+   "original": "és de 32.793,00 euros, IVA exclòs.",
+   "es": "es de 32.793,00 euros, IVA excluido."
+  },
+  {
+   "idioma": "ca",
+   "original": "La durada del contracte serà de tres anys, de conformitat amb el que estableix l’art 29 de la LCSP. El contracte no preveu cap pròrroga.",
+   "es": "La duración del contrato será de tres años, de conformidad con lo que establece el art. 29 de la LCSP. El contrato no prevé ninguna prórroga."
+  },
+  {
+   "idioma": "ca",
+   "original": "El pagament es realitzarà mitjançant la presentació d’una factura per a cadascuna de les tres anualitats contractades.",
+   "es": "El pago se realizará mediante la presentación de una factura para cada una de las tres anualidades contratadas."
+  },
+  {
+   "idioma": "ca",
+   "original": "Les propostes s’han de presentar en la forma, el termini i el lloc indicats a l’anunci de la licitació.",
+   "es": "Las propuestas se deben presentar en la forma, el plazo y el lugar indicados en el anuncio de la licitación."
+  },
+  {
+   "idioma": "ca",
+   "original": "l’ús de l’eina de Sobre digital",
+   "es": "el uso de la herramienta de Sobre digital"
+  },
+  {
+   "idioma": "ca",
+   "original": "Preu (únic criteri valorable mitjançant xifres)",
+   "es": "Precio (único criterio valorable mediante cifras)"
+  },
+  {
+   "idioma": "ca",
+   "original": "s’opta per un únic criteri basat en el preu",
+   "es": "se opta por un único criterio basado en el precio"
+  },
+  {
+   "idioma": "ca",
+   "original": "Oferta amb l’import total mínim: 100 punts.",
+   "es": "Oferta con el importe total mínimo: 100 puntos."
+  },
+  {
+   "idioma": "ca",
+   "original": "Oferta amb l’import total coincident amb l’import de referència de l’expedient: 0 punts.",
+   "es": "Oferta con el importe total coincidente con el importe de referencia del expediente: 0 puntos."
+  },
+  {
+   "idioma": "ca",
+   "original": "Pot = (Pr − Of) / (Pr − Oe) * 100. Pr = preu de referència de l’expedient; Oe = preu de l’oferta més econòmica; Of = preu de l’oferta analitzada",
+   "es": "Pot = (Pr − Of) / (Pr − Oe) * 100. Pr = precio de referencia del expediente; Oe = precio de la oferta más económica; Of = precio de la oferta analizada"
+  },
+  {
+   "idioma": "ca",
+   "original": "possibles ofertes anormalment baixes d’acord amb els paràmetres establerts a l’art. 85 del",
+   "es": "posibles ofertas anormalmente bajas de acuerdo con los parámetros establecidos en el art. 85 del"
+  },
+  {
+   "idioma": "ca",
+   "original": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s’allotgen al núvol i s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres de l’Ebre i Baix Penedès.",
+   "es": "El objeto de este contrato es el suministro de la plataforma GLPI en modalidad SaaS (Software as a Service), modelo de distribución en el que las aplicaciones informáticas se alojan en la nube y se utilizan a través de internet, con la suscripción de las licencias de los productos GLPI y de mantenimiento y soporte para la Diputació de Tarragona y los Consejos Comarcales del Camp de Tarragona, Terres de l’Ebre y Baix Penedès."
+  },
+  {
+   "idioma": "ca",
+   "original": "L’objecte del contracte és el subministrament de la plataforma GLPI en modalitat SaaS",
+   "es": "El objeto del contrato es el suministro de la plataforma GLPI en modalidad SaaS"
+  },
+  {
+   "idioma": "ca",
+   "original": "L’ús previst de la plataforma és per a un màxim de 50 usuaris tècnics",
+   "es": "El uso previsto de la plataforma es para un máximo de 50 usuarios técnicos"
+  },
+  {
+   "idioma": "ca",
+   "original": "Es valorarà la inclusió de motors d’Intel·ligència Artificial per a la classificació i l’enrutament automàtic de les incidències entrants.",
+   "es": "Se valorará la inclusión de motores de Inteligencia Artificial para la clasificación y el enrutamiento automático de las incidencias entrantes."
+  },
+  {
+   "idioma": "ca",
+   "original": "Import de les modificacions previstes ( 4 %) 2.304,00 €",
+   "es": "Importe de las modificaciones previstas ( 4 %) 2.304,00 €"
+  },
+  {
+   "idioma": "ca",
+   "original": "La data prevista d'inici és l’1 de gener de 2027.",
+   "es": "La fecha prevista de inicio es el 1 de enero de 2027."
+  },
+  {
+   "idioma": "ca",
+   "original": "La durada del contracte de subministrament pel llicenciament, aprovisionament, manteniment i suport serà de 4 anys.",
+   "es": "La duración del contrato de suministro para el licenciamiento, aprovisionamiento, mantenimiento y soporte será de 4 años."
+  },
+  {
+   "idioma": "ca",
+   "original": "Pagaments anuals a l’inici de la subscripció de la llicència, 2027,",
+   "es": "Pagos anuales al inicio de la suscripción de la licencia, 2027,"
+  },
+  {
+   "idioma": "ca",
+   "original": "es concretarà la data i hora en l’anunci de licitació publicat en el perfil de contractant.",
+   "es": "se concretará la fecha y hora en el anuncio de licitación publicado en el perfil de contratante."
+  },
+  {
+   "idioma": "ca",
+   "original": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P, con VP = 1 e IL = 57.600 €; se excluyen las ofertas superiores al presupuesto",
+   "es": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P, con VP = 1 e IL = 57.600 €; se excluyen las ofertas superiores al presupuesto"
+  },
+  {
+   "idioma": "ca",
+   "original": "1 - CRITERI: Oferta econòmica, fins a 20 punts",
+   "es": "1 - CRITERIO: Oferta económica, hasta 20 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "Es valoraran les millores que superin les prestacions mínimes del PPT fins a un màxim de 15 punts",
+   "es": "Se valorarán las mejoras que superen las prestaciones mínimas del PPT hasta un máximo de 15 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "I. Connexió de connexió remota integrada: 10 punts",
+   "es": "I. Conexión de conexión remota integrada: 10 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "II. b) Assistent virtual i respostes intel·ligents: 5 punts",
+   "es": "II. b) Asistente virtual y respuestas inteligentes: 5 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "I. Millora de l’explotació de dades i analítica integrada: 10 punts",
+   "es": "I. Mejora de la explotación de datos y analítica integrada: 10 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "II. Integració amb SITMUN: 5 punts",
+   "es": "II. Integración con SITMUN: 5 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "Sistema de notificacions en temps real: 7 punts",
+   "es": "Sistema de notificaciones en tiempo real: 7 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "Gestió documental integrada a la mobilitat …….. 3 punts",
+   "es": "Gestión documental integrada en la movilidad …….. 3 puntos"
+  },
+  {
+   "idioma": "ca",
+   "original": "Sobre la oferta en su conjunto (puntuaciones): un licitador, anormal si la oferta es un 25 % más baja que el presupuesto y saca más del 80 % de los puntos no económicos; dos, si su puntuación total supera en más de un 20 % a la otra; tres o más, si supera en más de un 10 % la media aritmética de puntuaciones (excluyendo las inferiores al 90 % de la media)",
+   "es": "Sobre la oferta en su conjunto (puntuaciones): un licitador, anormal si la oferta es un 25 % más baja que el presupuesto y saca más del 80 % de los puntos no económicos; dos, si su puntuación total supera en más de un 20 % a la otra; tres o más, si supera en más de un 10 % la media aritmética de puntuaciones (excluyendo las inferiores al 90 % de la media)"
+  },
+  {
+   "idioma": "ca",
+   "original": "Que l’oferta econòmica sigui un 25% més baixa que el pressupost de licitació.",
+   "es": "Que la oferta económica sea un 25 % más baja que el presupuesto de licitación."
+  },
+  {
+   "idioma": "ca",
+   "original": "Que la puntuació que li correspongui en la resta de criteris d’adjudicació diferents del preu sigui superior al 80% de la puntuació total.",
+   "es": "Que la puntuación que le corresponda en el resto de criterios de adjudicación distintos del precio sea superior al 80 % de la puntuación total."
+  },
+  {
+   "idioma": "ca",
+   "original": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+   "es": "Suministro de equipamiento informático y licencia de Autocad LT."
+  },
+  {
+   "idioma": "ca",
+   "original": "Subministrament i instal·lació de les impressores de tiquets dels terminals d’admissió de l’Hospital Universitari Vall d’Hebron",
+   "es": "Suministro e instalación de las impresoras de tiques de los terminales de admisión del Hospital Universitari Vall d’Hebron"
+  },
+  {
+   "idioma": "ca",
+   "original": "Subministrament i instal·lació per a l’ampliació de la cabina corporativa de l’Hospital Universitari Vall d’Hebron amb disc NL-SAS",
+   "es": "Suministro e instalación para la ampliación de la cabina corporativa del Hospital Universitari Vall d’Hebron con disco NL-SAS"
+  },
+  {
+   "idioma": "ca",
+   "original": "Contracte administratiu de subministrament consistent en l’adquisició de 82 portàtils estàndard de 15,6 polzades i els seus accessoris.",
+   "es": "Contrato administrativo de suministro consistente en la adquisición de 82 portátiles estándar de 15,6 pulgadas y sus accesorios."
+  },
+  {
+   "idioma": "ca",
+   "original": "Servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar dades personals i/o identificatives de documents (resolucions i comunicacions substitutives en matèria de dret d'accés) que s'han de publicar al Portal de la transparència de la Generalitat de Catalunya",
+   "es": "Servicio de prestación de trabajos técnicos de gestión documental especializado para anonimizar datos personales y/o identificativos de documentos (resoluciones y comunicaciones sustitutivas en materia de derecho de acceso) que se deben publicar en el Portal de la transparencia de la Generalitat de Catalunya"
+  },
+  {
+   "idioma": "ca",
+   "original": "Servei de transport punt a punt, sobre infraestructura dedicada de telecomunicacions, dels senyals de televisió, ràdio i dades auxiliars de Badalona Comunicació, SA",
+   "es": "Servicio de transporte punto a punto, sobre infraestructura dedicada de telecomunicaciones, de las señales de televisión, radio y datos auxiliares de Badalona Comunicació, SA"
+  },
+  {
+   "idioma": "ca",
+   "original": "L objecte del contracte és el subministrament d un (1) vehicle turisme per a la brigada d obres i se",
+   "es": "El objeto del contrato es el suministro de un (1) vehículo turismo para la brigada de obras y se…"
+  },
+  {
+   "idioma": "gl",
+   "original": "proxecto mellora do firme no camiño de sernande a igrexa de san xoán de bouzoa na parroquia de bouzo",
+   "es": "proyecto de mejora del firme en el camino de Sernande a la iglesia de San Xoán de Bouzoa en la parroquia de Bouzo…"
+  },
+  {
+   "idioma": "gl",
+   "original": "Suministro e instalación dunha cadeira salvaescadas na Casa do Mar de Lira",
+   "es": "Suministro e instalación de una silla salvaescaleras en la Casa do Mar de Lira"
+  },
+  {
+   "idioma": "gl",
+   "original": "Contrato para a adquisición dun remolque cisterna de hidrolimpeza de 4.700 litros",
+   "es": "Contrato para la adquisición de un remolque cisterna de hidrolimpieza de 4.700 litros"
+  },
+  {
+   "idioma": "gl",
+   "original": "Pavimentación dos camiños de Valdixe, Peneiro, San Ramón e Pereiro",
+   "es": "Pavimentación de los caminos de Valdixe, Peneiro, San Ramón y Pereiro"
+  },
+  {
+   "idioma": "ca",
+   "original": "L’objecte del present contracte és la neteja i el manteniment integral: preventiu i correctiu, de le",
+   "es": "El objeto del presente contrato es la limpieza y el mantenimiento integral: preventivo y correctivo, de las…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Substitució dels muntants de climatització de les fases 1 i 2 de l’edifici Prevosti de la Facultat d",
+   "es": "Sustitución de los montantes de climatización de las fases 1 y 2 del edificio Prevosti de la Facultad d…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Subministrament, instal·lació, posada en funcionament, i servei de manteniment post-garantia d’una c",
+   "es": "Suministro, instalación, puesta en funcionamiento y servicio de mantenimiento posgarantía de una c…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Constitueix l'objecte del contracte la prestació del servei de prevenció de riscos laborals, vigilàn",
+   "es": "Constituye el objeto del contrato la prestación del servicio de prevención de riesgos laborales, vigilan…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Subministrament de 23 enregistradors destinats a la renovació tecnològica de la Xarxa d'Estacions Me",
+   "es": "Suministro de 23 registradores destinados a la renovación tecnológica de la Red de Estaciones Me…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Acord Marc d’homologació d’empreses per a l’execució d’ obres i/o les instal·lacions necessàries per",
+   "es": "Acuerdo Marco de homologación de empresas para la ejecución de obras y/o las instalaciones necesarias para…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Prestació del servei d’organització, instal·lació, gestió i control del recinte Firal per l’activita",
+   "es": "Prestación del servicio de organización, instalación, gestión y control del recinto ferial para la activida…"
+  },
+  {
+   "idioma": "ca",
+   "original": "L'objecte del contracte és el subministrament i la instal·lació de les cortines necessàries per a la",
+   "es": "El objeto del contrato es el suministro y la instalación de las cortinas necesarias para la…"
+  },
+  {
+   "idioma": "ca",
+   "original": "(FIRA-2027-4) serveis de redacció de projecte executiu, direcció d'obres, seguretat i salut i contro",
+   "es": "(FIRA-2027-4) servicios de redacción de proyecto ejecutivo, dirección de obras, seguridad y salud y contro…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Servei de neteja dels mòduls de Secundària del centre IE Francesc Cambó i Batlle (Verges) amb una su",
+   "es": "Servicio de limpieza de los módulos de Secundaria del centro IE Francesc Cambó i Batlle (Verges) con una su…"
+  },
+  {
+   "idioma": "ca",
+   "original": "L'objecte del contracte és la fabricació i subministrament de peces d’acer inoxidable AISI 316 per a",
+   "es": "El objeto del contrato es la fabricación y suministro de piezas de acero inoxidable AISI 316 para a…"
+  },
+  {
+   "idioma": "ca",
+   "original": "L'objecte del contracte és el subministrament de maquinària de jardineria necessària per a les briga",
+   "es": "El objeto del contrato es el suministro de maquinaria de jardinería necesaria para las briga…"
+  },
+  {
+   "idioma": "ca",
+   "original": "L’objecte del contracte és el lloguer de material d’infraestructura, equips d’il·luminació, així com",
+   "es": "El objeto del contrato es el alquiler de material de infraestructura, equipos de iluminación, así como…"
+  },
+  {
+   "idioma": "ca",
+   "original": "MAG/OBT Subministrament de llavor per a l'explotació agrícola de les finques propietat de l'incasòl ",
+   "es": "MAG/OBT Suministro de semilla para la explotación agrícola de las fincas propiedad del Incasòl…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Contractació del servei de videovigilància, alarma d'intrusió i ocupació de les següents bases assis",
+   "es": "Contratación del servicio de videovigilancia, alarma de intrusión y ocupación de las siguientes bases asis…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Servei de planificació, coordinació, dinamització, seguiment i avaluació del Consell d'Infants i Ado",
+   "es": "Servicio de planificación, coordinación, dinamización, seguimiento y evaluación del Consejo de Niños y Ado…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Servei de neteja del centre EOI del Prat de LLobregat",
+   "es": "Servicio de limpieza del centro EOI del Prat de Llobregat"
+  },
+  {
+   "idioma": "ca",
+   "original": "Serveis preventius en els esdeveniments esportius, culturals i festius, organitzats per l’Ajuntament",
+   "es": "Servicios preventivos en los eventos deportivos, culturales y festivos organizados por el Ayuntamiento…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Subministrament de panots per cobrir les necessitats de diferents serveis municipals",
+   "es": "Suministro de baldosas (panots) para cubrir las necesidades de diferentes servicios municipales"
+  },
+  {
+   "idioma": "ca",
+   "original": "Subministrament de material auxiliar i de suport assistencial per a la Unitat de Cures Intensives (U",
+   "es": "Suministro de material auxiliar y de soporte asistencial para la Unidad de Cuidados Intensivos (U…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Inspecció i certificació anual de material i equipament lúdic i esportiu i la inspecció i certificac",
+   "es": "Inspección y certificación anual de material y equipamiento lúdico y deportivo y la inspección y certificac…"
+  },
+  {
+   "idioma": "ca",
+   "original": "Arrendament del Forn de Pa situat al Cr. del Forn",
+   "es": "Arrendamiento del horno de pan situado en la calle del Forn"
+  },
+  {
+   "idioma": "ca",
+   "original": "L'objecte del contracte és l'execució dels treballs d'obra mecànica necessaris per a l'ampliació de ",
+   "es": "El objeto del contrato es la ejecución de los trabajos de obra mecánica necesarios para la ampliación de…"
+  },
+  {
+   "idioma": "ca",
+   "original": "usant IA Generativa.",
+   "es": "usando IA Generativa."
+  },
+  {
+   "idioma": "ca",
+   "original": "El pressupost base de licitació total és de 34.099,93€, IVA inclòs",
+   "es": "El presupuesto base de licitación total es de 34.099,93 €, IVA incluido"
+  },
+  {
+   "idioma": "ca",
+   "original": "Quan concorrent un sol licitador, sigui inferior al pressupost base de licitació en més de 25 unitats percentuals.",
+   "es": "Cuando concurra un solo licitador, que sea inferior al presupuesto base de licitación en más de 25 unidades porcentuales."
+  },
+  {
+   "idioma": "ca",
+   "original": "sense incloure en cap cas la realització directa de desenvolupaments tecnològics",
+   "es": "sin incluir en ningún caso la realización directa de desarrollos tecnológicos"
+  },
+  {
+   "idioma": "ca",
+   "original": "Excel·lent 100% Molt bona 80% Bona 60% Acceptable 40% Insuficient 0%",
+   "es": "Excelente 100 % Muy buena 80 % Buena 60 % Aceptable 40 % Insuficiente 0 %"
+  },
+  {
+   "idioma": "ca",
+   "original": "prevaldrà la indicada en el DOUE.",
+   "es": "prevalecerá la indicada en el DOUE."
+  },
+  {
+   "idioma": "ca",
+   "original": "B2. Pressupost base de licitació: 22.000,00 € + 21% IVA = 26.620,00€",
+   "es": "B2. Presupuesto base de licitación: 22.000,00 € + 21 % IVA = 26.620,00 €"
+  },
+  {
+   "idioma": "ca",
+   "original": "telemàtic a la Plataforma de la Contractació Pública de la Generalitat de Catalunya des del perfil del contractant de la CCMA, SA.",
+   "es": "telemático en la Plataforma de Contratación Pública de la Generalitat de Catalunya desde el perfil del contratante de la CCMA, SA."
+  },
+  {
+   "idioma": "ca",
+   "original": "BIMcollab Zoom Pro (2 llicències concurrents o flotants) i BIMcollab Nexus Premium Plan (50 usuaris).",
+   "es": "BIMcollab Zoom Pro (2 licencias concurrentes o flotantes) y BIMcollab Nexus Premium Plan (50 usuarios)."
+  },
+  {
+   "idioma": "ca",
+   "original": "BIMcollab Zoom és un programari que permet manegar fitxers en format BCF (BIM Collaboration Format).",
+   "es": "BIMcollab Zoom es un software que permite manejar archivos en formato BCF (BIM Collaboration Format)."
+  },
+  {
+   "idioma": "ca",
+   "original": "El licitador haurà de ser distribuïdor autoritzat del programari BimCollab.",
+   "es": "El licitador deberá ser distribuidor autorizado del software BimCollab."
+  },
+  {
+   "idioma": "ca",
+   "original": "s’aplicarà un criteri de proporcionalitat que ve determinat per la següent fórmula i condicionats:",
+   "es": "se aplicará un criterio de proporcionalidad determinado por la siguiente fórmula y condicionantes:"
+  },
+  {
+   "idioma": "ca",
+   "original": "El proveïdor lliurarà un bolcat complet de la base de dades sense cap cost afegit.",
+   "es": "El proveedor entregará un volcado completo de la base de datos sin ningún coste añadido."
+  },
+  {
+   "idioma": "ca",
+   "original": "Pròrroga ( x ) NO",
+   "es": "Prórroga ( x ) NO"
+  },
+  {
+   "idioma": "ca",
+   "original": "Registre de licitadors de la Plataforma de contractació electrònica de la Diputació",
+   "es": "Registro de licitadores de la Plataforma de contratación electrónica de la Diputació"
+  }
+ ]
+}

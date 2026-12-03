@@ -1,0 +1,894 @@
+{
+ "archivos": [
+  {
+   "path": "data/raw/AMTEGA Galicia (N=829652)/FAC829652_1.pdf",
+   "bytes": 525202,
+   "sha256": "3c58dc4f0a5e467f89886304c3059469da3c7d22db2d705d464d4a228c32ec89"
+  },
+  {
+   "path": "data/raw/AMTEGA Galicia (N=829652)/FO829652_3.pdf",
+   "bytes": 566905,
+   "sha256": "52fa2253e695c9c0061bdfa91be7d2ab3ea7e9d1801a09448a5731f118de2ede"
+  },
+  {
+   "path": "data/raw/AMTEGA Galicia (N=829652)/FTC829652_1.pdf",
+   "bytes": 128555,
+   "sha256": "15a86a4b464ed417469a23bfae05d3cdd8fe21b9fb0734749da72c9d6aa45d23"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3.atom",
+   "bytes": 5266245,
+   "sha256": "517d689fd36084db42b2e63ccba5fc5510d07c9d17d2eb7b8bc932b0e3b674b2"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261102_200848.atom",
+   "bytes": 14993152,
+   "sha256": "52d940c01cf8621d13975c59e0e3f0f3b7489a30985c6946874048fea3557050"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261102_200848_1.atom",
+   "bytes": 16395877,
+   "sha256": "a0c76902cf1b07d625f45b29cecd6bf4615c8406fd5136554257d94effaf6eaa"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261102_200848_2.atom",
+   "bytes": 15946513,
+   "sha256": "e6eab423b84ba7feefd9fc8ec30750d2da96575befe6b2a7e50aee30431b41ff"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261103_201341.atom",
+   "bytes": 15537154,
+   "sha256": "69d6661ecb79a81383d765d9f9564175e4dc11be9e571d7dedcd1f4ccad2fcbb"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261103_201341_1.atom",
+   "bytes": 14869543,
+   "sha256": "7d8ed7905d8bd2400c2cf810cf997806985f6d009779d79ce7151b8c4b731efd"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261103_201341_2.atom",
+   "bytes": 14224877,
+   "sha256": "7e25dc7aac294f7ff8ab15b3c45c572cb27cd34640a558724d03dacc848a7720"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261103_201341_3.atom",
+   "bytes": 17138725,
+   "sha256": "23793ee184a98d956be7e2cb94e28d796d5d81adb3564eeadf501544a3abbf98"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261103_201341_4.atom",
+   "bytes": 15736468,
+   "sha256": "d4cd5ebe55362360dc502f6a9c4156b6748ef98d5be7b9cae4a676689477bb04"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261104_201815.atom",
+   "bytes": 14764120,
+   "sha256": "e53bc0d0273938a275007734a45a6a9b43df50dfaee701b97d2e329123fb3ee1"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261104_201815_1.atom",
+   "bytes": 14555216,
+   "sha256": "303e3e8472974784dd4fba599fc630031c46a94108671f974a053b0cd2a25a06"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261104_201815_2.atom",
+   "bytes": 14479019,
+   "sha256": "3f056a444fe3e91615e810c286efd049c428eeb5d0f1bbc24a0038f6ef73d04c"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261104_201815_3.atom",
+   "bytes": 15656928,
+   "sha256": "eb30fc6a871ead01f555842283eeff7b490831772265d39bb5ae2b90dae2b079"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261104_201815_4.atom",
+   "bytes": 16084602,
+   "sha256": "324c20013070f3d4dd28b0f98a99924f3800e9c2ed993b51b74a0918907f54bc"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261104_201815_5.atom",
+   "bytes": 15979676,
+   "sha256": "ecd0c26285658978709f92887b5a905ca4fae6d03cf04595950b4e158bae5d81"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261104_201815_6.atom",
+   "bytes": 14696048,
+   "sha256": "2c722913a654a8651e3641f627610d57b19265ccfa8c36b1253a3e2ffcf0dd87"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261105_201741.atom",
+   "bytes": 17647462,
+   "sha256": "d4e590834343e96e0aabca5b9a160fc7199828a238754cb0add178565663735f"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261105_201741_1.atom",
+   "bytes": 14482971,
+   "sha256": "f5b3060134ec942d4fa8f8c4203a6dbb1485193f4dcd50c521f6370944d7139f"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261105_201741_2.atom",
+   "bytes": 15100173,
+   "sha256": "f202f119fe99462a723376e0f7d7773bdd353b56d4218b707385f5d2a264b43f"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261105_201741_3.atom",
+   "bytes": 15196943,
+   "sha256": "0feaf13f54c65a0413f59332f1fda0e6cbab862a92f9f2784abe7ea0046338ac"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261105_201741_4.atom",
+   "bytes": 16118941,
+   "sha256": "61794fbcce69531adb0b02da324747a7220898a6cb55c0adb9ca4d88d04af0f6"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261105_201741_5.atom",
+   "bytes": 14573707,
+   "sha256": "a509d317decd45368c9d830cce5216f57c6306d6a2dd4d631e67218c9db21944"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261106_202248.atom",
+   "bytes": 15370140,
+   "sha256": "06134fcd4eed73fef0ae785bc69987e4203880e7f7e852787250eeed92644301"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261106_202248_1.atom",
+   "bytes": 14453474,
+   "sha256": "1566aa5ad24e259b08fad18217581541ad434294acb23ca3a64f3ebe8d77ddb4"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261106_202248_2.atom",
+   "bytes": 14046378,
+   "sha256": "b878ff7a4c673bc801864a3b3cf6bd9619f4939858148be53b44ae86fa39fd37"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261106_202248_3.atom",
+   "bytes": 17032526,
+   "sha256": "7ced288133f06c991020b729d502c443090b66db3170f89bc0a1deb7bce69495"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261106_202248_4.atom",
+   "bytes": 15987905,
+   "sha256": "f83c6970c2cf3c4d045d8c8e6e376fdf643b9a55e49d67853fda800d2717261b"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261106_202248_5.atom",
+   "bytes": 14548324,
+   "sha256": "dadc089ee0eea5cdf57ac9111455a86671415d34ba55b9a57edee413e5fe5a3b"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261109_201600.atom",
+   "bytes": 14971771,
+   "sha256": "a0aa3128abe3cb6ae7cc080124b449f241d6ee20ffa2be939994379083b55ce1"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261109_201600_1.atom",
+   "bytes": 15790138,
+   "sha256": "b62876fd5d5df82825655465248409e0a1d3bff5e07c9731eb06a04b02a7ee69"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261109_201600_2.atom",
+   "bytes": 14748247,
+   "sha256": "bd7b92f99bc6f8d0a9405bf94c3597e1201d17928f45e14d0a13dbeecd04df57"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261109_201600_3.atom",
+   "bytes": 16700895,
+   "sha256": "39f937901457c96a900a25385d67a00af9cb244e55f6283a66a1b1e8055b2612"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261109_201600_4.atom",
+   "bytes": 14409735,
+   "sha256": "090811b36827f2d42fb0e1a29a32e70c34e720a9e0ee217e6747e7be060ab331"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261110_201855.atom",
+   "bytes": 14816270,
+   "sha256": "9c0aa14fb7f5d1426cfbc8fddc016508a27c336f1364a9348d4b6fa039143fe9"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261110_201855_1.atom",
+   "bytes": 15007794,
+   "sha256": "15569e4f51663165f5942d3752860b2f534dab03a7cf247387d7570862cf6b66"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261110_201855_2.atom",
+   "bytes": 16223036,
+   "sha256": "37ec50d0f724d8bcb26734584e08ee40b40ea39ad74dd4c7f8225058fd5c68cb"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261110_201855_3.atom",
+   "bytes": 14106656,
+   "sha256": "cf8c6a703951da33a0f711f2282283e14991576a194a41fd23241e62167405de"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261110_201855_4.atom",
+   "bytes": 15833114,
+   "sha256": "d3dd174a3f128e2eeb6f07d44f2a7e19a58bde9341dee0d834ebe3f5bd38b43c"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261110_201855_5.atom",
+   "bytes": 15360319,
+   "sha256": "67d4c854baf30f566e854de37cb8c412e498b0bdbea368602a90cd468156d85f"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261110_201855_6.atom",
+   "bytes": 14810224,
+   "sha256": "2df764436e030bca9534ac4f1b178550d381d0b45990c015f4822fab3f63ab20"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261111_201807.atom",
+   "bytes": 14297908,
+   "sha256": "505713969c5548aabb99596664d749a1245df327ca18209df90ab01c35187ea2"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261111_201807_1.atom",
+   "bytes": 16209815,
+   "sha256": "c547609889d84d89bc13a2809da52359e007c073bf3e4b29e0873f2ecd551ef6"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261111_201807_2.atom",
+   "bytes": 13944578,
+   "sha256": "d5c32062ebd32d65be9fe38f659aab4afcd01ffd70ca7ec7d1afa661145501a5"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261111_201807_3.atom",
+   "bytes": 13468973,
+   "sha256": "fdc594a7721eb04525f064365e4cfc4fb96f9fb211947c3f82f922fb3d177c9d"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261111_201807_4.atom",
+   "bytes": 16861969,
+   "sha256": "ad512c5e72e53565164f7dd1be8986df756f47dd2090be74469a4649a1d9c217"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261111_201807_5.atom",
+   "bytes": 15593677,
+   "sha256": "afa87f0331da0530b9e855935a0bb0ec5aaf6f773898f5e8d4e94249cbecefd1"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261112_201831.atom",
+   "bytes": 14316325,
+   "sha256": "46200b1ca778382db1af063fd04e7a30b80032777f19264ffcce13234f434c92"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261112_201831_1.atom",
+   "bytes": 13902773,
+   "sha256": "ade46889d4824dc5ac3f08ba5c3f6fad9e831fb40b8ce73eb6f6a2324a9dd262"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261112_201831_2.atom",
+   "bytes": 16087682,
+   "sha256": "3665b0747dc7ab200489007251ed8374fec5f666c6ece9cfedeea0bb66878b31"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261112_201831_3.atom",
+   "bytes": 14178403,
+   "sha256": "db6bab33fef0b5a73aec1084c157370950c3a7ac53ca50cb02229a77b8da9044"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261112_201831_4.atom",
+   "bytes": 15711206,
+   "sha256": "286141ed65531cb566d1a7b2a0941e4c38a71f733cf627ed63efafebe2ab990f"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261112_201831_5.atom",
+   "bytes": 14307377,
+   "sha256": "b575e9c3122ebb9633c3c0151f5962abbddc6986892e09d048c9c8b36cd32549"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261113_202142.atom",
+   "bytes": 13943518,
+   "sha256": "f0e427717a1afb970a1b18c739267199ae71a4920a071da7bd552c0618949fb6"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261113_202142_1.atom",
+   "bytes": 13638347,
+   "sha256": "073662a66b4cb258ffa99079e1e83854b7311aad3a0a9e769316d6b0fb726a35"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261113_202142_2.atom",
+   "bytes": 14429919,
+   "sha256": "78af84e4b349e401be4391c8f9c127320a2dc8a6805c6f5c64e4a957004a9e58"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261113_202142_3.atom",
+   "bytes": 15830392,
+   "sha256": "0da40830b23edf7f1566912f548a61fa5a112f21d852cdd777b2d5bae8a49170"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261113_202142_4.atom",
+   "bytes": 13620149,
+   "sha256": "9ff2b289eb0854153d7421a43cd9ea52c4c88509d57816fe3a48f534dc0ddf8c"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261114_200211.atom",
+   "bytes": 14660904,
+   "sha256": "de2944787cf752aa9c1c1fdb6b93ca26ed610b040cd9db81f47010832e2c1a4f"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011.atom",
+   "bytes": 17072910,
+   "sha256": "f6db489a2f22f194b0f862da6795e1d75d3411260203b945f87b1d1dc6b34776"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_1.atom",
+   "bytes": 14315228,
+   "sha256": "ba366eff3b310563e04eeb7e27a41dc579978bbbe226f14da6601e8e4c1e9c01"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_10.atom",
+   "bytes": 15794768,
+   "sha256": "f6d66237aa10c7559c155696d4b14fabda13d31fd7282d6c9c395706ee5bf53a"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_11.atom",
+   "bytes": 15188523,
+   "sha256": "311e8467bca2478203b613bdfdc9f4b74821c2b729a285cb6b0bc0adb18f6a94"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_2.atom",
+   "bytes": 14401808,
+   "sha256": "1407f8188839da1a59067911df05c056fb1bbe855516867f3e2a5359429a67e8"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_3.atom",
+   "bytes": 14255036,
+   "sha256": "cf4c89c0549e7ee639b7a0b8db10ea3e158226959feb2ebfd6d6e5a82a6f74a3"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_4.atom",
+   "bytes": 15377685,
+   "sha256": "2029e3cbdee9e860e7d1ddba4ad9b5daaf6defb3a691584adfe89aa163546e9d"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_5.atom",
+   "bytes": 15799345,
+   "sha256": "90cf4fec1ecb5e285518f535ad932e3edd9c45d4f3b8c5f2312081aece19fd37"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_6.atom",
+   "bytes": 14715245,
+   "sha256": "b0db79d9a7f471789a81885d9626d24c403187186adb36ee16e7e4e62da5e770"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_7.atom",
+   "bytes": 13986623,
+   "sha256": "feff9e7a089ff827f070d0053369f1e492d363ee13cb74261936dca622544a91"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_8.atom",
+   "bytes": 14581437,
+   "sha256": "c0fc8887b83c9183941897192a60f29bfbcffd53dccbea2a7bebe4771b031c41"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261117_203011_9.atom",
+   "bytes": 14087909,
+   "sha256": "4f6d47e548aeba4bd571a9fc73769dab3d98538c9dfa5fc001b3b7c37d38cf52"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859.atom",
+   "bytes": 16463906,
+   "sha256": "d54f3f98e27e41cb0d6fcd2fbca002fc06e1db9c8e09d0d6e00c1299a37423da"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859_1.atom",
+   "bytes": 13897618,
+   "sha256": "879314efba68082ae7207df1aec0ec60acc51fd3a5b246ebb7df16f3c04e73b0"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859_2.atom",
+   "bytes": 16041091,
+   "sha256": "a4dc94ab1e1d6ada1c1f838c98d99665e860d4422e8e25ea59ac66c3f3825e3c"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859_3.atom",
+   "bytes": 15128754,
+   "sha256": "f2d4465802ea39f41a8cbaf5d362032b3fd3b0cf22d06c21d07b86d0c3c443d1"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859_4.atom",
+   "bytes": 14465847,
+   "sha256": "19be367840c425753c81cd55e2aef66ce9682b49eb4eb225b3e6bf8fb68d4128"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859_5.atom",
+   "bytes": 14238475,
+   "sha256": "2a9dd90ba403cd8ee3fb24effdae6e81cd22ad1dba1112bcec06e745520a6b84"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859_6.atom",
+   "bytes": 14127937,
+   "sha256": "1e1c59df2a3ba2843dc0c95c21f9301f0d654b69fe8058971c0403c94b222d5c"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859_7.atom",
+   "bytes": 15175267,
+   "sha256": "25c10b137bc943378f83558fed744e18f3e459ad83296b6a277409ea6633c6be"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859_8.atom",
+   "bytes": 15164456,
+   "sha256": "2f7d21f5e987c137a4174c843cc629dd6f2feaecbf688dca24fc7ea27d92c893"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261119_202859_9.atom",
+   "bytes": 14918178,
+   "sha256": "2a97a337eb3e59dba273d1e3abf71141b6aa07820b172369926c99ad55217a95"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261120_202257.atom",
+   "bytes": 14501883,
+   "sha256": "628905c4dcc3b8690563715a0ae997de9e314a7aa7daf4f6acafb4abe858f8d6"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261120_202257_1.atom",
+   "bytes": 15401802,
+   "sha256": "9c4d3d7bf44ea8f3ae5ec3e90c6d462c41efaa90ae3d955599614b0f1fdefb74"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261120_202257_2.atom",
+   "bytes": 14711854,
+   "sha256": "612824036a38435568220d4afd2322ecb78dd3cd1466ae379f8afcf0b34b24a7"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261120_202257_3.atom",
+   "bytes": 14034242,
+   "sha256": "84318073adc317db8fe22e28ae0faf9a4e64cae8753ea254438025f9879ab82a"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261120_202257_4.atom",
+   "bytes": 17548420,
+   "sha256": "d3e3d7dfc93ea5a887019194ecb0138229f42098467bcc53ac57fa88f3fb5c33"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261120_202257_5.atom",
+   "bytes": 14763459,
+   "sha256": "0f47684e282a5ae1035dd12c44e60f7f07cc9ca9dd923b206af8f946bca9ea7c"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261120_202257_6.atom",
+   "bytes": 13181550,
+   "sha256": "24ac7820aae0d552f5d34e0a5d3b7838a4d7ea1ce459afff68372c2b6452851b"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261122_201056.atom",
+   "bytes": 15343196,
+   "sha256": "26d8ecfbc21fa37673b50f1a84d94875a328d3c10bec0521d939363e73f92489"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261123_202605.atom",
+   "bytes": 15593511,
+   "sha256": "8bf9815852089f81867d514c62bd66aab9152dafd94df03d0c8ca2d93969737f"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261123_202605_1.atom",
+   "bytes": 14528697,
+   "sha256": "659a1046372388526e110d9243db8150304a90ca3223e76764c209bd17e912c6"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261123_202605_2.atom",
+   "bytes": 14586988,
+   "sha256": "5c5b004213983762dc473eedda8df64fe976cf7b629d158b0d6e5ba96855f5a9"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261123_202605_3.atom",
+   "bytes": 14319164,
+   "sha256": "9d1896d140794ffa4dee275f24f23dbe08d5c5e7e6ff86c261aec13739fa0536"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261123_202605_4.atom",
+   "bytes": 16916701,
+   "sha256": "5209334693b93dd8f032523445525e3eb389842d7e8d4af1ff315a13cebe6208"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261123_202605_5.atom",
+   "bytes": 14084225,
+   "sha256": "282bf49a0f0cc7888f5d8e9ec6050919256a52929d938dc6bf7f953052536175"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008.atom",
+   "bytes": 16755556,
+   "sha256": "6ccc534df83625d7cc17643391722862ca1ae825b718df028e7bd1b002019b6b"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_1.atom",
+   "bytes": 16776778,
+   "sha256": "42e5793de81c19c7f127bbb43f32a62edf97c0bb7a13494a22be4da6731cecad"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_10.atom",
+   "bytes": 14657086,
+   "sha256": "513a88994ba1e9e1d8445185441eac4e01acd622563b3e4372c18648b440f197"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_11.atom",
+   "bytes": 17724828,
+   "sha256": "911da4b091384b6d21195f4a888e2205a38eaa03c37d607cc7c9df45f515cc75"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_12.atom",
+   "bytes": 14649739,
+   "sha256": "d044d15f5b8ae3fafe93833bcb9af6e056ce5a327ebcce5d3ac1f730a4a0ebf8"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_13.atom",
+   "bytes": 13791407,
+   "sha256": "eee83170c6c8e04cebed9ac154a384c6fa880283505af2ac63e8021839668757"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_14.atom",
+   "bytes": 15542642,
+   "sha256": "3b3326930b24944bd48a9f27a8389e1c3f1fb5485c8912153426aa10d9b5d107"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_15.atom",
+   "bytes": 15550647,
+   "sha256": "8c6488e85ba0af18425629d7bc88aca68f5b6ea696e9ea051e4b11ba96f55576"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_2.atom",
+   "bytes": 15634126,
+   "sha256": "5967954ab36aa92471c809b5abeccda505a38b1080560a02fc1f75af6caa8e94"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_3.atom",
+   "bytes": 15428956,
+   "sha256": "25e46c5443fc44b81df7a62b0a29d6a2f5e839916c70bffad07bb1e0768a96c8"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_4.atom",
+   "bytes": 17323053,
+   "sha256": "5d5ef96f81c10bb0e1f43ead95251e8f4c3bc554c03275d2c27ff801f039014a"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_5.atom",
+   "bytes": 14004517,
+   "sha256": "85b942e5622b85348b50fb3489ef9f83d240dae00e9153d3911396b215e86051"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_6.atom",
+   "bytes": 15069940,
+   "sha256": "50f04e1df972ba925c41485c38737f9ba168e338454d8d0854bc67c7e297be96"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_7.atom",
+   "bytes": 14144986,
+   "sha256": "7f014518db3c6d27f901c94fe2f08c8acf180d6615e58cc8aacfb17192eb773e"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_8.atom",
+   "bytes": 13993560,
+   "sha256": "e4e1d2e18e23496be6777dad85bf826f21726cea8f0e00a0778c8f174113507e"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261126_205008_9.atom",
+   "bytes": 16867078,
+   "sha256": "bc6dcb5fec0aab58a6fa75814c95cb25a65b1109a187cdc2a3e9876017b2d6e1"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261127_201859.atom",
+   "bytes": 14598872,
+   "sha256": "5365de19c9b7d5eb41c1e4f86f95fe467ac71f7df44c2d11b87d1df8b110276b"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261127_201859_1.atom",
+   "bytes": 14817192,
+   "sha256": "ceaf067ad373ad48b602bdb798d05c3d7430ab92e96875d7799704c83aa3d98a"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261127_201859_2.atom",
+   "bytes": 14180392,
+   "sha256": "21869045469c06c90cba3919f962a300204d45683851d5aacce5ab9221779c6a"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261127_201859_3.atom",
+   "bytes": 16985405,
+   "sha256": "8541b95dff2d87017c7cb2d1b29f64dda63791d61c73aa0acbb21d0bbab31e1b"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261127_201859_4.atom",
+   "bytes": 15393211,
+   "sha256": "0138d2b264f6d022755de723e2d52fb44330fc367d3c9f56d2ea77d21a902d6a"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261128_200244.atom",
+   "bytes": 17925738,
+   "sha256": "8c59a99f1bbdd3c151aba332f4a2e087443d78249557ef495c2d1caf14a724ed"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261130_201526.atom",
+   "bytes": 17092565,
+   "sha256": "ef9271cf6f4e7e9249a8b32b841cb948b9a002fd5c2ff7df483ec99523fd1518"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261130_201526_1.atom",
+   "bytes": 14470737,
+   "sha256": "2bb9609bd364a412858e7ebce4774449d23e26675d29727033db4b14df72964d"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261130_201526_2.atom",
+   "bytes": 14065939,
+   "sha256": "8d025da74e11710d6d3248c7bf1865ce68967b46421c7ec8b85d7a01468c32c1"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261130_201526_3.atom",
+   "bytes": 14650561,
+   "sha256": "5bfe5e2a8dafaac838d43ee9edd7a8ecb0d62bf283818eada172a752bc3ce4b8"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261130_201526_4.atom",
+   "bytes": 16740982,
+   "sha256": "ccf23ceaa7551eebeb29e549369c7f5c89992121de9738770909adb2cdcdda91"
+  },
+  {
+   "path": "data/raw/licitacionesPerfilesContratanteCompleto3_202611/licitacionesPerfilesContratanteCompleto3_20261130_201526_5.atom",
+   "bytes": 15336217,
+   "sha256": "ff8c829a916a1b2a05d6e5813e93f8f62045065f28486b8fa743771fb995a20b"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202610.zip",
+   "bytes": 14837358,
+   "sha256": "2419be204a2df4ec6e15cc2fb9347b525e4cbef7f289580560a3901b86d01a9f"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores.atom",
+   "bytes": 4109400,
+   "sha256": "311d1baf7eb7a36a8af99bb0b1e12913970fc82c63482686ab476ae79dc25bb5"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261103_030105.atom",
+   "bytes": 4776751,
+   "sha256": "0de6a641c6c10ee35f88b7df371c80d8545b8bb0de7b225d3d2208cf055b60d9"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261103_030105_1.atom",
+   "bytes": 5255149,
+   "sha256": "69a96a77f504e507b40ed71bec67e619adf9784b07314212c00f2626904787c1"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261104_030039.atom",
+   "bytes": 5157690,
+   "sha256": "cd1d8a69a33107369f5689d3d9f2e3b2b165cb26abaeff0b036eaa5a5a22a4c1"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261104_030039_1.atom",
+   "bytes": 4838801,
+   "sha256": "a5f2df3c4a368a332907f41c91030fc500f1172bd5aee4e0f3517cc223a42364"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261105_030040.atom",
+   "bytes": 5925052,
+   "sha256": "2d71cdf331946f8459a1eff00436cb4ddf491ed3a47d19e61b5e4f6ca6ee2677"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261105_030040_1.atom",
+   "bytes": 5582715,
+   "sha256": "ffd62ad7abd4e652aac8034301763aff004ca83417536931a1ecdeeb18740dee"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261105_030040_2.atom",
+   "bytes": 5284733,
+   "sha256": "53097cbaa0c6ee7053c624266d268c02dc43eb7ecc4d159eb05d3de2115d5f85"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261106_030103.atom",
+   "bytes": 5124814,
+   "sha256": "c04f1ff5a2ca9719cd1bca9c26d673fcdb8b59f7dc8832c8cf436a921cab724c"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261106_030103_1.atom",
+   "bytes": 4059521,
+   "sha256": "74a5ac80db187dd09368c6d4b3fb2a99ff33e5e5ac5912bc11736e4826868699"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261107_030037.atom",
+   "bytes": 6034043,
+   "sha256": "39d2ae007e3dfd7fb88e76f4437085f61391e048ac089223ad001b7939af40d9"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261107_030037_1.atom",
+   "bytes": 5596260,
+   "sha256": "d224352badeb838a62e29a7d34a34491a2da47dee003df49f191cd3c0faa70be"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261107_030037_2.atom",
+   "bytes": 6103718,
+   "sha256": "677a8de0b77efafeddf99405d1ea94b9de49fed1d7703a6ab02ddc6277741011"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261110_030036.atom",
+   "bytes": 4958848,
+   "sha256": "0d64c89532af73ca0ca0a270e510d7f373e61c1a0ddbbe5e059a78f0f7d39e46"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261110_030036_1.atom",
+   "bytes": 3473535,
+   "sha256": "0ec79ad747356ee90a41e80145c993b9216a179091e2baced5b2879190e31f61"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261111_030044.atom",
+   "bytes": 6125594,
+   "sha256": "6a6d9461a42cdd19dd448a04a3b4b3fe259f84e4def48bbf00e647836009e0bf"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261111_030044_1.atom",
+   "bytes": 5282035,
+   "sha256": "8e055ea3b0d06f40ee6d331d35f6257e96e99b12d1b3bb750aa77bf3475c6ee4"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261111_030044_2.atom",
+   "bytes": 4726270,
+   "sha256": "4739d5298f706f5e986884e6504ebed90ebc3eb8ab12c8843c5da7c5c5f30d34"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261112_030032.atom",
+   "bytes": 5399393,
+   "sha256": "92c9cb76020aa1ab2b4cd5fa27e7b368130fc783dd9cbf42b4e80a5ed8c726bd"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261112_030032_1.atom",
+   "bytes": 5335154,
+   "sha256": "7ea7bbdaffa6bc364603b621de0ac3e73e7432bd4b58a4667bc668a0e7072fe9"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261113_030042.atom",
+   "bytes": 5296603,
+   "sha256": "1602a35f870706c259bcae6dd2d752001dba297cf0b341fa1e16a74866fcc6b3"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261113_030042_1.atom",
+   "bytes": 4573448,
+   "sha256": "4c5403732dbc3fba426a530cc1adefecbc43f71a3c0a9b53ea600816f0292943"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261114_030035.atom",
+   "bytes": 5795915,
+   "sha256": "9a3aef0303eff70508c6b6f9b761b665c04eb11ca6b4a20ba4c8f19087dac0ba"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261114_030035_1.atom",
+   "bytes": 5172561,
+   "sha256": "a4795739f2e785dfe956fbfeb30d5ab396b5c809e312c26da6e70c1d8ffd1a55"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261115_030027.atom",
+   "bytes": 5750380,
+   "sha256": "149953cf043c34fc6692d24cf395a18eae687930f5aef4be0c9106997d659530"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261117_023200.atom",
+   "bytes": 4835415,
+   "sha256": "8dd7193ae624e25de1d5261b6aacdf39a5c83a2b3e0fb2de82d01a1c231a794b"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261117_023200_1.atom",
+   "bytes": 4552553,
+   "sha256": "31c3fdacd70766a6368be4bb6e88a8e46cbf006966495b4d154aed15b62a7c23"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261118_030037.atom",
+   "bytes": 6027725,
+   "sha256": "ca59365d9d23a889b65f25f4fc1c7d7230ca21e3feb7dd11b0a4994834e23c0f"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261118_030037_1.atom",
+   "bytes": 6536000,
+   "sha256": "f7961a14e18cc6a0e325f09cb8e297abc76c67a1e6de068db2a6cdf7490a7e40"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261118_030037_2.atom",
+   "bytes": 5227187,
+   "sha256": "41ccf8a970ef1ead8d6797e6c77d46a038b29d2931b45ae29e797a0ab8e0e7fd"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261120_030048.atom",
+   "bytes": 5581540,
+   "sha256": "522bc81b8d254a1f717adfdba341433d1e7fdd5448511df84fe461a53a229674"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261120_030048_1.atom",
+   "bytes": 5931980,
+   "sha256": "eb08d62ceabce63232c13ad929fba0377795197b004a7db02976e583be033616"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261120_030048_2.atom",
+   "bytes": 5345059,
+   "sha256": "079664278dc168a34e489cb08ed18b8a5787f085dd1ca37b7eef92b2301c096e"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261120_030048_3.atom",
+   "bytes": 5743228,
+   "sha256": "148fd6a432d4ecac675e0f804e4b262a9f89246cc29011d926cef420edaae63e"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261120_030048_4.atom",
+   "bytes": 5102251,
+   "sha256": "e32cf32f4ce5617e34b50c8e11b2b60f444463472a3793d1e91463b051a2d407"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261121_030041.atom",
+   "bytes": 5973639,
+   "sha256": "d0268bff61c0a363454f39fd68efa6e6b4a16f9aec5ce765bfb588a26afaaf31"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261121_030041_1.atom",
+   "bytes": 5435172,
+   "sha256": "c1ebf3094f94a5aa539b6ed1435805a45166888bd3377ce12988c56d014ae20f"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261123_030030.atom",
+   "bytes": 5495323,
+   "sha256": "5631014d643c143f996e1ba99ec1d94ef7a0e24dc4c3082792ca51ebc87e8d36"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261124_030042.atom",
+   "bytes": 5792742,
+   "sha256": "cc2387b79bc02b1b6bfde42f303bf4baf06cbc3d465bd892147255f9b306d93c"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261124_030042_1.atom",
+   "bytes": 4436071,
+   "sha256": "4f518ffeb8bae3a8c4e6701b121c822c1c4be474f2f8b0f9530f38bcebf245b4"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261126_030048.atom",
+   "bytes": 5977891,
+   "sha256": "ae200aae4703787da9039bb4284a35ff2c05cd51c1561f775cdab2e519261211"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261126_030048_1.atom",
+   "bytes": 5544609,
+   "sha256": "652597682a9e887d5513b88f34c55ee3a56be5c17b35e2efae0c42ff807406dd"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261126_030048_2.atom",
+   "bytes": 4897649,
+   "sha256": "b82f4a40895207ee1c2ada6b10a02800d67f6df58f26ae7178dd634496299048"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261126_030048_3.atom",
+   "bytes": 5165915,
+   "sha256": "cbd63b76df716794e1fca078386225a788dc1e286c992ab9b266a764b3d84a50"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261126_030048_4.atom",
+   "bytes": 4502664,
+   "sha256": "37ab0bbedf1d855d5654aeda46c21bc1cec17d62f48dcc991c635c060f96a6bd"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261127_030046.atom",
+   "bytes": 5441252,
+   "sha256": "d6ebed03d0cefa9ec113518e4d5f3058594a9fe6d3527bc774d153ac8c5d2c98"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261127_030046_1.atom",
+   "bytes": 4246963,
+   "sha256": "a40cc59a2135525d4640604fe6fd44e202d6f640b4858b2543375e7654fcc6f2"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261128_030105.atom",
+   "bytes": 5861294,
+   "sha256": "a02066cb74ce92c32ef7cbf35c63fd6b98388631002c4dd9ec3aa077d37241ae"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261128_030105_1.atom",
+   "bytes": 6004958,
+   "sha256": "5132aa37d16d8f3a0031e6580cfead68f5d4deb9b222fbfc2065963e9058f554"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261128_030105_2.atom",
+   "bytes": 5932337,
+   "sha256": "41976c4364f8ed0efc6da6739380c9e2faaa5ac2c47355c2910704a0e0c77440"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261201_030043.atom",
+   "bytes": 6033699,
+   "sha256": "47e049c4857b0cb132c109f439395e5a4feb029b2bbc2df18a585aff0dc78d7d"
+  },
+  {
+   "path": "data/raw/PlataformasAgregadasSinMenores_202611/PlataformasAgregadasSinMenores_20261201_030043_1.atom",
+   "bytes": 3867726,
+   "sha256": "150b985346a25d005feb07938896d10eda1c1aaa53b9392e027274bf5eb24083"
+  }
+ ]
+}
