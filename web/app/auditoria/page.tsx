@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { Help } from "@/components/Help";
 import { RESUMEN, auditoria } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Completitud · Licitaciones TIC 24/11/2026" };
+export const metadata: Metadata = { title: "Cómo sabemos que están todas · Licitaciones 24/11/2026" };
 
 type Cruce = {
   estado: string;

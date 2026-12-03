@@ -113,7 +113,7 @@ code, .mono { font-family: var(--mono); font-size: 0.875em; }
 .help-pop ul { padding-left: var(--s5); }
 
 /* Apertura de la portada */
-.opening { padding: var(--s16) 0 var(--s12); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--s6); row-gap: var(--s8); }
+.opening { padding: var(--s12) 0 0; margin-top: var(--s12); border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--s6); row-gap: var(--s8); }
 .opening-claim { grid-column: 1 / span 7; display: grid; gap: var(--s4); align-content: start; }
 .opening-proof { grid-column: 8 / span 5; }
 @media (max-width: 960px) { .opening-claim, .opening-proof { grid-column: 1 / -1; } .opening { padding-top: var(--s10); } }
@@ -130,7 +130,9 @@ code, .mono { font-family: var(--mono); font-size: 0.875em; }
 .funnel-caption { margin-top: var(--s3); }
 
 /* Pestañas y filtros */
-.tabs { display: flex; gap: var(--s6); border-bottom: 1px solid var(--line); overflow-x: auto; }
+.tabs { display: flex; gap: var(--s2) var(--s6); border-bottom: 1px solid var(--line); flex-wrap: wrap; align-items: center; }
+.tabs-sep { margin-left: var(--s4); padding-left: var(--s4); border-left: 1px solid var(--line); }
+.tab-out .tab { font-size: 13px; }
 .tab {
   appearance: none; background: none; border: 0; border-bottom: 2px solid transparent; padding: var(--s3) 0; margin-bottom: -1px;
   font: inherit; font-size: 14px; color: var(--fg-2); cursor: pointer; white-space: nowrap; display: inline-flex; gap: var(--s2); align-items: center;
@@ -241,3 +243,29 @@ html[data-idioma="original"] .solo-orig { display: revert; }
 .seg button[aria-pressed="true"] { background: var(--bg-2); color: var(--fg); font-weight: 500; }
 .seg button:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
 .titulo-largo { font-size: 24px; line-height: 32px; letter-spacing: -0.03em; }
+
+/* Vista completa: una tarjeta por licitación con los datos básicos y los 4 bloques de la consigna */
+.status-line { align-items: center; }
+.cards { display: grid; gap: var(--s6); padding-top: var(--s2); }
+.card { border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s6); display: grid; gap: var(--s5); }
+.card-head { display: grid; gap: var(--s3); }
+.card-kicker { text-transform: none; }
+.card-title { max-width: 90ch; }
+.card-official { max-width: 110ch; color: var(--fg-2); }
+.card-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s2) var(--s6); }
+.card-facts div { display: grid; gap: 2px; min-width: 0; }
+.card-facts dt { color: var(--fg-2); font-size: 13px; }
+.card-facts dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 760px) { .card-facts { grid-template-columns: 1fr 1fr; } }
+.flags-row { flex-direction: row; flex-wrap: wrap; gap: var(--s4); }
+.card-blocks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5) var(--s8); border-top: 1px solid var(--line); padding-top: var(--s5); }
+.cb { display: grid; gap: var(--s2); align-content: start; min-width: 0; }
+.cb-que, .cb-baremo { grid-column: 1 / -1; }
+.cb-title { text-transform: uppercase; letter-spacing: 0.04em; font-size: 12px; }
+.cb-sub { font-weight: 500; }
+.kv-compact { grid-template-columns: minmax(110px, 150px) minmax(0, 1fr); gap: var(--s1) var(--s3); }
+.kv-compact dt { font-size: 13px; }
+.baremo-table th, .baremo-table td { padding-top: var(--s2); padding-bottom: var(--s2); }
+@media (max-width: 760px) { .card-blocks { grid-template-columns: 1fr; } .card { padding: var(--s4); } }
+.card-foot { display: flex; gap: var(--s4); align-items: center; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: var(--s4); }
+.footer-link { display: inline-flex; align-items: center; gap: var(--s2); }

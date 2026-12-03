@@ -145,7 +145,7 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
             <Fuentes l={l} fuentes={b.que_piden.fuentes} />
           </section>
 
-          <section className="block" aria-labelledby="pagan">
+          <section className="block block-wide" aria-labelledby="pagan">
             <h2 id="pagan" className="t-h20">
               Cuánto pagan
               <Help id="h-pagan" label="Cuánto pagan">
@@ -168,25 +168,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
               <dd>{cp.forma_pago}</dd>
             </dl>
             <Fuentes l={l} fuentes={cp.fuentes} />
-          </section>
-
-          <section className="block" aria-labelledby="cierre">
-            <h2 id="cierre" className="t-h20">
-              Cierre
-              <Help id="h-cierre" label="Cierre">
-                <p>Fecha y hora límite para presentar ofertas, en hora peninsular española salvo que el pliego diga otra cosa, y dónde se presentan.</p>
-              </Help>
-            </h2>
-            <dl className="kv">
-              <dt>Fecha y hora</dt>
-              <dd>
-                <Hora fecha={b.cierre.fecha} hora={b.cierre.hora} />
-                {b.cierre.zona && <div className="t-meta">{b.cierre.zona === "Europe/Madrid" ? "Hora peninsular" : b.cierre.zona}</div>}
-              </dd>
-              <dt>Dónde</dt>
-              <dd>{b.cierre.donde}</dd>
-            </dl>
-            <Fuentes l={l} fuentes={b.cierre.fuentes} />
           </section>
 
           <section className="block block-wide" aria-labelledby="baremo">
@@ -239,6 +220,25 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
               </div>
             </div>
           </section>
+          <section className="block block-wide" aria-labelledby="cierre">
+            <h2 id="cierre" className="t-h20">
+              Cierre
+              <Help id="h-cierre" label="Cierre">
+                <p>Fecha y hora límite para presentar ofertas, en hora peninsular española salvo que el pliego diga otra cosa, y dónde se presentan.</p>
+              </Help>
+            </h2>
+            <dl className="kv">
+              <dt>Fecha y hora</dt>
+              <dd>
+                <Hora fecha={b.cierre.fecha} hora={b.cierre.hora} />
+                {b.cierre.zona && <div className="t-meta">{b.cierre.zona === "Europe/Madrid" ? "Hora peninsular" : b.cierre.zona}</div>}
+              </dd>
+              <dt>Dónde</dt>
+              <dd>{b.cierre.donde}</dd>
+            </dl>
+            <Fuentes l={l} fuentes={b.cierre.fuentes} />
+          </section>
+
         </div>
 
         {l.avisos.length > 0 && (

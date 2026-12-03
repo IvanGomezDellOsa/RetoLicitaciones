@@ -5,7 +5,7 @@ import { Help } from "@/components/Help";
 import { McpUrl } from "@/components/McpUrl";
 import { RESUMEN } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Cómo se hizo · Licitaciones TIC 24/11/2026" };
+export const metadata: Metadata = { title: "Cómo se hizo · Licitaciones 24/11/2026" };
 
 const ETAPAS: [string, string, string][] = [
   ["Descarga", "manifest · ingest", "Los conjuntos de datos abiertos de la Plataforma de Contratación del Sector Público del mes: perfiles del contratante (643) y plataformas autonómicas agregadas (1044). Se guarda el hash de cada archivo."],
@@ -84,7 +84,7 @@ export default function Metodo() {
           <div className="cols-2">
             <div className="prose">
               <h3 className="t-h16">Qué es «publicada el 24/11»</h3>
-              <p>La fecha del primer anuncio de licitación, uniendo todas las versiones del expediente. Las rectificaciones y republicaciones de ese día no cuentan como nuevas. Comparativa de reglas en <a href="/auditoria#fecha">Completitud</a>.</p>
+              <p>La fecha del primer anuncio de licitación, uniendo todas las versiones del expediente. Las rectificaciones y republicaciones de ese día no cuentan como nuevas. Comparativa de reglas en <a href="/auditoria#fecha">Cómo sabemos que están todas</a>.</p>
             </div>
             <div className="prose">
               <h3 className="t-h16">Qué es «inferior a 70.000 €»</h3>

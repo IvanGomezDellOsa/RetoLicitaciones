@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Explorer, type Fila, type FilaDescarte } from "@/components/Explorer";
 import {
+  FORMULA_TEXTO,
   NIVEL_TEXTO,
   RESUMEN,
   banderas,
@@ -18,8 +19,14 @@ import {
   texto,
 } from "@/lib/data";
 
+const bi = (t: string) => {
+  const v = texto(t);
+  return { es: v.es, original: v.original };
+};
+
 const filasPrincipales: Fila[] = principales.map((l) => {
   const c = cierreDe(l);
+  const b = l.bloques;
   return {
     slug: slugOf(l),
     expediente: l.expediente,
@@ -39,6 +46,25 @@ const filasPrincipales: Fila[] = principales.map((l) => {
     ia: Number(l.jev.involves_ai ?? 0) >= 0.7,
     motivo: l.motivo,
     link: l.link,
+    tituloOficial: bi(l.titulo),
+    bloques: {
+      que: b.que_piden.resumen,
+      sinIva: sinIva(l),
+      conIva: conIva(l),
+      tipoIva: b.cuanto_pagan.tipo_iva,
+      estimado: estimado(l),
+      duracion: b.cuanto_pagan.duracion,
+      prorrogas: b.cuanto_pagan.prorrogas,
+      pago: b.cuanto_pagan.forma_pago,
+      criterios: b.baremo.criterios.map((x) => ({ criterio: bi(x.criterio), tipo: x.tipo, puntos: x.puntos, como: bi(x.como_se_calcula) })),
+      total: b.baremo.total,
+      formula: bi(b.baremo.formula_precio.texto),
+      formulaTipo: (FORMULA_TEXTO[b.baremo.formula_precio.tipo_canonico] ?? b.baremo.formula_precio.tipo_canonico).toLowerCase(),
+      anormalidad: bi(b.baremo.anormalidad.texto),
+      cierreFecha: c.fecha,
+      cierreHora: c.hora,
+      donde: b.cierre.donde,
+    },
   };
 });
 
@@ -80,14 +106,18 @@ export default function Home() {
     <>
       <SiteHeader current="lista" />
       <main id="main" className="wrap">
-        <section className="opening" aria-labelledby="titulo">
+        <h1 className="skip">
+          Licitaciones de desarrollo web, software e IA publicadas en España el 24/11/2026 con presupuesto inferior a 70.000 € sin IVA
+        </h1>
+        <Explorer principales={filasPrincipales} tecnologia={filasTecnologia} descartes={filasDescartes} />
+
+        <section className="opening" aria-labelledby="resumen">
           <div className="opening-claim">
-            <h1 id="titulo" className="t-title">
-              {RESUMEN.lista_principal} licitaciones de desarrollo web, software e IA publicadas el 24/11/2026 por debajo de 70.000 € sin IVA
-            </h1>
-            <p className="t-lede">
-              {nNucleo} de desarrollo, plataformas e IA y {nLic} de licencias y suscripciones de software. De cada una: qué piden,
-              cuánto pagan, el baremo y el cierre, con la página del pliego de donde sale cada dato.
+            <h2 id="resumen" className="t-h20">Resumen</h2>
+            <p className="t-compact">
+              {RESUMEN.lista_principal} licitaciones de desarrollo web, software e IA publicadas el 24/11/2026 por debajo de 70.000 € sin IVA:{" "}
+              {nNucleo} de desarrollo, plataformas e IA y {nLic} de licencias y suscripciones de software. De cada una se muestran los datos
+              básicos y los cuatro bloques sacados del pliego (qué piden, cuánto pagan, el baremo y el cierre), con la página de donde sale cada dato.
             </p>
           </div>
           <figure className="opening-proof" aria-labelledby="embudo-cap">
@@ -110,8 +140,6 @@ export default function Home() {
             </figcaption>
           </figure>
         </section>
-
-        <Explorer principales={filasPrincipales} tecnologia={filasTecnologia} descartes={filasDescartes} />
       </main>
       <SiteFooter />
     </>
