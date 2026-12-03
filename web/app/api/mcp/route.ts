@@ -228,7 +228,7 @@ const handler = createMcpHandler(
       "auditoria",
       {
         title: "Auditoría de completitud",
-        description: "Cómo se comprobó que la lista está completa: cruces con fuentes autonómicas y europeas, reglas de fecha y casos frontera.",
+        description: "Cómo se contrastó la lista: cruces con fuentes autonómicas y europeas, reglas de fecha y casos frontera.",
         inputSchema: z.object({}),
         annotations: soloLectura,
       },

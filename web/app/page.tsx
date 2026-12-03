@@ -136,7 +136,7 @@ export default function Home() {
             </div>
             <figcaption id="embudo-cap" className="t-meta funnel-caption">
               Todas las publicadas ese día en la Plataforma de Contratación del Sector Público, incluidas las 7 comunidades con portal
-              propio. <Link href="/auditoria">Cómo comprobamos que no falta ninguna</Link>.
+              propio. <Link href="/auditoria">Cómo lo contrastamos</Link>.
             </figcaption>
           </figure>
         </section>

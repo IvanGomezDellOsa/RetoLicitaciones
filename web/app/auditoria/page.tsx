@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import Link from "next/link";
 import { RESUMEN, auditoria } from "@/lib/data";
 
 export const metadata: Metadata = { title: "Cobertura · Licitaciones 24/11/2026" };
@@ -15,11 +16,22 @@ type Cruce = {
   en_placsp_no_en_fuente?: { expediente: string; titulo: string }[];
 };
 
-const NOTA_CRUCE: Record<string, string> = {
-  "Cataluña (Socrata)": "Socrata guarda la fecha de la última enmienda, por eso muchas «del día» son licitaciones anteriores modificadas.",
-  "TED (CPV 72/48)": "Diario Oficial de la UE: solo contratos grandes. Los «de otra fecha» se publicaron antes en PLACSP.",
-  "Galicia (RSS)": "Dos casos frontera son la diferencia entre fecha de envío al DOUE y fecha del perfil.",
+const NOTAS_CRUCE = [
+  "Cataluña (Socrata) guarda la fecha de la última enmienda, por eso muchas «del día» son licitaciones anteriores modificadas.",
+  "TED (Diario Oficial de la UE) solo recoge contratos grandes; los «de otra fecha» se publicaron antes en PLACSP.",
+  "En Galicia, dos casos frontera se deben a la diferencia entre la fecha de envío al DOUE y la del perfil del contratante.",
+  "Andalucía y Navarra no publican un conjunto abierto diario: se controlaron por muestreo de fichas, y es un límite de este control.",
+];
+
+// Motivo concreto de cada licitación que aparece en una fuente autonómica y no en PLACSP.
+const MOTIVO_AUSENTE: Record<string, string> = {
+  "2026/4197-G626_1": "Formación (no software)",
+  "3288/2026": "Contrato menor de obras",
+  "PcPG/2026/829647": "Auditoría financiera (no software)",
 };
+
+// El RSS de Galicia corta los títulos largos: se marca el corte en lugar de dejar media palabra.
+const tituloVisible = (fuente: string, t: string) => (fuente.startsWith("Galicia") && !/[.)»"…]$/.test(t) ? `${t.replace(/\s+\S*$/, "")}…` : t);
 
 export default function Auditoria() {
   const a = auditoria;
@@ -27,7 +39,6 @@ export default function Auditoria() {
   const comunidades = Object.entries(a.conteos.por_comunidad).sort((x, y) => y[1] - x[1]);
   const maxCom = comunidades[0]?.[1] ?? 1;
   const reglas = a.conteos.control_reglas_de_fecha as Record<string, Record<string, number>>;
-  const faltanSoftware = cruces.reduce((n, [, v]) => n + v.no_en_placsp_con_senal_software.length, 0);
   const faltantes = cruces.flatMap(([k, v]) => v.no_en_placsp.map((n) => ({ fuente: k, ...n })));
 
   return (
@@ -36,16 +47,23 @@ export default function Auditoria() {
       <main id="main" className="wrap">
         <section className="opening" aria-labelledby="titulo">
           <div className="opening-claim">
-            <p className={`chip-result${faltanSoftware === 0 ? " is-ok" : ""}`}>
-              <span aria-hidden="true">{faltanSoftware === 0 ? "✓" : "!"}</span>
-              {faltanSoftware === 0 ? "0 licitaciones de software faltantes" : `${faltanSoftware} licitaciones de software faltantes`}
-            </p>
             <h1 id="titulo" className="t-title">
-              Las {RESUMEN.publicadas_el_dia} licitaciones del día, contrastadas con 6 fuentes independientes
+              Las {RESUMEN.publicadas_el_dia} licitaciones del día, contrastadas con 6 fuentes
             </h1>
+            <p className="recorrido" aria-label="Recorrido desde las publicadas hasta la lista">
+              <span><strong>{RESUMEN.publicadas_el_dia}</strong> publicadas</span>
+              <span className="flecha" aria-hidden="true">→</span>
+              <span><strong>{RESUMEN.universo_importe}</strong> por importe o lote</span>
+              <span className="flecha" aria-hidden="true">→</span>
+              <span>
+                <Link href="/"><strong>{RESUMEN.lista_principal}</strong> en la lista principal</Link> · <strong>{RESUMEN.tecnologia_general}</strong> hardware y TIC general ·{" "}
+                <strong>{a.descartes.length}</strong> descartadas
+              </span>
+            </p>
             <p className="t-lede">
-              Ninguna fuente autonómica ni europea tiene una licitación de software del 24/11/2026 que falte en la Plataforma de Contratación del
-              Sector Público. Lo que no coincide está listado abajo con su motivo.
+              En las fuentes autonómicas y europeas que consultamos no encontramos ninguna licitación de software del 24/11/2026 que falte en la
+              Plataforma de Contratación del Sector Público. Es un control por cruce hecho en poco tiempo, no una auditoría exhaustiva: podría haber
+              casos que no detecta. Lo que no coincide está listado abajo con su motivo.
             </p>
           </div>
         </section>
@@ -67,7 +85,6 @@ export default function Auditoria() {
                   <th scope="col" className="n">En otra fecha</th>
                   <th scope="col" className="n">No están en PLACSP</th>
                   <th scope="col" className="n">De software y faltan</th>
-                  <th scope="col">Nota</th>
                 </tr>
               </thead>
               <tbody>
@@ -79,15 +96,16 @@ export default function Auditoria() {
                     <td className="n">{v.frontera_de_fecha.length}</td>
                     <td className="n">{v.no_en_placsp.length}</td>
                     <td className="n">{v.no_en_placsp_con_senal_software.length}</td>
-                    <td className="t-meta">{NOTA_CRUCE[k] ?? ""}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="t-meta">
-            Andalucía y Navarra no publican un conjunto abierto al día: se controlan por muestreo de fichas, declarado como límite.
-          </p>
+          <ul className="notas-cruce">
+            {NOTAS_CRUCE.map((n) => (
+              <li key={n}>{n}</li>
+            ))}
+          </ul>
           {faltantes.length > 0 && (
             <div className="table-wrap">
               <table>
@@ -97,7 +115,7 @@ export default function Auditoria() {
                     <th scope="col">Fuente</th>
                     <th scope="col">Expediente</th>
                     <th scope="col">Objeto</th>
-                    <th scope="col">Por qué no cuenta</th>
+                    <th scope="col">Motivo</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -106,9 +124,9 @@ export default function Auditoria() {
                       <td>{f.fuente}</td>
                       <td className="mono cell-id">{f.expediente}</td>
                       <td>
-                        <a href={f.link}>{f.titulo}</a>
+                        <a href={f.link}>{tituloVisible(f.fuente, f.titulo)}</a>
                       </td>
-                      <td className="t-meta">No es de software; no figura en los conjuntos de PLACSP del mes</td>
+                      <td className="t-meta">{MOTIVO_AUSENTE[f.expediente] ?? "No es de software"}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -152,7 +170,7 @@ export default function Auditoria() {
           <ul className="notes">
             <li>
               <strong>{a.fechas.historial_sobrescrito.length} licitaciones parecían del 24/11</strong> porque su plataforma borra el historial al
-              rectificar (9 de Andalucía y 1 de Barbate). Su primer anuncio es de octubre o noviembre.
+              rectificar: 9 de la plataforma autonómica de Andalucía y 1 del Ayuntamiento de Barbate (Cádiz), en su perfil de la plataforma estatal. Su primer anuncio es de octubre o noviembre.
             </li>
             <li>
               <strong>{(a.fechas.rectificadas_del_dia.por_base["643"] ?? 0) + (a.fechas.rectificadas_del_dia.por_base["1044"] ?? 0)} licitaciones anteriores se rectificaron ese día</strong>{" "}
@@ -163,7 +181,7 @@ export default function Auditoria() {
               superan 70.000 €.
             </li>
             <li>
-              Se comprobó también el mes de octubre de las plataformas autonómicas: ninguna de las {reglas["1044"]?.canonica_entry_id} del día existía antes.
+              Revisamos también el mes de octubre de las plataformas autonómicas y no encontramos ninguna de las {reglas["1044"]?.canonica_entry_id} del día publicada antes.
             </li>
           </ul>
         </section>
