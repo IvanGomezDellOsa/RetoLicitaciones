@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Bi } from "@/components/Bi";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -13,6 +14,8 @@ import {
   fechaLarga,
   getLicitacion,
   objetoCorto,
+  texto,
+  IDIOMA_NOMBRE,
   principales,
   slugOf,
   urlDocumento,
@@ -50,7 +53,7 @@ function Fuentes({ l, fuentes }: { l: Licitacion; fuentes: Fuente[] }) {
                 {url ? <a href={`${url}${f.pagina ? `#page=${f.pagina}` : ""}`}>{donde} ↗</a> : donde}
                 {f.origen && ORIGEN[f.origen] ? ` · ${ORIGEN[f.origen]}` : ""}
               </span>
-              <blockquote>«{f.cita}»</blockquote>
+              <blockquote>«<Bi t={texto(f.cita)} />»</blockquote>
             </li>
           );
         })}
@@ -85,7 +88,13 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
           <Link href="/">Licitaciones</Link> / {NIVEL_TEXTO[l.nivel]}
         </p>
         <header className="ficha-head">
-          <h1 className="t-title">{objetoCorto(l)}</h1>
+          <h1 className="t-title">
+            <span className="solo-es">{objetoCorto(l)}</span>
+            <span className={`solo-orig${l.titulo.length > 140 ? " titulo-largo" : ""}`} lang={texto(l.titulo).idioma ?? "es"}>{l.titulo}</span>
+          </h1>
+          <p className="t-meta solo-es">
+            Título oficial{texto(l.titulo).idioma ? ` (traducido del ${IDIOMA_NOMBRE[texto(l.titulo).idioma!]})` : ""}: {texto(l.titulo).es}
+          </p>
           <p className="t-lede">{l.organo}</p>
           <dl className="ficha-facts">
             <div>
@@ -202,11 +211,11 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
                   {b.baremo.criterios.map((c, i) => (
                     <tr key={i}>
                       <th scope="row" style={{ fontWeight: 400 }}>
-                        {c.criterio}
+                        <Bi t={texto(c.criterio)} />
                         <div className="t-meta">{c.tipo === "formula" ? "Fórmula" : c.tipo === "juicio_valor" ? "Juicio de valor" : c.tipo}</div>
                       </th>
                       <td className="n">{c.puntos ?? "No consta"}</td>
-                      <td>{c.como_se_calcula}</td>
+                      <td><Bi t={texto(c.como_se_calcula)} /></td>
                     </tr>
                   ))}
                 </tbody>
@@ -217,12 +226,12 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
                 <h3 className="t-h16">
                   Fórmula del precio · {FORMULA_TEXTO[b.baremo.formula_precio.tipo_canonico] ?? b.baremo.formula_precio.tipo_canonico}
                 </h3>
-                <p className="formula">{b.baremo.formula_precio.texto}</p>
+                <p className="formula"><Bi t={texto(b.baremo.formula_precio.texto)} /></p>
                 <Fuentes l={l} fuentes={b.baremo.formula_precio.fuentes} />
               </div>
               <div className="prose">
                 <h3 className="t-h16">Ofertas anormalmente bajas</h3>
-                <p>{b.baremo.anormalidad.texto}</p>
+                <p><Bi t={texto(b.baremo.anormalidad.texto)} /></p>
                 <Fuentes l={l} fuentes={b.baremo.anormalidad.fuentes} />
                 {b.baremo.umbral_tecnico && (
                   <p className="t-meta">Umbral técnico: {b.baremo.umbral_tecnico}</p>

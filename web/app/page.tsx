@@ -15,6 +15,7 @@ import {
   sinIva,
   slugOf,
   tecnologiaGeneral,
+  texto,
 } from "@/lib/data";
 
 const filasPrincipales: Fila[] = principales.map((l) => {
@@ -25,7 +26,8 @@ const filasPrincipales: Fila[] = principales.map((l) => {
     organo: l.organo,
     comunidad: l.comunidad,
     objeto: objetoCorto(l),
-    titulo: l.titulo,
+    objetoOriginal: l.titulo,
+    titulo: texto(l.titulo).es,
     nivel: l.nivel,
     nivelTexto: NIVEL_TEXTO[l.nivel],
     sinIva: sinIva(l),
@@ -46,7 +48,8 @@ const filasTecnologia: Fila[] = tecnologiaGeneral.map((t) => {
     expediente: t.expediente,
     organo: t.organo,
     comunidad: t.comunidad,
-    objeto: t.titulo,
+    objeto: texto(t.titulo).es,
+    objetoOriginal: t.titulo,
     titulo: t.titulo,
     sinIva: sinIva(t),
     conIva: conIva(t),
@@ -60,7 +63,7 @@ const filasTecnologia: Fila[] = tecnologiaGeneral.map((t) => {
   };
 });
 
-const filasDescartes: FilaDescarte[] = descartes.map((d) => ({ expediente: d.expediente, titulo: d.titulo, motivo: d.motivo }));
+const filasDescartes: FilaDescarte[] = descartes.map((d) => ({ expediente: d.expediente, titulo: texto(d.titulo).es, tituloOriginal: d.titulo, motivo: d.motivo }));
 
 const embudo = [
   { valor: RESUMEN.publicadas_el_dia, texto: "licitaciones publicadas en España el 24/11/2026" },

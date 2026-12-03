@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Help } from "./Help";
+import { IdiomaToggle } from "./IdiomaToggle";
 
 export function SiteHeader({ current }: { current?: "lista" | "auditoria" | "metodo" }) {
   const aria = (k: string) => (current === k ? ({ "aria-current": "page" } as const) : {});
@@ -14,6 +15,7 @@ export function SiteHeader({ current }: { current?: "lista" | "auditoria" | "met
           <Link href="/auditoria" {...aria("auditoria")}>Completitud</Link>
           <Link href="/metodo" {...aria("metodo")}>Cómo se hizo</Link>
         </nav>
+        <IdiomaToggle />
         <span className="help-wrap">
           <Link href="/metodo#mcp" className="btn btn-primary">Conectar por MCP</Link>
           <Help id="mcp-header" label="MCP">

@@ -3,6 +3,7 @@
 import licitacionesRaw from "@/data/licitaciones.json";
 import auditoriaRaw from "@/data/auditoria.json";
 import manifestRaw from "@/data/docs_manifest.json";
+import traduccionesRaw from "@/data/traducciones_es.json";
 
 export type Fuente = { doc: string; pagina: number | null; cita: string; origen?: string };
 
@@ -226,3 +227,18 @@ export const FORMULA_TEXTO: Record<string, string> = {
   media: "Referida a la media",
   desconocida: "No canónica",
 };
+
+// Dos versiones de cada texto oficial: el original (catalán, gallego, euskera o castellano) y su traducción al
+// castellano. La traducción se busca por el texto original exacto; si no hay, el texto ya está en castellano.
+export const IDIOMA_NOMBRE: Record<string, string> = { ca: "catalán", gl: "gallego", eu: "euskera" };
+const TRADUCCIONES = new Map(
+  (traduccionesRaw as unknown as { traducciones: { idioma: string; original: string; es: string }[] }).traducciones.map((t) => [
+    t.original,
+    t,
+  ]),
+);
+export type Texto = { original: string; es: string; idioma: string | null };
+export function texto(original: string): Texto {
+  const t = TRADUCCIONES.get(original);
+  return t ? { original, es: t.es, idioma: t.idioma } : { original, es: original, idioma: null };
+}

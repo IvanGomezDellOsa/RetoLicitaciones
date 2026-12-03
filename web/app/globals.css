@@ -224,3 +224,20 @@ pre.cmd { font-family: var(--mono); font-size: 13px; line-height: 20px; padding:
 .steps { display: grid; gap: 0; counter-reset: step; }
 .step { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: var(--s3); padding: var(--s4) 0; border-bottom: 1px solid var(--line); }
 .step::before { counter-increment: step; content: counter(step); font-variant-numeric: tabular-nums; color: var(--fg-2); font-size: 14px; }
+
+/* Dos versiones de los textos oficiales: castellano u original */
+.v-orig { display: none; }
+html[data-idioma="original"] .v-orig { display: inline; }
+html[data-idioma="original"] .v-es { display: none; }
+.solo-es { display: revert; }
+.solo-orig { display: none; }
+html[data-idioma="original"] .solo-es { display: none; }
+html[data-idioma="original"] .solo-orig { display: revert; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius-s); padding: 2px; gap: 2px; }
+.seg button {
+  font: inherit; font-size: 13px; height: 28px; padding: 0 var(--s2); border: 0; border-radius: 4px;
+  background: transparent; color: var(--fg-2); cursor: pointer;
+}
+.seg button[aria-pressed="true"] { background: var(--bg-2); color: var(--fg); font-weight: 500; }
+.seg button:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
+.titulo-largo { font-size: 24px; line-height: 32px; letter-spacing: -0.03em; }

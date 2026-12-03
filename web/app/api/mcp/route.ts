@@ -18,6 +18,7 @@ import {
   sinIva,
   slugOf,
   tecnologiaGeneral,
+  texto,
   type Base,
   type Licitacion,
 } from "@/lib/data";
@@ -29,6 +30,24 @@ const cierreIso = (l: Base) => {
   return c.fecha ? new Date(`${c.fecha}T${c.hora ?? "23:59"}:00+01:00`) : null;
 };
 
+// Los textos oficiales van en su idioma original; si no están en castellano se añade «<campo>_es» con la traducción.
+function conTraducciones(v: unknown): unknown {
+  if (Array.isArray(v)) return v.map(conTraducciones);
+  if (!v || typeof v !== "object") return v;
+  const r: Record<string, unknown> = {};
+  for (const [k, x] of Object.entries(v)) {
+    r[k] = conTraducciones(x);
+    if (typeof x === "string") {
+      const t = texto(x);
+      if (t.idioma) {
+        r[`${k}_es`] = t.es;
+        r[`${k}_idioma`] = t.idioma;
+      }
+    }
+  }
+  return r;
+}
+
 const resumenDe = (l: Licitacion) => {
   const c = cierreDe(l);
   return {
@@ -38,6 +57,7 @@ const resumenDe = (l: Licitacion) => {
     comunidad: l.comunidad,
     tipo: NIVEL_TEXTO[l.nivel],
     objeto: objetoCorto(l),
+    ...(conTraducciones({ titulo_oficial: l.titulo }) as object),
     importe_sin_iva: sinIva(l),
     importe_con_iva: conIva(l),
     valor_estimado: estimado(l),
@@ -52,7 +72,7 @@ const resumenTG = (t: Base) => ({
   expediente: t.expediente,
   organo: t.organo,
   comunidad: t.comunidad,
-  titulo: t.titulo,
+  ...(conTraducciones({ titulo: t.titulo }) as object),
   importe_sin_iva: sinIva(t),
   motivo: t.motivo,
   ficha_oficial: t.link,
@@ -104,14 +124,14 @@ const handler = createMcpHandler(
       "obtener_licitacion",
       {
         title: "Obtener licitación",
-        description: "Ficha completa: qué piden, cuánto pagan, baremo (criterios, puntos, fórmula de precio, anormalidad) y cierre, cada dato con documento, página y cita del pliego.",
+        description: "Ficha completa en su idioma original, con traducción al castellano en los campos «_es» cuando el original está en catalán o gallego: qué piden, cuánto pagan, baremo (criterios, puntos, fórmula de precio, anormalidad) y cierre, cada dato con documento, página y cita del pliego.",
         inputSchema: z.object({ id: z.string().describe("id devuelto por listar_licitaciones o número de expediente") }),
         annotations: soloLectura,
       },
       async ({ id }) => {
         const l = buscarLicitacion(id);
         if (!l) return error(`No hay ninguna licitación con id o expediente «${id}» en la lista principal.`);
-        return json({ ...resumenDe(l), bloques: l.bloques, avisos: l.avisos, motivo_inclusion: l.motivo, documentos: l.documentos });
+        return json({ ...resumenDe(l), bloques: conTraducciones(l.bloques), avisos: l.avisos, motivo_inclusion: l.motivo, documentos: l.documentos });
       },
     );
 
@@ -123,10 +143,10 @@ const handler = createMcpHandler(
         inputSchema: z.object({ texto: z.string().min(2) }),
         annotations: soloLectura,
       },
-      async ({ texto }) => {
-        const q = normal(texto);
-        const p = principales.filter((l) => normal(`${l.titulo} ${l.organo} ${l.bloques.que_piden.resumen} ${l.expediente}`).includes(q));
-        const t = tecnologiaGeneral.filter((l) => normal(`${l.titulo} ${l.organo} ${l.expediente}`).includes(q));
+      async ({ texto: consulta }) => {
+        const q = normal(consulta);
+        const p = principales.filter((l) => normal(`${l.titulo} ${texto(l.titulo).es} ${l.organo} ${l.bloques.que_piden.resumen} ${l.expediente}`).includes(q));
+        const t = tecnologiaGeneral.filter((l) => normal(`${l.titulo} ${texto(l.titulo).es} ${l.organo} ${l.expediente}`).includes(q));
         return json({ lista_principal: p.map(resumenDe), tecnologia_general: t.map(resumenTG) });
       },
     );
@@ -151,8 +171,8 @@ const handler = createMcpHandler(
             importe_sin_iva: sinIva(l),
             total_puntos: b.total,
             puntos_precio: precio || null,
-            criterios: b.criterios.map((c) => ({ criterio: c.criterio, tipo: c.tipo, puntos: c.puntos, como_se_calcula: c.como_se_calcula })),
-            formula_precio: b.formula_precio.texto,
+            criterios: conTraducciones(b.criterios.map((c) => ({ criterio: c.criterio, tipo: c.tipo, puntos: c.puntos, como_se_calcula: c.como_se_calcula }))),
+            ...(conTraducciones({ formula_precio: b.formula_precio.texto }) as object),
             anormalidad: b.anormalidad.texto,
             ficha_web: ficha(l),
           };

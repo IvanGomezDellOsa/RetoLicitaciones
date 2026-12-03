@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { Help } from "./Help";
+import { Bi } from "./Bi";
 
 export type Fila = {
   slug?: string;
@@ -10,6 +11,7 @@ export type Fila = {
   organo: string;
   comunidad: string;
   objeto: string;
+  objetoOriginal: string;
   titulo: string;
   nivel?: "nucleo" | "licencias";
   nivelTexto?: string;
@@ -23,7 +25,7 @@ export type Fila = {
   motivo: string;
   link: string;
 };
-export type FilaDescarte = { expediente: string; titulo: string; motivo: string };
+export type FilaDescarte = { expediente: string; titulo: string; tituloOriginal: string; motivo: string };
 
 type Pestana = "principal" | "tecnologia" | "descartes";
 
@@ -78,7 +80,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
   const filas = useMemo(() => {
     const t = q.trim().toLocaleLowerCase("es");
     const out = base.filter((f) => {
-      if (t && !`${f.expediente} ${f.organo} ${f.objeto} ${f.titulo}`.toLocaleLowerCase("es").includes(t)) return false;
+      if (t && !`${f.expediente} ${f.organo} ${f.objeto} ${f.objetoOriginal} ${f.titulo}`.toLocaleLowerCase("es").includes(t)) return false;
       if (tab === "principal" && nivel !== "todos" && f.nivel !== nivel) return false;
       if (comunidad !== "todas" && f.comunidad !== comunidad) return false;
       if (frontera && f.banderas.length === 0) return false;
@@ -99,7 +101,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
 
   const descartesFiltrados = useMemo(() => {
     const t = q.trim().toLocaleLowerCase("es");
-    return t ? descartes.filter((d) => `${d.expediente} ${d.titulo} ${d.motivo}`.toLocaleLowerCase("es").includes(t)) : descartes;
+    return t ? descartes.filter((d) => `${d.expediente} ${d.titulo} ${d.tituloOriginal} ${d.motivo}`.toLocaleLowerCase("es").includes(t)) : descartes;
   }, [descartes, q]);
 
   const limpiar = () => {
@@ -289,7 +291,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
                 {descartesFiltrados.map((d, i) => (
                   <tr key={`${d.expediente}-${i}`}>
                     <td className="cell-id mono">{d.expediente}</td>
-                    <td>{d.titulo}</td>
+                    <td><Bi es={d.titulo} original={d.tituloOriginal} /></td>
                     <td className="t-meta">{d.motivo}</td>
                   </tr>
                 ))}
@@ -315,7 +317,11 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
                 {filas.map((f) => (
                   <tr key={`${f.expediente}-${f.organo}`}>
                     <td className="row-title">
-                      {f.slug ? <Link href={`/licitacion/${f.slug}`}>{f.objeto}</Link> : <a href={f.link}>{f.objeto}</a>}
+                      {f.slug ? (
+                        <Link href={`/licitacion/${f.slug}`}><Bi es={f.objeto} original={f.objetoOriginal} /></Link>
+                      ) : (
+                        <a href={f.link}><Bi es={f.objeto} original={f.objetoOriginal} /></a>
+                      )}
                       <div className="row-sub t-compact">
                         {f.organo} · <span className="mono">{f.expediente}</span> · {f.comunidad}
                       </div>
