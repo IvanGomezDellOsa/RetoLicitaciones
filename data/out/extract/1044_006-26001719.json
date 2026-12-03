@@ -188,7 +188,8 @@
      "doc": "PCAP",
      "pagina": 21,
      "origen": "imagen",
-     "cita": "(Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unitari ofert) x Punts màx = Puntuació resultant"
+     "cita": "(Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unitari ofert) x Punts màx = Puntuació resultant",
+     "verificado_visual": "2026-12-03"
     },
     {
      "doc": "PCAP",
@@ -245,5 +246,20 @@
   "Juicio de valor 45 % (> 40 %), justificado en el PCAP (p. 17) por tratarse de prestaciones intelectuales.",
   "Con IVA (70.124,10 €) y valor estimado (278.178,24 €) superan 70.000 €; entra por el presupuesto sin IVA (decisión D4).",
   "Incluida con la marca «sin desarrollo directo» (revisión conjunta): es una oficina técnica de proyectos web y el pliego excluye desarrollar."
- ]
+ ],
+ "nota_inclusion": {
+  "texto": "Entra en la lista: es un servicio tecnológico de oficina técnica para los proyectos web, aplicaciones y servicios digitales del ICUB (planificación, coordinación, seguimiento y apoyo a definir y validar soluciones), y su presupuesto sin IVA (57.953,80 €) queda por debajo de 70.000 €. Se marca «sin desarrollo directo» porque el PPT excluye programar.",
+  "fuentes": [
+   {
+    "doc": "PPT",
+    "pagina": 1,
+    "cita": "Servei d’oficina tècnica especialitzada en la planificació, coordinació i seguiment de projectes web, aplicacions i altres serveis digitals adreçats a la ciutadania"
+   },
+   {
+    "doc": "PPT",
+    "pagina": 5,
+    "cita": "El servei definit en aquest contracte no inclou la realització directa de desenvolupaments, sense perjudici del suport en la seva definició, coordinació i validació per part de l’oficina tècnica."
+   }
+  ]
+ }
 }

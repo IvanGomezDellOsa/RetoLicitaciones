@@ -1,4 +1,5 @@
 // MCP público de solo lectura: las mismas licitaciones que la web, desde el mismo JSON.
+import { cierreMsDe } from "@/lib/hora";
 import { createMcpHandler } from "mcp-handler";
 import { z } from "zod";
 import {
@@ -27,7 +28,7 @@ const SITIO = process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env
 const ficha = (l: Base) => `${SITIO}/licitacion/${slugOf(l)}`;
 const cierreIso = (l: Base) => {
   const c = cierreDe(l);
-  return c.fecha ? new Date(`${c.fecha}T${c.hora ?? "23:59"}:00+01:00`) : null;
+  return c.fecha ? new Date(cierreMsDe(c.fecha, c.hora)) : null;
 };
 
 // Los textos oficiales van en su idioma original; si no están en castellano se añade «<campo>_es» con la traducción.

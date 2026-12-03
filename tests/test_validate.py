@@ -40,3 +40,15 @@ def test_cita_inexistente_falla(tmp_path, monkeypatch):
            "cuanto_pagan": {"fuentes": [{"doc": "PCAP", "pagina": 1, "cita": "100 puntos"}]}, "baremo": {}, "cierre": {"fuentes": []}}
     fallos = v.check_citas(ext)
     assert len(fallos) == 1 and "cuanto_pagan" in fallos[0]
+
+
+def test_cita_en_imagen_exige_verificacion_visual():
+    imagen = {"doc": "PCAP", "pagina": 21, "origen": "imagen", "cita": "Y = M x X / K"}
+    ext = {"carpeta": "c", "documentos": {"PCAP": "d"}, "que_piden": {"fuentes": []}, "cuanto_pagan": {"fuentes": []},
+           "baremo": {"formula_precio": {"fuentes": [imagen]}}, "cierre": {"fuentes": []}}
+    fallos = v.check_citas(ext)
+    assert len(fallos) == 1 and "sin verificación visual" in fallos[0]
+    assert v.citas_en_imagen(ext) == []
+    imagen["verificado_visual"] = "2026-12-03"
+    assert v.check_citas(ext) == []
+    assert len(v.citas_en_imagen(ext)) == 1

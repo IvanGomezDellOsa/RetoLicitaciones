@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Fragment, useEffect, useMemo, useState } from "react";
 import { Help } from "./Help";
 import { Bi } from "./Bi";
+import { cierreMsDe, horaVisible } from "@/lib/hora";
 import { motivoLegible } from "@/lib/motivo";
 
 export type Fila = {
@@ -26,6 +27,7 @@ export type Fila = {
   motivo: string;
   link: string;
   tituloOficial?: Txt;
+  notaInclusion?: string | null;
   bloques?: BloquesVista;
 };
 export type Txt = { es: string; original: string };
@@ -57,13 +59,13 @@ const eur = (v: number | null) =>
 // Cierre en hora peninsular (CET, UTC+1 en diciembre).
 function cierreMs(f: Fila): number | null {
   if (!f.cierreFecha) return null;
-  return Date.parse(`${f.cierreFecha}T${(f.cierreHora ?? "23:59").slice(0, 5)}:00+01:00`);
+  return cierreMsDe(f.cierreFecha, f.cierreHora);
 }
 
 function Cierre({ f, ahora }: { f: Fila; ahora: number | null }) {
   if (!f.cierreFecha) return <span className="t-meta">No consta</span>;
   const [y, m, d] = f.cierreFecha.split("-");
-  const texto = `${d}/${m}/${y}${f.cierreHora ? ` ${f.cierreHora.slice(0, 5)}` : ""}`;
+  const texto = `${d}/${m}/${y}${f.cierreHora ? ` ${horaVisible(f.cierreHora)}` : ""}`;
   const ms = cierreMs(f);
   let estado: React.ReactNode = null;
   if (ahora !== null && ms !== null) {
@@ -114,6 +116,7 @@ function Tarjeta({ f, ahora, abierto }: { f: Fila; ahora: number | null; abierto
           <p className="card-meta">
             <span className="mono">{f.expediente}</span> · {f.organo} · {f.comunidad}
           </p>
+          {f.notaInclusion && <p className="card-nota"><strong>Por qué entra:</strong> {f.notaInclusion}</p>}
         </div>
         <div className="card-actions">
           <Link href={`/licitacion/${f.slug}`} className="btn btn-primary">Ver ficha completa →</Link>
@@ -127,7 +130,7 @@ function Tarjeta({ f, ahora, abierto }: { f: Fila; ahora: number | null; abierto
         <div>
           <dt>Cierre <span className="dt-note">(hora peninsular)</span></dt>
           <dd className="num stat">
-            {b.cierreFecha ? `${d}/${m}/${y}${b.cierreHora ? ` · ${b.cierreHora.slice(0, 5)}` : ""}` : "No consta"} <Dias ms={ms} ahora={ahora} />
+            {b.cierreFecha ? `${d}/${m}/${y}${b.cierreHora ? ` · ${horaVisible(b.cierreHora)}` : ""}` : "No consta"} <Dias ms={ms} ahora={ahora} />
           </dd>
         </div>
       </dl>

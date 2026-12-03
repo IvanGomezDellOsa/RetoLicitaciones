@@ -1,6 +1,6 @@
 {
  "fecha": "2026-11-24",
- "generado": "2026-12-02",
+ "generado": "2026-12-03",
  "criterios": {
   "fecha": "Publicadas el día: primer anuncio de licitación (DOC_CN) en esa fecha, uniendo todas las versiones del expediente en los conjuntos 643 y 1044 de PLACSP.",
   "importe": "Presupuesto base de licitación sin IVA inferior a 70.000,00 €. Se muestran siempre sin IVA, con IVA y valor estimado; las banderas marcan lo que cruza el umbral por otra vía.",
@@ -43,19 +43,21 @@
     "estimado": 33818.11
    },
    "estado_importe": "lt_umbral",
-   "banderas_importe": [
-    "iva_no_informado"
-   ],
+   "banderas_importe": [],
    "cierre_feed": {
     "fecha": "2026-12-09",
     "hora": "23:59:00"
    },
    "motivo": "Jev: P(software)=0.98 (núcleo 0.97, licencias 0.01)",
    "origen_decision": "automatica",
+   "banderas_importe_feed": [
+    "iva_no_informado"
+   ],
    "nivel": "nucleo",
    "nivel_texto": "Desarrollo, plataformas e IA",
    "marcas": [],
    "objeto_corto": "Sistema con IA para digitalizar y clasificar el archivo de RRHH y chatbot con IA generativa en la intranet municipal",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.97,
     "software_license": 0.01,
@@ -303,10 +305,12 @@
    },
    "motivo": "Plataforma web en arrendamiento (SaaS) personalizada con la imagen corporativa, accesible (RD 1112/2018) y con mantenimiento, más licencias de ebooks (PPT p. 1-2) (lectura del pliego, 2026-12-02)",
    "origen_decision": "revision_humana",
+   "banderas_importe_feed": [],
    "nivel": "nucleo",
    "nivel_texto": "Desarrollo, plataformas e IA",
    "marcas": [],
    "objeto_corto": "Plataforma web de clubes de lectura virtuales para las bibliotecas municipales, con licencias de libros electrónicos",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.33,
     "software_license": 0.64,
@@ -486,7 +490,8 @@
         "doc": "PCAP",
         "pagina": 41,
         "origen": "imagen",
-        "cita": "Y = M x X / K"
+        "cita": "Y = M x X / K",
+        "verificado_visual": "2026-12-03"
        },
        {
         "doc": "PCAP",
@@ -589,8 +594,8 @@
    },
    "estado_importe": "lt_umbral",
    "banderas_importe": [
-    "cruza_valor_estimado",
-    "iva_no_informado"
+    "cruza_con_iva",
+    "cruza_valor_estimado"
    ],
    "cierre_feed": {
     "fecha": "2026-12-28",
@@ -598,6 +603,10 @@
    },
    "motivo": "Oficina técnica de los proyectos web del ICUB; el PPT excluye la realización directa de desarrollos tecnológicos (revisión conjunta, 2026-12-02)",
    "origen_decision": "revision_humana",
+   "banderas_importe_feed": [
+    "cruza_valor_estimado",
+    "iva_no_informado"
+   ],
    "nivel": "nucleo",
    "nivel_texto": "Desarrollo, plataformas e IA",
    "marcas": [
@@ -605,6 +614,21 @@
     "sin_desarrollo_directo"
    ],
    "objeto_corto": "Oficina técnica para planificar, coordinar y dar seguimiento a los proyectos web del Institut de Cultura de Barcelona",
+   "nota_inclusion": {
+    "texto": "Entra en la lista: es un servicio tecnológico de oficina técnica para los proyectos web, aplicaciones y servicios digitales del ICUB (planificación, coordinación, seguimiento y apoyo a definir y validar soluciones), y su presupuesto sin IVA (57.953,80 €) queda por debajo de 70.000 €. Se marca «sin desarrollo directo» porque el PPT excluye programar.",
+    "fuentes": [
+     {
+      "doc": "PPT",
+      "pagina": 1,
+      "cita": "Servei d’oficina tècnica especialitzada en la planificació, coordinació i seguiment de projectes web, aplicacions i altres serveis digitals adreçats a la ciutadania"
+     },
+     {
+      "doc": "PPT",
+      "pagina": 5,
+      "cita": "El servei definit en aquest contracte no inclou la realització directa de desenvolupaments, sense perjudici del suport en la seva definició, coordinació i validació per part de l’oficina tècnica."
+     }
+    ]
+   },
    "jev": {
     "core_software": 0.28,
     "software_license": 0.0,
@@ -808,7 +832,8 @@
         "doc": "PCAP",
         "pagina": 21,
         "origen": "imagen",
-        "cita": "(Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unitari ofert) x Punts màx = Puntuació resultant"
+        "cita": "(Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unitari ofert) x Punts màx = Puntuació resultant",
+        "verificado_visual": "2026-12-03"
        },
        {
         "doc": "PCAP",
@@ -910,10 +935,14 @@
    },
    "motivo": "Implantación del SaaS A3INNUVA: análisis funcional, configuración, migración de datos y puesta en funcionamiento, más mantenimiento (PPT p. 1-2) (lectura del pliego, 2026-12-02)",
    "origen_decision": "revision_humana",
+   "banderas_importe_feed": [
+    "cruza_con_iva"
+   ],
    "nivel": "nucleo",
    "nivel_texto": "Desarrollo, plataformas e IA",
    "marcas": [],
    "objeto_corto": "Migración e implantación del SaaS de nóminas y RRHH A3INNUVA, con mantenimiento, soporte y formación",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.31,
     "software_license": 0.69,
@@ -1203,10 +1232,12 @@
    },
    "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)",
    "origen_decision": "automatica",
+   "banderas_importe_feed": [],
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
    "objeto_corto": "Renovación por un año de la licencia ChemDraw (151 a 300 usuarios) para docencia, con soporte y actualizaciones",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -1405,19 +1436,21 @@
     "estimado": 22000.0
    },
    "estado_importe": "lt_umbral",
-   "banderas_importe": [
-    "iva_no_informado"
-   ],
+   "banderas_importe": [],
    "cierre_feed": {
     "fecha": "2026-12-09",
     "hora": "13:00:59"
    },
    "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)",
    "origen_decision": "automatica",
+   "banderas_importe_feed": [
+    "iva_no_informado"
+   ],
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
    "objeto_corto": "Renovación por un año de las suscripciones de Red Hat Enterprise Linux (17) y JBoss EAP (1)",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -1598,10 +1631,12 @@
    },
    "motivo": "Jev: P(software)=0.99 (núcleo 0.08, licencias 0.91)",
    "origen_decision": "automatica",
+   "banderas_importe_feed": [],
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
    "objeto_corto": "Renovación de licencias de la plataforma documental DocuWare (2027-2029) con una bolsa de 50 horas técnicas",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.08,
     "software_license": 0.91,
@@ -1807,6 +1842,241 @@
    }
   },
   {
+   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997632",
+   "base": "1044",
+   "expediente": "PcPG/2026/829652",
+   "organo": "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)",
+   "comunidad": "Galicia",
+   "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+   "link": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+   "procedimiento": {
+    "codigo": "9",
+    "etiqueta": "Abierto simplificado"
+   },
+   "cpv": [
+    "48000000"
+   ],
+   "importes_feed": {
+    "sin_iva": 29040.0,
+    "con_iva": null,
+    "estimado": 24000.0
+   },
+   "estado_importe": "lt_umbral",
+   "banderas_importe": [],
+   "cierre_feed": {
+    "fecha": "2026-12-11",
+    "hora": "14:00:00"
+   },
+   "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)",
+   "origen_decision": "automatica",
+   "banderas_importe_feed": [
+    "iva_no_informado"
+   ],
+   "nivel": "licencias",
+   "nivel_texto": "Licencias y suscripciones de software",
+   "marcas": [],
+   "objeto_corto": "Suscripción 2027-2029 a Invox Medical (dictado, transcripción e informes con IA) para el Instituto de Medicina Legal",
+   "nota_inclusion": null,
+   "jev": {
+    "core_software": 0.0,
+    "software_license": 1.0,
+    "ict_adjacent": 0.0,
+    "not_ict": 0.0,
+    "other": 0.0,
+    "category": "software_license",
+    "category_confidence": 1.0,
+    "involves_ai": 0.47,
+    "involves_web": 0.04,
+    "mixed_hardware_software": 0.06
+   },
+   "senales": {
+    "fuerza": "fuerte",
+    "cpv_nucleo": [
+     "48000000"
+    ],
+    "lexico": {
+     "software": [
+      "software"
+     ],
+     "licencias": [
+      "suscripciones del software"
+     ]
+    }
+   },
+   "bloques": {
+    "que_piden": {
+     "resumen": "Renovación para 2027, 2028 y 2029 de la suscripción anual a Invox Medical (dictado por voz, transcripción automática de audio a texto y generación de informes estructurados con inteligencia artificial: Invox Dictation e Invox Aura) para el Instituto de Medicina Legal de Galicia, hasta 10 usuarios concurrentes o 3.000 informes al año. La solución ya está implantada y el pliego justifica la referencia a esta marca por continuidad.",
+     "fuentes": [
+      {
+       "doc": "PPT",
+       "pagina": 4,
+       "cita": "El objeto de esta contratación es el suministro de las suscripciones anuales de la solución comercial “Invox Medical”"
+      },
+      {
+       "doc": "PPT",
+       "pagina": 3,
+       "cita": "la transcripción automática de audio a texto en tiempo real y la generación"
+      },
+      {
+       "doc": "PCAP",
+       "pagina": 2,
+       "cita": "generación asistida de informes estructurados mediante inteligencia artificial."
+      },
+      {
+       "doc": "PPT",
+       "pagina": 4,
+       "cita": "suministro para las anualidades 2027, 2028 y 2029, mediante la tramitación anticipada del gasto."
+      }
+     ]
+    },
+    "cuanto_pagan": {
+     "sin_iva": 24000.0,
+     "con_iva": 29040.0,
+     "tipo_iva": "21%",
+     "valor_estimado": 24000.0,
+     "duracion": "3 años desde la activación de las suscripciones (fecha del acta de recepción)",
+     "prorrogas": "No",
+     "forma_pago": "3 facturas, una por anualidad (9.680 € con IVA cada una), tras confirmarse la activación anual del software; precio por precios unitarios",
+     "fuentes": [
+      {
+       "doc": "PCAP",
+       "pagina": 2,
+       "cita": "24,000.00 €"
+      },
+      {
+       "doc": "PCAP",
+       "pagina": 2,
+       "cita": "2.2. IVA 5.040,00 €"
+      },
+      {
+       "doc": "PCAP",
+       "pagina": 3,
+       "cita": "Valor estimado: 24.000,00 €"
+      },
+      {
+       "doc": "PCAP",
+       "pagina": 4,
+       "cita": "2027 9,680.00 €"
+      },
+      {
+       "doc": "PCAP",
+       "pagina": 1,
+       "cita": "Prórroga: No"
+      },
+      {
+       "doc": "PCAP",
+       "pagina": 7,
+       "cita": "La vigencia del contrato será de 3 años a contar desde el día en"
+      },
+      {
+       "doc": "PCAP",
+       "pagina": 9,
+       "cita": "El pago se hará en 3 facturas, correspondiendo a las 3 anualidades previstas,"
+      }
+     ]
+    },
+    "baremo": {
+     "criterios": [
+      {
+       "criterio": "Precio",
+       "tipo": "formula",
+       "puntos": 100,
+       "como_se_calcula": "Con una sola oferta, 100 puntos; con 2 a 5 ofertas, Vi = 100 × (Bi/Be)^(1/(8−n)); con más de 5, Vi = 100 × (Bi/Be)^(1/2), siendo Bi la baja de la oferta, Be la baja más alta y n el número de ofertas admitidas",
+       "fuentes": [
+        {
+         "doc": "PCAP",
+         "pagina": 6,
+         "cita": "En función de la proposición económica, las ofertas se puntuarán entre 0 y 100 puntos"
+        },
+        {
+         "doc": "PCAP",
+         "pagina": 6,
+         "cita": "Be = Baja de la propuesta más económica de todas las admitidas"
+        }
+       ]
+      }
+     ],
+     "total": 100,
+     "formula_precio": {
+      "texto": "2 a 5 ofertas: Vi = 100 × (Bi / Be)^(1/(8−n)); más de 5: Vi = 100 × (Bi / Be)^(1/2). Vi = valoración en escala 0-100; Bi = baja de la propuesta; Be = baja de la propuesta más económica; n = número de propuestas admitidas",
+      "tipo_canonico": "no_lineal",
+      "fuentes": [
+       {
+        "doc": "PCAP",
+        "pagina": 6,
+        "origen": "imagen",
+        "cita": "Vi = 100 × (Bi/Be)^(1/(8−n)) ∀ Bi; Vi = 100 × (Bi/Be)^(1/2) ∀ Bi",
+        "verificado_visual": "2026-12-03"
+       },
+       {
+        "doc": "PCAP",
+        "pagina": 6,
+        "cita": "Bi = Baja de la propuesta para a que se quiere determinar la puntuación"
+       }
+      ]
+     },
+     "umbral_tecnico": "No procede (criterio único: precio); la propuesta técnica solo verifica mínimos del PPT y su incumplimiento excluye",
+     "anormalidad": {
+      "texto": "Presunción de temeridad si la baja Bi excede en 10 o más unidades porcentuales la «baja de referencia» Br. Con 5 o menos ofertas, Br es la baja media; con más de 5, la media de las bajas dentro del intervalo baja media ± desviación típica",
+      "tipo": "media_desviacion",
+      "fuentes": [
+       {
+        "doc": "PCAP",
+        "pagina": 8,
+        "cita": "las proposiciones con una Bi que exceda en 10 o mas"
+       },
+       {
+        "doc": "PCAP",
+        "pagina": 8,
+        "cita": "En caso de que existan 5 o menos propuestas admitidas en el procedimiento de contratación:"
+       }
+      ]
+     }
+    },
+    "cierre": {
+     "fecha": "2026-12-11",
+     "hora": "14:00",
+     "zona": "Europe/Madrid",
+     "donde": "Electrónicamente en el Sistema de Licitación Electrónica de la Xunta de Galicia (SILEX), www.conselleriadefacenda.es/silex",
+     "fuentes": [
+      {
+       "doc": "PCAP",
+       "pagina": 7,
+       "cita": "14:00 horas del día indicado en la publicación oficial"
+      },
+      {
+       "doc": "PCAP",
+       "pagina": 7,
+       "cita": "www.conselleriadefacenda.es/silex"
+      },
+      {
+       "doc": "feed",
+       "pagina": null,
+       "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-11, EndTime 14:00:00"
+      }
+     ]
+    }
+   },
+   "documentos": {
+    "PCAP": "01_PCAP_FAC829652-1",
+    "PPT": "02_PPT_FTC829652-1"
+   },
+   "avisos": [
+    "Importe mal etiquetado en el feed: el 1044 da 29.040 € como sin IVA, pero el PCAP fija 24.000 € sin IVA + 5.040 € de IVA = 29.040 € con IVA (guía §6.4). Manda el PCAP.",
+    "Pliegos bajados a mano de contratosdegalicia.gal (reCAPTCHA v3), versión en castellano con marca de agua «TRADUCIDO»; el original es en gallego.",
+    "La fórmula del precio es una imagen (PCAP p. 6) y se transcribe desde la página renderizada.",
+    "El PCAP fija la hora (14:00) y remite la fecha a la publicación oficial; la fecha 11/12/2026 sale del feed.",
+    "El producto incluye IA (transcripción y generación de informes con IA), pero el contrato es la renovación de suscripciones de software comercial: nivel licencias."
+   ],
+   "validacion": [],
+   "lotes": null,
+   "fecha_publicacion": "2026-11-24",
+   "organo_ids": {
+    "DIR3": "A12019976",
+    "ID_OC_PLAT": "215"
+   }
+  },
+  {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008927",
    "base": "643",
    "expediente": "2026000129/SERV/HAC",
@@ -1836,10 +2106,12 @@
    },
    "motivo": "Mantenimiento, licencias y soporte de software comercial (VIDsigner y Evalos 8), sin desarrollo; las tabletas son secundarias (PCAP p. 3, PPT p. 6-9) (lectura del pliego, 2026-12-02)",
    "origen_decision": "revision_humana",
+   "banderas_importe_feed": [],
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
    "objeto_corto": "Mantenimiento y soporte del software de firma biométrica VIDsigner y de control de presencia Evalos 8 (dos lotes)",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.74,
     "software_license": 0.05,
@@ -2047,238 +2319,6 @@
    }
   },
   {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997632",
-   "base": "1044",
-   "expediente": "PcPG/2026/829652",
-   "organo": "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)",
-   "comunidad": "Galicia",
-   "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
-   "link": "https://www.contratosdegalicia.gal/licitacion?N=829652",
-   "procedimiento": {
-    "codigo": "9",
-    "etiqueta": "Abierto simplificado"
-   },
-   "cpv": [
-    "48000000"
-   ],
-   "importes_feed": {
-    "sin_iva": 29040.0,
-    "con_iva": null,
-    "estimado": 24000.0
-   },
-   "estado_importe": "lt_umbral",
-   "banderas_importe": [
-    "iva_no_informado"
-   ],
-   "cierre_feed": {
-    "fecha": "2026-12-11",
-    "hora": "14:00:00"
-   },
-   "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)",
-   "origen_decision": "automatica",
-   "nivel": "licencias",
-   "nivel_texto": "Licencias y suscripciones de software",
-   "marcas": [],
-   "objeto_corto": "Suscripción 2027-2029 a Invox Medical (dictado, transcripción e informes con IA) para el Instituto de Medicina Legal",
-   "jev": {
-    "core_software": 0.0,
-    "software_license": 1.0,
-    "ict_adjacent": 0.0,
-    "not_ict": 0.0,
-    "other": 0.0,
-    "category": "software_license",
-    "category_confidence": 1.0,
-    "involves_ai": 0.47,
-    "involves_web": 0.04,
-    "mixed_hardware_software": 0.06
-   },
-   "senales": {
-    "fuerza": "fuerte",
-    "cpv_nucleo": [
-     "48000000"
-    ],
-    "lexico": {
-     "software": [
-      "software"
-     ],
-     "licencias": [
-      "suscripciones del software"
-     ]
-    }
-   },
-   "bloques": {
-    "que_piden": {
-     "resumen": "Renovación para 2027, 2028 y 2029 de la suscripción anual a Invox Medical (dictado por voz, transcripción automática de audio a texto y generación de informes estructurados con inteligencia artificial: Invox Dictation e Invox Aura) para el Instituto de Medicina Legal de Galicia, hasta 10 usuarios concurrentes o 3.000 informes al año. La solución ya está implantada y el pliego justifica la referencia a esta marca por continuidad.",
-     "fuentes": [
-      {
-       "doc": "PPT",
-       "pagina": 4,
-       "cita": "El objeto de esta contratación es el suministro de las suscripciones anuales de la solución comercial “Invox Medical”"
-      },
-      {
-       "doc": "PPT",
-       "pagina": 3,
-       "cita": "la transcripción automática de audio a texto en tiempo real y la generación"
-      },
-      {
-       "doc": "PCAP",
-       "pagina": 2,
-       "cita": "generación asistida de informes estructurados mediante inteligencia artificial."
-      },
-      {
-       "doc": "PPT",
-       "pagina": 4,
-       "cita": "suministro para las anualidades 2027, 2028 y 2029, mediante la tramitación anticipada del gasto."
-      }
-     ]
-    },
-    "cuanto_pagan": {
-     "sin_iva": 24000.0,
-     "con_iva": 29040.0,
-     "tipo_iva": "21%",
-     "valor_estimado": 24000.0,
-     "duracion": "3 años desde la activación de las suscripciones (fecha del acta de recepción)",
-     "prorrogas": "No",
-     "forma_pago": "3 facturas, una por anualidad (9.680 € con IVA cada una), tras confirmarse la activación anual del software; precio por precios unitarios",
-     "fuentes": [
-      {
-       "doc": "PCAP",
-       "pagina": 2,
-       "cita": "24,000.00 €"
-      },
-      {
-       "doc": "PCAP",
-       "pagina": 2,
-       "cita": "2.2. IVA 5.040,00 €"
-      },
-      {
-       "doc": "PCAP",
-       "pagina": 3,
-       "cita": "Valor estimado: 24.000,00 €"
-      },
-      {
-       "doc": "PCAP",
-       "pagina": 4,
-       "cita": "2027 9,680.00 €"
-      },
-      {
-       "doc": "PCAP",
-       "pagina": 1,
-       "cita": "Prórroga: No"
-      },
-      {
-       "doc": "PCAP",
-       "pagina": 7,
-       "cita": "La vigencia del contrato será de 3 años a contar desde el día en"
-      },
-      {
-       "doc": "PCAP",
-       "pagina": 9,
-       "cita": "El pago se hará en 3 facturas, correspondiendo a las 3 anualidades previstas,"
-      }
-     ]
-    },
-    "baremo": {
-     "criterios": [
-      {
-       "criterio": "Precio",
-       "tipo": "formula",
-       "puntos": 100,
-       "como_se_calcula": "Con una sola oferta, 100 puntos; con 2 a 5 ofertas, Vi = 100 × (Bi/Be)^(1/(8−n)); con más de 5, Vi = 100 × (Bi/Be)^(1/2), siendo Bi la baja de la oferta, Be la baja más alta y n el número de ofertas admitidas",
-       "fuentes": [
-        {
-         "doc": "PCAP",
-         "pagina": 6,
-         "cita": "En función de la proposición económica, las ofertas se puntuarán entre 0 y 100 puntos"
-        },
-        {
-         "doc": "PCAP",
-         "pagina": 6,
-         "cita": "Be = Baja de la propuesta más económica de todas las admitidas"
-        }
-       ]
-      }
-     ],
-     "total": 100,
-     "formula_precio": {
-      "texto": "2 a 5 ofertas: Vi = 100 × (Bi / Be)^(1/(8−n)); más de 5: Vi = 100 × (Bi / Be)^(1/2). Vi = valoración en escala 0-100; Bi = baja de la propuesta; Be = baja de la propuesta más económica; n = número de propuestas admitidas",
-      "tipo_canonico": "no_lineal",
-      "fuentes": [
-       {
-        "doc": "PCAP",
-        "pagina": 6,
-        "origen": "imagen",
-        "cita": "Vi = 100 × (Bi/Be)^(1/(8−n)) ∀ Bi; Vi = 100 × (Bi/Be)^(1/2) ∀ Bi"
-       },
-       {
-        "doc": "PCAP",
-        "pagina": 6,
-        "cita": "Bi = Baja de la propuesta para a que se quiere determinar la puntuación"
-       }
-      ]
-     },
-     "umbral_tecnico": "No procede (criterio único: precio); la propuesta técnica solo verifica mínimos del PPT y su incumplimiento excluye",
-     "anormalidad": {
-      "texto": "Presunción de temeridad si la baja Bi excede en 10 o más unidades porcentuales la «baja de referencia» Br. Con 5 o menos ofertas, Br es la baja media; con más de 5, la media de las bajas dentro del intervalo baja media ± desviación típica",
-      "tipo": "media_desviacion",
-      "fuentes": [
-       {
-        "doc": "PCAP",
-        "pagina": 8,
-        "cita": "las proposiciones con una Bi que exceda en 10 o mas"
-       },
-       {
-        "doc": "PCAP",
-        "pagina": 8,
-        "cita": "En caso de que existan 5 o menos propuestas admitidas en el procedimiento de contratación:"
-       }
-      ]
-     }
-    },
-    "cierre": {
-     "fecha": "2026-12-11",
-     "hora": "14:00",
-     "zona": "Europe/Madrid",
-     "donde": "Electrónicamente en el Sistema de Licitación Electrónica de la Xunta de Galicia (SILEX), www.conselleriadefacenda.es/silex",
-     "fuentes": [
-      {
-       "doc": "PCAP",
-       "pagina": 7,
-       "cita": "14:00 horas del día indicado en la publicación oficial"
-      },
-      {
-       "doc": "PCAP",
-       "pagina": 7,
-       "cita": "www.conselleriadefacenda.es/silex"
-      },
-      {
-       "doc": "feed",
-       "pagina": null,
-       "cita": "TenderSubmissionDeadlinePeriod: EndDate 2026-12-11, EndTime 14:00:00"
-      }
-     ]
-    }
-   },
-   "documentos": {
-    "PCAP": "01_PCAP_FAC829652-1",
-    "PPT": "02_PPT_FTC829652-1"
-   },
-   "avisos": [
-    "Importe mal etiquetado en el feed: el 1044 da 29.040 € como sin IVA, pero el PCAP fija 24.000 € sin IVA + 5.040 € de IVA = 29.040 € con IVA (guía §6.4). Manda el PCAP.",
-    "Pliegos bajados a mano de contratosdegalicia.gal (reCAPTCHA v3), versión en castellano con marca de agua «TRADUCIDO»; el original es en gallego.",
-    "La fórmula del precio es una imagen (PCAP p. 6) y se transcribe desde la página renderizada.",
-    "El PCAP fija la hora (14:00) y remite la fecha a la publicación oficial; la fecha 11/12/2026 sale del feed.",
-    "El producto incluye IA (transcripción y generación de informes con IA), pero el contrato es la renovación de suscripciones de software comercial: nivel licencias."
-   ],
-   "validacion": [],
-   "lotes": null,
-   "fecha_publicacion": "2026-11-24",
-   "organo_ids": {
-    "DIR3": "A12019976",
-    "ID_OC_PLAT": "215"
-   }
-  },
-  {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997661",
    "base": "1044",
    "expediente": "914787/26",
@@ -2299,19 +2339,21 @@
     "estimado": 32793.0
    },
    "estado_importe": "lt_umbral",
-   "banderas_importe": [
-    "iva_no_informado"
-   ],
+   "banderas_importe": [],
    "cierre_feed": {
     "fecha": "2026-12-09",
     "hora": "14:00:00"
    },
    "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)",
    "origen_decision": "automatica",
+   "banderas_importe_feed": [
+    "iva_no_informado"
+   ],
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
    "objeto_corto": "Suscripción de 36 meses a BIMcollab Zoom Pro (2 licencias) y BIMcollab Nexus (50 usuarios)",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -2427,7 +2469,8 @@
         "doc": "PCAP",
         "pagina": 8,
         "origen": "imagen",
-        "cita": "Pot = (Pr − Of) / (Pr − Oe) * 100"
+        "cita": "Pot = (Pr − Of) / (Pr − Oe) * 100",
+        "verificado_visual": "2026-12-03"
        },
        {
         "doc": "PCAP",
@@ -2519,10 +2562,12 @@
    },
    "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)",
    "origen_decision": "automatica",
+   "banderas_importe_feed": [],
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
    "objeto_corto": "Suscripción de 3 años a tres licencias Autodesk AEC Collection para Urbanismo, con soporte técnico",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -2713,19 +2758,21 @@
     "estimado": 44628.09
    },
    "estado_importe": "lt_umbral",
-   "banderas_importe": [
-    "iva_no_informado"
-   ],
+   "banderas_importe": [],
    "cierre_feed": {
     "fecha": "2026-12-16",
     "hora": "14:00:00"
    },
    "motivo": "Jev: P(software)=1.00 (núcleo 0.00, licencias 1.00)",
    "origen_decision": "automatica",
+   "banderas_importe_feed": [
+    "iva_no_informado"
+   ],
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
    "objeto_corto": "Soporte y mantenimiento 2027-2029 de 10 licencias perpetuas de la herramienta de desarrollo CA Plex 7",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.0,
     "software_license": 1.0,
@@ -2943,8 +2990,7 @@
    },
    "estado_importe": "lt_umbral",
    "banderas_importe": [
-    "cerca_umbral_con_iva",
-    "iva_no_informado"
+    "cerca_umbral_con_iva"
    ],
    "cierre_feed": {
     "fecha": "2026-12-02",
@@ -2952,10 +2998,15 @@
    },
    "motivo": "Jev: P(software)=1.00 (núcleo 0.12, licencias 0.88)",
    "origen_decision": "automatica",
+   "banderas_importe_feed": [
+    "cerca_umbral_con_iva",
+    "iva_no_informado"
+   ],
    "nivel": "licencias",
    "nivel_texto": "Licencias y suscripciones de software",
    "marcas": [],
    "objeto_corto": "Plataforma GLPI de tiques e inventario en SaaS durante 4 años para la Diputació y tres consejos comarcales",
+   "nota_inclusion": null,
    "jev": {
     "core_software": 0.12,
     "software_license": 0.88,
@@ -3153,13 +3204,14 @@
      "total": 100,
      "formula_precio": {
       "texto": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P. On: VP = 1; IL = 57.600,00 €",
-      "tipo_canonico": "desconocida",
+      "tipo_canonico": "lineal_presupuesto",
       "fuentes": [
        {
         "doc": "PCAP",
         "pagina": 41,
         "origen": "imagen",
-        "cita": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P"
+        "cita": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P",
+        "verificado_visual": "2026-12-03"
        },
        {
         "doc": "PCAP",

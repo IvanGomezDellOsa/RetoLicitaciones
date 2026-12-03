@@ -1,6 +1,7 @@
 # Validación de las extracciones de los 4 bloques
 
 Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra el pliego.
+Las fórmulas que el PDF trae como imagen no se pueden buscar en el texto extraído: se compararon a mano con la página renderizada y se listan aparte con la fecha. Una cita en imagen sin esa marca cuenta como fallo.
 
 ## 006_26001719 — OK (26 citas)
 - Aviso: El PCAP no fija la fecha de cierre: remite al anuncio del perfil (mínimo 30 días naturales desde el envío al DOUE) y fija la hora (12:00). La fecha 28/12/2026 sale del feed. Si el DOUE y el perfil difieren, prevalece el DOUE.
@@ -9,6 +10,7 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: Juicio de valor 45 % (> 40 %), justificado en el PCAP (p. 17) por tratarse de prestaciones intelectuales.
 - Aviso: Con IVA (70.124,10 €) y valor estimado (278.178,24 €) superan 70.000 €; entra por el presupuesto sin IVA (decisión D4).
 - Aviso: Incluida con la marca «sin desarrollo directo» (revisión conjunta): es una oficina técnica de proyectos web y el pliego excluye desarrollar.
+- Cita en imagen, no comprobable contra el texto: PCAP p. 21: «(Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unita» (verificada a ojo el 2026-12-03)
 
 ## 2026/CO_SSUM/0046 — OK (18 citas)
 - Aviso: El PCAP remite fecha y hora de cierre al anuncio; salen del feed.
@@ -28,6 +30,7 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: La fórmula del precio es una imagen (PCAP p. 41), transcrita desde la página renderizada. No es ninguno de los tipos canónicos: con VP = 1, la oferta igual al presupuesto obtiene P · Om / IL puntos, no 0.
 - Aviso: El precio pesa solo 20 puntos y las mejoras automáticas 80.
 - Aviso: Nivel licencias: suscripción SaaS de GLPI con alojamiento y mantenimiento, sin implantación a medida; los módulos de IA son mejoras opcionales puntuables.
+- Cita en imagen, no comprobable contra el texto: PCAP p. 41: «Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P» (verificada a ojo el 2026-12-03)
 
 ## 914787/26 — OK (17 citas)
 - Aviso: La fórmula del precio está como imagen en el PCAP p. 8; se transcribe desde la página renderizada (la imagen tiene un trazo extra entre «Pr» y «−» en el denominador).
@@ -35,6 +38,7 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: El PPT lleva en la cabecera «Exp. 914778/2026», que es otro expediente del AMB del mismo día (compra de 82 portátiles); el objeto del PPT sí es BIMcollab.
 - Aviso: El PPT dice que el mantenimiento vigente vale hasta octubre de 2024, fecha probablemente desactualizada.
 - Aviso: El 1044 no trae importe con IVA: sale del PCAP (39.679,53 €).
+- Cita en imagen, no comprobable contra el texto: PCAP p. 8: «Pot = (Pr − Of) / (Pr − Oe) * 100» (verificada a ojo el 2026-12-03)
 
 ## CONMIX-0310/2026 — OK (20 citas)
 - Aviso: Es la única licitación del día con IA explícita (clasificación documental con IA y chatbot con IA generativa).
@@ -49,6 +53,7 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: El PCAP fija la hora (14:00) y remite la fecha a la publicación oficial; la fecha 11/12/2026 sale del feed.
 - Aviso: El producto incluye IA (transcripción y generación de informes con IA), pero el contrato es la renovación de suscripciones de software comercial: nivel licencias.
 - Aviso: sin IVA del pliego 24000.0 ≠ feed 29040.0: manda el pliego
+- Cita en imagen, no comprobable contra el texto: PCAP p. 6: «Vi = 100 × (Bi/Be)^(1/(8−n)) ∀ Bi; Vi = 100 × (Bi/Be)^(1/2) ∀ Bi» (verificada a ojo el 2026-12-03)
 
 ## 2026-065 — OK (25 citas)
 - Aviso: Con IVA (73.144,50 €) supera 70.000 €; entra por el presupuesto sin IVA (decisión D4).
@@ -84,6 +89,7 @@ Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra 
 - Aviso: Inicio previsto del contrato el 01/12/2026, a pocos días de la publicación y antes del cierre de ofertas.
 - Aviso: El criterio 2.1 se llama «plazo de resolución» pero puntúa tiempos de respuesta.
 - Aviso: Nivel núcleo: plataforma web en SaaS personalizada y mantenida, aunque el contrato se tramita como arrendamiento de suministro con licencias de ebooks.
+- Cita en imagen, no comprobable contra el texto: PCAP p. 41: «Y = M x X / K» (verificada a ojo el 2026-12-03)
 
 ## 310/26 — OK (21 citas)
 - Aviso: Los datos concretos están en el cuadro de características (documento adicional), no en el PCAP, que es un modelo.

@@ -100,7 +100,8 @@
      "doc": "PCAP",
      "pagina": 8,
      "origen": "imagen",
-     "cita": "Pot = (Pr − Of) / (Pr − Oe) * 100"
+     "cita": "Pot = (Pr − Of) / (Pr − Oe) * 100",
+     "verificado_visual": "2026-12-03"
     },
     {
      "doc": "PCAP",

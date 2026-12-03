@@ -47,6 +47,7 @@ const filasPrincipales: Fila[] = principales.map((l) => {
     motivo: l.motivo,
     link: l.link,
     tituloOficial: bi(l.titulo),
+    notaInclusion: l.nota_inclusion?.texto ?? null,
     bloques: {
       que: b.que_piden.resumen,
       sinIva: sinIva(l),

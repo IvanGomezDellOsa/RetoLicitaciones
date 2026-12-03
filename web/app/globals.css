@@ -411,3 +411,8 @@ html[data-idioma="original"] .solo-orig { display: revert; }
 .tabs { gap: var(--s2) var(--s8); }
 .tabs-divider { margin: 0 var(--s1); }
 .tab { padding: var(--s4) 0; }
+
+/* Justificación de inclusión en casos de criterio */
+.nota-inclusion { display: grid; gap: var(--s2); max-width: 90ch; padding: var(--s3) var(--s4); border-left: 2px solid var(--line-strong); background: var(--bg-2); font-size: 14px; line-height: 20px; }
+.nota-inclusion strong, .card-nota strong { font-weight: 600; }
+.card-nota { font-size: 14px; line-height: 20px; color: var(--fg-2); max-width: 90ch; }
