@@ -179,13 +179,14 @@
   "total": 100,
   "formula_precio": {
    "texto": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P. On: VP = 1; IL = 57.600,00 €",
-   "tipo_canonico": "desconocida",
+   "tipo_canonico": "lineal_presupuesto",
    "fuentes": [
     {
      "doc": "PCAP",
      "pagina": 41,
      "origen": "imagen",
-     "cita": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P"
+     "cita": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P",
+     "verificado_visual": "2026-12-03"
     },
     {
      "doc": "PCAP",

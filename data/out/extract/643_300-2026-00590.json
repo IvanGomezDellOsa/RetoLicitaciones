@@ -170,7 +170,8 @@
      "doc": "PCAP",
      "pagina": 41,
      "origen": "imagen",
-     "cita": "Y = M x X / K"
+     "cita": "Y = M x X / K",
+     "verificado_visual": "2026-12-03"
     },
     {
      "doc": "PCAP",

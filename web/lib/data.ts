@@ -61,6 +61,8 @@ export type Licitacion = Base & {
   nivel: "nucleo" | "licencias";
   nivel_texto: string;
   objeto_corto?: string;
+  // Justificación visible cuando la inclusión es un caso de criterio (p. ej. oficina técnica sin desarrollo directo).
+  nota_inclusion?: { texto: string; fuentes: Fuente[] } | null;
   marcas: string[];
   jev: Record<string, number | string>;
   bloques: Bloques;
@@ -164,7 +166,7 @@ export function estimado(l: Licitacion | Base): number | null {
 
 export function cierreDe(l: Licitacion | Base): { fecha: string | null; hora: string | null } {
   if ("bloques" in l && l.bloques.cierre.fecha) return { fecha: l.bloques.cierre.fecha, hora: l.bloques.cierre.hora };
-  return { fecha: l.cierre_feed?.fecha ?? null, hora: l.cierre_feed?.hora?.slice(0, 5) ?? null };
+  return { fecha: l.cierre_feed?.fecha ?? null, hora: l.cierre_feed?.hora ?? null };
 }
 
 export type Bandera = { clave: string; texto: string; ayuda: string };

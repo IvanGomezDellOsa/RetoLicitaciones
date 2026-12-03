@@ -21,7 +21,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20997668@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261209T235900
 DTEND;TZID=Europe/Madrid:20261209T235900
 SUMMARY:Cierre licitación CONMIX-0310/2026 · Ajuntament de Reus
@@ -37,7 +37,7 @@ URL:https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d
 END:VEVENT
 BEGIN:VEVENT
 UID:21009879@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261211T235900
 DTEND;TZID=Europe/Madrid:20261211T235900
 SUMMARY:Cierre licitación 300/2026/00590 · Área de Gobierno de Cultura\,
@@ -54,7 +54,7 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
 END:VEVENT
 BEGIN:VEVENT
 UID:20997736@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261228T120000
 DTEND;TZID=Europe/Madrid:20261228T120000
 SUMMARY:Cierre licitación 006_26001719 · Institut de Cultura de Barcelona
@@ -70,7 +70,7 @@ URL:https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e
 END:VEVENT
 BEGIN:VEVENT
 UID:21009401@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261209T235900
 DTEND;TZID=Europe/Madrid:20261209T235900
 SUMMARY:Cierre licitación 2026-065 · Gerencia Calviá 2000
@@ -85,7 +85,7 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
 END:VEVENT
 BEGIN:VEVENT
 UID:21009788@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261210T180000
 DTEND;TZID=Europe/Madrid:20261210T180000
 SUMMARY:Cierre licitación 26/ANT/59252 · Rectorado de la Universidad de S
@@ -101,9 +101,9 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
 END:VEVENT
 BEGIN:VEVENT
 UID:20997733@retolicitaciones
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261209T130000
-DTEND;TZID=Europe/Madrid:20261209T130000
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261209T130059
+DTEND;TZID=Europe/Madrid:20261209T130059
 SUMMARY:Cierre licitación 2611MS04 · Corporació Catalana de Mitjans Audi
  ovisuals\, SA (CCMA\, SA)
 DESCRIPTION:Renovación por un año más de las suscripciones de Red Hat de
@@ -118,7 +118,7 @@ URL:https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb
 END:VEVENT
 BEGIN:VEVENT
 UID:21009809@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261210T235900
 DTEND;TZID=Europe/Madrid:20261210T235900
 SUMMARY:Cierre licitación 310/26 · Junta de Gobierno del Ayuntamiento de 
@@ -133,8 +133,24 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D
 END:VEVENT
 BEGIN:VEVENT
+UID:20997632@retolicitaciones
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Madrid:20261211T140000
+DTEND;TZID=Europe/Madrid:20261211T140000
+SUMMARY:Cierre licitación PcPG/2026/829652 · Axencia para a Modernizació
+ n Tecnolóxica de Galicia (AMTEGA)
+DESCRIPTION:Renovación para 2027\, 2028 y 2029 de la suscripción anual a 
+ Invox Medical (dictado por voz\, transcripción automática de audio a tex
+ to y generación de informes estructurados con inteligencia artificial: In
+ vox Dictation e Invox Aura) para el Instituto de Medicina Legal de Galicia
+ \, hasta 10 usuarios co Dónde: Electrónicamente en el Sistema de Licitac
+ ión Electrónica de la Xunta de Galicia (SILEX)\, www.conselleriadefacend
+ a.es/silex
+URL:https://www.contratosdegalicia.gal/licitacion?N=829652
+END:VEVENT
+BEGIN:VEVENT
 UID:21008927@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261210T235900
 DTEND;TZID=Europe/Madrid:20261210T235900
 SUMMARY:Cierre licitación 2026000129/SERV/HAC · Concejalía Delegada de M
@@ -152,24 +168,8 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D
 END:VEVENT
 BEGIN:VEVENT
-UID:20997632@retolicitaciones
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Madrid:20261211T140000
-DTEND;TZID=Europe/Madrid:20261211T140000
-SUMMARY:Cierre licitación PcPG/2026/829652 · Axencia para a Modernizació
- n Tecnolóxica de Galicia (AMTEGA)
-DESCRIPTION:Renovación para 2027\, 2028 y 2029 de la suscripción anual a 
- Invox Medical (dictado por voz\, transcripción automática de audio a tex
- to y generación de informes estructurados con inteligencia artificial: In
- vox Dictation e Invox Aura) para el Instituto de Medicina Legal de Galicia
- \, hasta 10 usuarios co Dónde: Electrónicamente en el Sistema de Licitac
- ión Electrónica de la Xunta de Galicia (SILEX)\, www.conselleriadefacend
- a.es/silex
-URL:https://www.contratosdegalicia.gal/licitacion?N=829652
-END:VEVENT
-BEGIN:VEVENT
 UID:20997661@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261209T140000
 DTEND;TZID=Europe/Madrid:20261209T140000
 SUMMARY:Cierre licitación 914787/26 · Àrea Metropolitana de Barcelona
@@ -185,7 +185,7 @@ URL:https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26
 END:VEVENT
 BEGIN:VEVENT
 UID:21009461@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261209T235900
 DTEND;TZID=Europe/Madrid:20261209T235900
 SUMMARY:Cierre licitación 2026CONTRA000112 · Teniente de Alcalde de Contr
@@ -202,7 +202,7 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
 END:VEVENT
 BEGIN:VEVENT
 UID:20997613@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261216T140000
 DTEND;TZID=Europe/Madrid:20261216T140000
 SUMMARY:Cierre licitación 2026/CO_SSUM/0046 · Ayuntamiento de Vitoria-Gas
@@ -220,7 +220,7 @@ URL:https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/an
 END:VEVENT
 BEGIN:VEVENT
 UID:20997641@retolicitaciones
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Madrid:20261202T140000
 DTEND;TZID=Europe/Madrid:20261202T140000
 SUMMARY:Cierre licitación 8004330008-2026-0011604 · Diputació de Tarrago

@@ -13,7 +13,10 @@
     "Con IVA (70.124,10 €) y valor estimado (278.178,24 €) superan 70.000 €; entra por el presupuesto sin IVA (decisión D4).",
     "Incluida con la marca «sin desarrollo directo» (revisión conjunta): es una oficina técnica de proyectos web y el pliego excluye desarrollar."
    ],
-   "citas": 26
+   "citas": 26,
+   "verificadas_a_ojo": [
+    "PCAP p. 21: «(Preu unitari màx. − preu unitari ofert) / (preu unitati màx − millor preu unita» (verificada a ojo el 2026-12-03)"
+   ]
   },
   {
    "archivo": "data/out/extract/1044_2026-CO-SSUM-0046.json",
@@ -26,7 +29,8 @@
     "El 1044 no trae importe con IVA: sale del PCAP (54.000,00 €).",
     "Nivel licencias: soporte de licencias de una herramienta comercial; las aplicaciones propias en CA Plex no se desarrollan en este contrato."
    ],
-   "citas": 18
+   "citas": 18,
+   "verificadas_a_ojo": []
   },
   {
    "archivo": "data/out/extract/1044_2611MS04.json",
@@ -37,7 +41,8 @@
     "El 1044 no trae importe con IVA: sale del quadre de característiques (26.620,00 €).",
     "La cláusula 16 remite las condiciones especiales de pago al apartado J del quadre, pero el apartado de pago es el K («No»); errata de referencia."
    ],
-   "citas": 13
+   "citas": 13,
+   "verificadas_a_ojo": []
   },
   {
    "archivo": "data/out/extract/1044_8004330008-2026-0011604.json",
@@ -50,7 +55,10 @@
     "El precio pesa solo 20 puntos y las mejoras automáticas 80.",
     "Nivel licencias: suscripción SaaS de GLPI con alojamiento y mantenimiento, sin implantación a medida; los módulos de IA son mejoras opcionales puntuables."
    ],
-   "citas": 27
+   "citas": 27,
+   "verificadas_a_ojo": [
+    "PCAP p. 41: «Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P» (verificada a ojo el 2026-12-03)"
+   ]
   },
   {
    "archivo": "data/out/extract/1044_914787-26.json",
@@ -63,7 +71,10 @@
     "El PPT dice que el mantenimiento vigente vale hasta octubre de 2024, fecha probablemente desactualizada.",
     "El 1044 no trae importe con IVA: sale del PCAP (39.679,53 €)."
    ],
-   "citas": 17
+   "citas": 17,
+   "verificadas_a_ojo": [
+    "PCAP p. 8: «Pot = (Pr − Of) / (Pr − Oe) * 100» (verificada a ojo el 2026-12-03)"
+   ]
   },
   {
    "archivo": "data/out/extract/1044_CONMIX-0310-2026.json",
@@ -75,7 +86,8 @@
     "El 1044 no trae importe con IVA: sale del PCAP (34.099,93 €).",
     "El valor estimado (33.818,11 €) suma al presupuesto el 20 % de posibles modificaciones."
    ],
-   "citas": 20
+   "citas": 20,
+   "verificadas_a_ojo": []
   },
   {
    "archivo": "data/out/extract/1044_PcPG-2026-829652.json",
@@ -89,7 +101,10 @@
     "El producto incluye IA (transcripción y generación de informes con IA), pero el contrato es la renovación de suscripciones de software comercial: nivel licencias.",
     "sin IVA del pliego 24000.0 ≠ feed 29040.0: manda el pliego"
    ],
-   "citas": 20
+   "citas": 20,
+   "verificadas_a_ojo": [
+    "PCAP p. 6: «Vi = 100 × (Bi/Be)^(1/(8−n)) ∀ Bi; Vi = 100 × (Bi/Be)^(1/2) ∀ Bi» (verificada a ojo el 2026-12-03)"
+   ]
   },
   {
    "archivo": "data/out/extract/643_2026-065.json",
@@ -102,7 +117,8 @@
     "Hora de cierre peninsular: el feed y el PCAP dan 23:59 sin indicar hora local de Baleares (misma zona que la península).",
     "Nivel núcleo: el PPT pide implantar el SaaS (análisis funcional, configuración y migración), no solo la suscripción."
    ],
-   "citas": 25
+   "citas": 25,
+   "verificadas_a_ojo": []
   },
   {
    "archivo": "data/out/extract/643_2026000129-SERV-HAC.json",
@@ -117,7 +133,8 @@
     "Nivel: mantenimiento, licencias y soporte de dos productos de software comercial (VIDsigner y Evalos 8), sin desarrollo; las tabletas son un elemento secundario del lote 1. Se reclasifica de núcleo a licencias.",
     "ProcedureCode 14 en el feed: el PCAP confirma «Abierto Simplificado Abreviado (art. 159.6 LCSP)»."
    ],
-   "citas": 19
+   "citas": 19,
+   "verificadas_a_ojo": []
   },
   {
    "archivo": "data/out/extract/643_2026CONTRA000112.json",
@@ -128,7 +145,8 @@
     "El PPT (p. 3) dice «tres suscripciones por tres meses» donde el PCAP (p. 4) dice «por tres años»: errata del PPT; manda el PCAP.",
     "El PCAP describe en el objeto licencias de AutoCAD y en otras partes la colección AEC completa; el PPT detalla la colección AEC."
    ],
-   "citas": 16
+   "citas": 16,
+   "verificadas_a_ojo": []
   },
   {
    "archivo": "data/out/extract/643_26-ANT-59252.json",
@@ -141,7 +159,8 @@
     "La anualidad 2027 se presupuesta con IVA no deducible del 9 % (25.129,83 €), distinto del IVA del 21 % del presupuesto base (25.528,58 €).",
     "ProcedureCode 14 en el feed: el anexo dice «abierto simplificado con valor estimado inferior a 60.000 €»."
    ],
-   "citas": 17
+   "citas": 17,
+   "verificadas_a_ojo": []
   },
   {
    "archivo": "data/out/extract/643_300-2026-00590.json",
@@ -154,7 +173,10 @@
     "El criterio 2.1 se llama «plazo de resolución» pero puntúa tiempos de respuesta.",
     "Nivel núcleo: plataforma web en SaaS personalizada y mantenida, aunque el contrato se tramita como arrendamiento de suministro con licencias de ebooks."
    ],
-   "citas": 26
+   "citas": 26,
+   "verificadas_a_ojo": [
+    "PCAP p. 41: «Y = M x X / K» (verificada a ojo el 2026-12-03)"
+   ]
   },
   {
    "archivo": "data/out/extract/643_310-26.json",
@@ -166,7 +188,8 @@
     "El criterio de experiencia valora la trayectoria de la empresa (años como partner, entornos y técnicos certificados) y se puntúa por tramos.",
     "Nivel licencias: renovación de licencias de software comercial con una bolsa accesoria de horas; el PPT descarta expresamente pasar a SaaS."
    ],
-   "citas": 21
+   "citas": 21,
+   "verificadas_a_ojo": []
   }
  ]
 }

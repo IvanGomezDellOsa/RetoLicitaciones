@@ -110,7 +110,8 @@
      "doc": "PCAP",
      "pagina": 6,
      "origen": "imagen",
-     "cita": "Vi = 100 × (Bi/Be)^(1/(8−n)) ∀ Bi; Vi = 100 × (Bi/Be)^(1/2) ∀ Bi"
+     "cita": "Vi = 100 × (Bi/Be)^(1/(8−n)) ∀ Bi; Vi = 100 × (Bi/Be)^(1/2) ∀ Bi",
+     "verificado_visual": "2026-12-03"
     },
     {
      "doc": "PCAP",

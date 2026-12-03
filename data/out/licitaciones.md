@@ -9,7 +9,7 @@
 
 ## Resultado
 
-- Publicadas el día en PLACSP (643 + 1044): 566; por debajo del umbral o sin importe: 291.
+- Publicadas el día en PLACSP (643 + 1044): 566; por debajo del umbral, por lote o sin importe: 291.
 - **Lista principal: 13** (4 desarrollo, plataformas e ia, 9 licencias y suscripciones de software).
 - Tecnología general (fuera de la lista): 26. Excluidas por tema: 252.
 
@@ -22,8 +22,8 @@
 | Licencias y suscripciones de software | [26/ANT/59252](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D) | Rectorado de la Universidad de Sevilla | Renovación por un año de la licencia ChemDraw (151 a 300 usuarios) para docencia, con soporte y actualizaciones | 21.098,00 € | 2026-12-10 18:00 |
 | Licencias y suscripciones de software | [2611MS04](https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898) | Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA) | Renovación por un año de las suscripciones de Red Hat Enterprise Linux (17) y JBoss EAP (1) | 22.000,00 € | 2026-12-09 13:00:59 |
 | Licencias y suscripciones de software | [310/26](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D) | Junta de Gobierno del Ayuntamiento de Santander | Renovación de licencias de la plataforma documental DocuWare (2027-2029) con una bolsa de 50 horas técnicas | 23.170,00 € | 2026-12-10 23:59 |
-| Licencias y suscripciones de software | [2026000129/SERV/HAC](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D) | Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos | Mantenimiento y soporte del software de firma biométrica VIDsigner y de control de presencia Evalos 8 (dos lotes) | 25.200,00 € | 2026-12-10 23:59 |
 | Licencias y suscripciones de software | [PcPG/2026/829652](https://www.contratosdegalicia.gal/licitacion?N=829652) | Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA) | Suscripción 2027-2029 a Invox Medical (dictado, transcripción e informes con IA) para el Instituto de Medicina Legal | 24.000,00 € | 2026-12-11 14:00 |
+| Licencias y suscripciones de software | [2026000129/SERV/HAC](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D) | Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos | Mantenimiento y soporte del software de firma biométrica VIDsigner y de control de presencia Evalos 8 (dos lotes) | 25.200,00 € | 2026-12-10 23:59 |
 | Licencias y suscripciones de software | [914787/26](https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704) | Àrea Metropolitana de Barcelona | Suscripción de 36 meses a BIMcollab Zoom Pro (2 licencias) y BIMcollab Nexus (50 usuarios) | 32.793,00 € | 2026-12-09 14:00 |
 | Licencias y suscripciones de software | [2026CONTRA000112](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D) | Teniente de Alcalde de Contratación del Ayuntamiento de Antequera | Suscripción de 3 años a tres licencias Autodesk AEC Collection para Urbanismo, con soporte técnico | 33.600,00 € | 2026-12-09 23:59 |
 | Licencias y suscripciones de software | [2026/CO_SSUM/0046](https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html) | Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración | Soporte y mantenimiento 2027-2029 de 10 licencias perpetuas de la herramienta de desarrollo CA Plex 7 | 44.628,09 € | 2026-12-16 14:00 |
@@ -94,6 +94,8 @@ Avisos:
 ## 006_26001719 · Institut de Cultura de Barcelona
 
 *Desarrollo, plataformas e IA* · Cataluña · [ficha](https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888)
+
+**Por qué entra.** Entra en la lista: es un servicio tecnológico de oficina técnica para los proyectos web, aplicaciones y servicios digitales del ICUB (planificación, coordinación, seguimiento y apoyo a definir y validar soluciones), y su presupuesto sin IVA (57.953,80 €) queda por debajo de 70.000 €. Se marca «sin desarrollo directo» porque el PPT excluye programar.
 
 **Qué piden.** Oficina técnica especializada que planifica, coordina y hace el seguimiento de los proyectos web del Institut de Cultura de Barcelona (ICUB) y da apoyo técnico para definir y validar soluciones tecnológicas digitales, con un ingeniero sénior/coordinador y un ingeniero júnior. El servicio no incluye en ningún caso la realización directa de desarrollos tecnológicos.
 
@@ -241,6 +243,34 @@ Avisos:
 - El criterio de experiencia valora la trayectoria de la empresa (años como partner, entornos y técnicos certificados) y se puntúa por tramos.
 - Nivel licencias: renovación de licencias de software comercial con una bolsa accesoria de horas; el PPT descarta expresamente pasar a SaaS.
 
+## PcPG/2026/829652 · Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)
+
+*Licencias y suscripciones de software* · Galicia · [ficha](https://www.contratosdegalicia.gal/licitacion?N=829652)
+
+**Qué piden.** Renovación para 2027, 2028 y 2029 de la suscripción anual a Invox Medical (dictado por voz, transcripción automática de audio a texto y generación de informes estructurados con inteligencia artificial: Invox Dictation e Invox Aura) para el Instituto de Medicina Legal de Galicia, hasta 10 usuarios concurrentes o 3.000 informes al año. La solución ya está implantada y el pliego justifica la referencia a esta marca por continuidad.
+
+**Cuánto pagan.** 24.000,00 € sin IVA; 29.040,00 € con IVA (21%); valor estimado 24.000,00 €. Duración: 3 años desde la activación de las suscripciones (fecha del acta de recepción). Prórrogas: No. Pago: 3 facturas, una por anualidad (9.680 € con IVA cada una), tras confirmarse la activación anual del software; precio por precios unitarios.
+
+**Baremo.**
+
+| Criterio | Puntos | Cómo se calcula |
+|---|---|---|
+| Precio | 100 | Con una sola oferta, 100 puntos; con 2 a 5 ofertas, Vi = 100 × (Bi/Be)^(1/(8−n)); con más de 5, Vi = 100 × (Bi/Be)^(1/2), siendo Bi la baja de la oferta, Be la baja más alta y n el número de ofertas admitidas |
+
+Fórmula del precio: `2 a 5 ofertas: Vi = 100 × (Bi / Be)^(1/(8−n)); más de 5: Vi = 100 × (Bi / Be)^(1/2). Vi = valoración en escala 0-100; Bi = baja de la propuesta; Be = baja de la propuesta más económica; n = número de propuestas admitidas`.
+
+Ofertas anormalmente bajas: Presunción de temeridad si la baja Bi excede en 10 o más unidades porcentuales la «baja de referencia» Br. Con 5 o menos ofertas, Br es la baja media; con más de 5, la media de las bajas dentro del intervalo baja media ± desviación típica.
+
+**Cierre.** 2026-12-11 a las 14:00 (hora peninsular). Dónde: Electrónicamente en el Sistema de Licitación Electrónica de la Xunta de Galicia (SILEX), www.conselleriadefacenda.es/silex.
+
+Avisos:
+
+- Importe mal etiquetado en el feed: el 1044 da 29.040 € como sin IVA, pero el PCAP fija 24.000 € sin IVA + 5.040 € de IVA = 29.040 € con IVA (guía §6.4). Manda el PCAP.
+- Pliegos bajados a mano de contratosdegalicia.gal (reCAPTCHA v3), versión en castellano con marca de agua «TRADUCIDO»; el original es en gallego.
+- La fórmula del precio es una imagen (PCAP p. 6) y se transcribe desde la página renderizada.
+- El PCAP fija la hora (14:00) y remite la fecha a la publicación oficial; la fecha 11/12/2026 sale del feed.
+- El producto incluye IA (transcripción y generación de informes con IA), pero el contrato es la renovación de suscripciones de software comercial: nivel licencias.
+
 ## 2026000129/SERV/HAC · Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos
 
 *Licencias y suscripciones de software* · Castilla y León · [ficha](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D)
@@ -270,34 +300,6 @@ Avisos:
 - Dos lotes no reflejados en la guía: lote 1 = 11.925 € y lote 2 = 13.275 € sin IVA (3 anualidades).
 - Nivel: mantenimiento, licencias y soporte de dos productos de software comercial (VIDsigner y Evalos 8), sin desarrollo; las tabletas son un elemento secundario del lote 1. Se reclasifica de núcleo a licencias.
 - ProcedureCode 14 en el feed: el PCAP confirma «Abierto Simplificado Abreviado (art. 159.6 LCSP)».
-
-## PcPG/2026/829652 · Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)
-
-*Licencias y suscripciones de software* · Galicia · [ficha](https://www.contratosdegalicia.gal/licitacion?N=829652)
-
-**Qué piden.** Renovación para 2027, 2028 y 2029 de la suscripción anual a Invox Medical (dictado por voz, transcripción automática de audio a texto y generación de informes estructurados con inteligencia artificial: Invox Dictation e Invox Aura) para el Instituto de Medicina Legal de Galicia, hasta 10 usuarios concurrentes o 3.000 informes al año. La solución ya está implantada y el pliego justifica la referencia a esta marca por continuidad.
-
-**Cuánto pagan.** 24.000,00 € sin IVA; 29.040,00 € con IVA (21%); valor estimado 24.000,00 €. Duración: 3 años desde la activación de las suscripciones (fecha del acta de recepción). Prórrogas: No. Pago: 3 facturas, una por anualidad (9.680 € con IVA cada una), tras confirmarse la activación anual del software; precio por precios unitarios.
-
-**Baremo.**
-
-| Criterio | Puntos | Cómo se calcula |
-|---|---|---|
-| Precio | 100 | Con una sola oferta, 100 puntos; con 2 a 5 ofertas, Vi = 100 × (Bi/Be)^(1/(8−n)); con más de 5, Vi = 100 × (Bi/Be)^(1/2), siendo Bi la baja de la oferta, Be la baja más alta y n el número de ofertas admitidas |
-
-Fórmula del precio: `2 a 5 ofertas: Vi = 100 × (Bi / Be)^(1/(8−n)); más de 5: Vi = 100 × (Bi / Be)^(1/2). Vi = valoración en escala 0-100; Bi = baja de la propuesta; Be = baja de la propuesta más económica; n = número de propuestas admitidas`.
-
-Ofertas anormalmente bajas: Presunción de temeridad si la baja Bi excede en 10 o más unidades porcentuales la «baja de referencia» Br. Con 5 o menos ofertas, Br es la baja media; con más de 5, la media de las bajas dentro del intervalo baja media ± desviación típica.
-
-**Cierre.** 2026-12-11 a las 14:00 (hora peninsular). Dónde: Electrónicamente en el Sistema de Licitación Electrónica de la Xunta de Galicia (SILEX), www.conselleriadefacenda.es/silex.
-
-Avisos:
-
-- Importe mal etiquetado en el feed: el 1044 da 29.040 € como sin IVA, pero el PCAP fija 24.000 € sin IVA + 5.040 € de IVA = 29.040 € con IVA (guía §6.4). Manda el PCAP.
-- Pliegos bajados a mano de contratosdegalicia.gal (reCAPTCHA v3), versión en castellano con marca de agua «TRADUCIDO»; el original es en gallego.
-- La fórmula del precio es una imagen (PCAP p. 6) y se transcribe desde la página renderizada.
-- El PCAP fija la hora (14:00) y remite la fecha a la publicación oficial; la fecha 11/12/2026 sale del feed.
-- El producto incluye IA (transcripción y generación de informes con IA), pero el contrato es la renovación de suscripciones de software comercial: nivel licencias.
 
 ## 914787/26 · Àrea Metropolitana de Barcelona
 

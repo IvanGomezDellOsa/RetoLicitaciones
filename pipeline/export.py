@@ -12,7 +12,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-from . import rules
+from . import amount, rules
 from .crosscheck import AUDITORIA
 from .paths import OUT, read_json, rel, write_json
 from .route import CLASIFICACION, DECISIONES, EXCLUIR, INCLUIR, TECNOLOGIA_GENERAL
@@ -48,6 +48,24 @@ def importe_sin_iva(p: dict):
     return ((p["bloques"] or {}).get("cuanto_pagan") or {}).get("sin_iva") or p["importes_feed"]["sin_iva"]
 
 
+def importe_del_pliego(ext: dict | None, feed: dict, estado_feed: str, banderas_feed: list[str], cfg: dict) -> tuple[str, list[str]]:
+    """Estado y banderas recalculados con las cifras del pliego (cuanto_pagan); el feed solo rellena huecos.
+
+    El feed a veces no trae el IVA o lo rotula mal, y la etapa `amount` solo ve el feed: aquí manda el pliego.
+    «Entra por lote» se conserva del feed, porque depende de los lotes del anuncio y no del total del pliego.
+    """
+    cp = (ext or {}).get("cuanto_pagan") or {}
+    if not cp:
+        return estado_feed, banderas_feed
+    importes = {"sin_iva": cp.get("sin_iva") or feed["sin_iva"],
+                "con_iva": cp.get("con_iva") if cp.get("con_iva") is not None else feed["con_iva"],
+                "estimado": cp.get("valor_estimado") if cp.get("valor_estimado") is not None else feed["estimado"]}
+    r = amount.evaluar(importes, [], cfg["umbral"], cfg["cerca_umbral_factor"], cfg["iva_general"])
+    banderas = r["banderas"] + [b for b in banderas_feed if b == "lote_bajo_umbral" and b not in r["banderas"]]
+    estado = estado_feed if "lote_bajo_umbral" in banderas else r["estado"]
+    return estado, banderas
+
+
 def resumen_baremo(b: dict) -> str:
     return "; ".join(f"{c['criterio']}: {c['puntos']}" for c in b["criterios"])
 
@@ -68,9 +86,12 @@ def construir(fecha: date) -> dict:
                 "cierre_feed": f["cierre"], "motivo": f["motivo"], "origen_decision": f["origen"]}
         if f["decision"] == INCLUIR:
             ext = extracts.get(f["id"])
+            estado, banderas = importe_del_pliego(ext, f["importes"], f["estado_importe"], f["banderas_importe"], cfg["importe"])
             principal.append(base | {
+                "estado_importe": estado, "banderas_importe": banderas, "banderas_importe_feed": f["banderas_importe"],
                 "nivel": f["nivel"], "nivel_texto": NIVEL[f["nivel"]], "marcas": f["marcas"],
                 "objeto_corto": ext.get("objeto_corto") if ext else None,
+                "nota_inclusion": ext.get("nota_inclusion") if ext else None,
                 "jev": f["jev"], "senales": {k: f["senales"][k] for k in ("fuerza", "cpv_nucleo", "lexico")},
                 "bloques": {k: ext[k] for k in ("que_piden", "cuanto_pagan", "baremo", "cierre")} if ext else None,
                 "documentos": ext["documentos"] if ext else None, "avisos": ext["avisos"] if ext else [],
@@ -79,7 +100,7 @@ def construir(fecha: date) -> dict:
                 "organo_ids": a["organo"]["ids"]})
         elif f["decision"] == TECNOLOGIA_GENERAL:
             tecnologia.append(base)
-    principal.sort(key=lambda x: (x["nivel"] != "nucleo", x["importes_feed"]["sin_iva"] or 0))
+    principal.sort(key=lambda x: (x["nivel"] != "nucleo", importe_sin_iva(x) or 0))
     return {
         "fecha": fecha.isoformat(),
         "generado": datetime.now(timezone.utc).date().isoformat(),
@@ -125,11 +146,11 @@ def escribir_xlsx(data: dict, auditoria: dict, decisiones: list[dict]) -> None:
                      b.get("que_piden", {}).get("resumen"), cp.get("duracion"), cp.get("prorrogas"), cp.get("forma_pago"),
                      resumen_baremo(br) if br else None, (br.get("formula_precio") or {}).get("texto"),
                      (br.get("anormalidad") or {}).get("texto"), ci.get("fecha"), ci.get("hora"), ci.get("donde"),
-                     ", ".join(p["marcas"]), " | ".join(p["avisos"])])
+                     ", ".join(p["marcas"]), (p.get("nota_inclusion") or {}).get("texto"), " | ".join(p["avisos"])])
     hoja(ws, ["Nivel", "Base", "Expediente", "Órgano", "Comunidad", "Objeto", "Título original", "Enlace", "Sin IVA (€)", "Con IVA (€)",
               "Valor estimado (€)", "Banderas de importe", "Qué piden", "Duración", "Prórrogas", "Forma de pago", "Baremo",
-              "Fórmula del precio", "Anormalidad", "Cierre (fecha)", "Cierre (hora)", "Dónde se presenta", "Marcas", "Avisos"],
-         rows, [26, 6, 22, 30, 16, 50, 50, 30, 12, 12, 14, 22, 60, 30, 25, 40, 50, 45, 45, 12, 8, 40, 20, 60])
+              "Fórmula del precio", "Anormalidad", "Cierre (fecha)", "Cierre (hora)", "Dónde se presenta", "Marcas", "Por qué entra", "Avisos"],
+         rows, [26, 6, 22, 30, 16, 50, 50, 30, 12, 12, 14, 22, 60, 30, 25, 40, 50, 45, 45, 12, 8, 40, 20, 50, 60])
     for row in ws.iter_rows(min_row=2, min_col=9, max_col=11):
         for c in row:
             c.number_format = '#,##0.00 "€"'
@@ -188,7 +209,7 @@ def escribir_md(data: dict, auditoria: dict) -> None:
     L = [f"# Licitaciones de desarrollo web, software e IA publicadas el {date.fromisoformat(data['fecha']).strftime('%d/%m/%Y')} (< 70.000 € sin IVA)", ""]
     L += ["## Criterios", ""] + [f"- **{k.capitalize().replace('_', ' ')}.** {v}" for k, v in data["criterios"].items()] + [""]
     L += ["## Resultado", "",
-          f"- Publicadas el día en PLACSP (643 + 1044): {r['publicadas_el_dia']}; por debajo del umbral o sin importe: {r['universo_importe']}.",
+          f"- Publicadas el día en PLACSP (643 + 1044): {r['publicadas_el_dia']}; por debajo del umbral, por lote o sin importe: {r['universo_importe']}.",
           f"- **Lista principal: {r['lista_principal']}** ({', '.join(f'{v} {k.lower()}' for k, v in r['por_nivel'].items())}).",
           f"- Tecnología general (fuera de la lista): {r['tecnologia_general']}. Excluidas por tema: {r['excluidas']}.", "",
           "| Nivel | Expediente | Órgano | Objeto | Sin IVA | Cierre |", "|---|---|---|---|---|---|"]
@@ -204,6 +225,7 @@ def escribir_md(data: dict, auditoria: dict) -> None:
         cp, br, ci = b["cuanto_pagan"], b["baremo"], b["cierre"]
         L += [f"## {p['expediente']} · {p['organo']}", "",
               f"*{p['nivel_texto']}* · {p['comunidad']} · [ficha]({p['link']})", "",
+              *([f"**Por qué entra.** {p['nota_inclusion']['texto']}", ""] if p.get("nota_inclusion") else []),
               f"**Qué piden.** {b['que_piden']['resumen']}", "",
               f"**Cuánto pagan.** {eur(cp['sin_iva'])} sin IVA; {eur(cp['con_iva'])} con IVA ({cp['tipo_iva']}); valor estimado {eur(cp['valor_estimado'])}. "
               f"Duración: {cp['duracion']}. Prórrogas: {cp['prorrogas']}. Pago: {cp['forma_pago']}.", "",
@@ -239,8 +261,9 @@ def escribir_ics(data: dict) -> int:
         ci = (p["bloques"] or {}).get("cierre") or {}
         if not ci.get("fecha"):
             continue
-        hhmm = (ci.get("hora") or "23:59")[:5].replace(":", "")
-        dt = ci["fecha"].replace("-", "") + "T" + hhmm + "00"
+        hms = (ci.get("hora") or "23:59")  # se conservan los segundos si el pliego los da (CCMA cierra a las 13:00:59)
+        hms = (hms + ":00")[:8] if len(hms) == 5 else hms[:8]
+        dt = ci["fecha"].replace("-", "") + "T" + hms.replace(":", "")
         L += ["BEGIN:VEVENT", f"UID:{p['id'].rsplit('/', 1)[-1]}@retolicitaciones", f"DTSTAMP:{data['generado'].replace('-', '')}T000000Z",
               f"DTSTART;TZID=Europe/Madrid:{dt}", f"DTEND;TZID=Europe/Madrid:{dt}",
               f"SUMMARY:{esc('Cierre licitación ' + p['expediente'] + ' · ' + p['organo'])}",

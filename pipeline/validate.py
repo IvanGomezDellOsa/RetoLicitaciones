@@ -51,11 +51,22 @@ def fuentes_de(ext: dict) -> list[tuple[str, dict]]:
     return out
 
 
+def citas_en_imagen(ext: dict) -> list[str]:
+    """Citas que vienen de una imagen del PDF (fórmulas): no se pueden buscar en el texto extraído."""
+    return [f"{f['doc']} p. {f['pagina']}: «{f['cita'][:80]}» (verificada a ojo el {f['verificado_visual']})"
+            for _, f in fuentes_de(ext) if f.get("origen") == "imagen" and f.get("verificado_visual")]
+
+
 def check_citas(ext: dict) -> list[str]:
     fallos = []
     docs = ext["documentos"]
     for bloque, f in fuentes_de(ext):
-        if f["doc"] == "feed" or f.get("origen") == "imagen":
+        if f["doc"] == "feed":
+            continue
+        if f.get("origen") == "imagen":
+            # El texto extraído no contiene la fórmula: se exige haberla comparado a mano con la página renderizada.
+            if not f.get("verificado_visual"):
+                fallos.append(f"{bloque}: cita en imagen sin verificación visual ({f['doc']} p. {f['pagina']})")
             continue
         if f["doc"] not in docs:
             fallos.append(f"{bloque}: documento «{f['doc']}» no declarado en `documentos`")
@@ -145,14 +156,18 @@ def run(fecha: date, **_: object) -> dict:
             if isinstance(sin_pliego, (int, float)) and sin_feed and abs(sin_pliego - sin_feed) > 0.5:
                 avisos.append(f"sin IVA del pliego {sin_pliego} ≠ feed {sin_feed}: manda el pliego")
         resultados.append({"archivo": rel(path), "expediente": ext.get("expediente"), "fallos": fallos, "avisos": avisos,
-                           "citas": len(fuentes_de(ext)) if "que_piden" in ext else 0})
+                           "citas": len(fuentes_de(ext)) if "que_piden" in ext else 0,
+                           "verificadas_a_ojo": citas_en_imagen(ext) if "que_piden" in ext else []})
     write_json(VALIDACION_JSON, {"fecha": fecha.isoformat(), "resultados": resultados})
     lines = ["# Validación de las extracciones de los 4 bloques", "",
-             "Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra el pliego.", ""]
+             "Generado por `pipeline validate`. Un fallo no se corrige solo: se revisa contra el pliego.",
+             "Las fórmulas que el PDF trae como imagen no se pueden buscar en el texto extraído: se compararon a mano con la página renderizada y se listan aparte con la fecha. Una cita en imagen sin esa marca cuenta como fallo.", ""]
     for r in resultados:
         estado = "OK" if not r["fallos"] else f"{len(r['fallos'])} fallo(s)"
         lines.append(f"## {r['expediente']} — {estado} ({r['citas']} citas)")
-        lines += [f"- Fallo: {x}" for x in r["fallos"]] + [f"- Aviso: {x}" for x in r["avisos"]] + [""]
+        lines += [f"- Fallo: {x}" for x in r["fallos"]] + [f"- Aviso: {x}" for x in r["avisos"]]
+        lines += [f"- Cita en imagen, no comprobable contra el texto: {x}" for x in r["verificadas_a_ojo"]] + [""]
     VALIDACION_MD.write_text("\n".join(lines), encoding="utf-8")
     return {"extracciones": len(resultados), "con_fallos": sum(bool(r["fallos"]) for r in resultados),
+            "citas_verificadas_a_ojo": sum(len(r["verificadas_a_ojo"]) for r in resultados),
             "detalle": {r["expediente"]: r["fallos"] for r in resultados if r["fallos"]}, "salida": rel(VALIDACION_MD)}

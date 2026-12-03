@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Bi, SegunIdioma } from "@/components/Bi";
+import { horaVisible } from "@/lib/hora";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -66,7 +67,7 @@ function Hora({ fecha, hora }: { fecha: string | null; hora: string | null }) {
   return (
     <span className="num">
       {fechaLarga(fecha)}
-      {hora ? `, ${hora.slice(0, 5)} h` : ""}
+      {hora ? `, ${horaVisible(hora)} h` : ""}
     </span>
   );
 }
@@ -136,6 +137,12 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
                   </Help>
                 </span>
               ))}
+            </div>
+          )}
+          {l.nota_inclusion && (
+            <div className="nota-inclusion">
+              <p><strong>Por qué entra.</strong> {l.nota_inclusion.texto}</p>
+              <Fuentes l={l} fuentes={l.nota_inclusion.fuentes} />
             </div>
           )}
         </header>
