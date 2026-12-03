@@ -59,8 +59,6 @@ export default function Metodo() {
               </li>
             ))}
           </ol>
-          <p className="t-meta">Cada etapa lee la salida de la anterior y escribe la suya a disco: si una falla, se repite solo esa. Todo junto:</p>
-          <Copiable texto="python -m pipeline all --fecha 2026-11-24" etiqueta="Ejecutar el pipeline" />
         </section>
 
         <section className="section" aria-labelledby="criterios">

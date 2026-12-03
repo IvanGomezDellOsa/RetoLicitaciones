@@ -50,16 +50,6 @@ export default function Auditoria() {
             <h1 id="titulo" className="t-title">
               Las {RESUMEN.publicadas_el_dia} licitaciones del día, contrastadas con 6 fuentes
             </h1>
-            <p className="recorrido" aria-label="Recorrido desde las publicadas hasta la lista">
-              <span><strong>{RESUMEN.publicadas_el_dia}</strong> publicadas</span>
-              <span className="flecha" aria-hidden="true">→</span>
-              <span><strong>{RESUMEN.universo_importe}</strong> por debajo del umbral, por lote o sin importe</span>
-              <span className="flecha" aria-hidden="true">→</span>
-              <span>
-                <Link href="/"><strong>{RESUMEN.lista_principal}</strong> en la lista principal</Link> · <strong>{RESUMEN.tecnologia_general}</strong> hardware y TIC general ·{" "}
-                <strong>{a.descartes.length}</strong> descartadas
-              </span>
-            </p>
             <p className="t-lede">
               En las fuentes autonómicas y europeas que consultamos no encontramos ninguna licitación de software del 24/11/2026 que falte en la
               Plataforma de Contratación del Sector Público. Es un control por cruce hecho en poco tiempo, no una auditoría exhaustiva: podría haber
@@ -67,6 +57,31 @@ export default function Auditoria() {
             </p>
           </div>
         </section>
+
+        <ol className="recorrido" aria-label="Recorrido desde las publicadas hasta la lista">
+          <li className="rec-paso">
+            <span className="rec-n">{RESUMEN.publicadas_el_dia}</span>
+            <span className="rec-t">publicadas el 24/11/2026</span>
+          </li>
+          <li className="rec-paso">
+            <span className="rec-n">{RESUMEN.universo_importe}</span>
+            <span className="rec-t">por debajo del umbral, por lote o sin importe</span>
+          </li>
+          <li className="rec-paso rec-final">
+            <Link href="/" className="rec-sub rec-main">
+              <span className="rec-n">{RESUMEN.lista_principal}</span>
+              <span className="rec-t">en la lista principal</span>
+            </Link>
+            <span className="rec-sub">
+              <span className="rec-n">{RESUMEN.tecnologia_general}</span>
+              <span className="rec-t">hardware y TIC general</span>
+            </span>
+            <span className="rec-sub">
+              <span className="rec-n">{a.descartes.length}</span>
+              <span className="rec-t">descartadas</span>
+            </span>
+          </li>
+        </ol>
 
         <section className="section" aria-labelledby="cruces" style={{ paddingTop: 0 }}>
           <div className="section-head">
