@@ -31,3 +31,6 @@ Thumbs.db
 # Intermedios pesados del pipeline (se regeneran)
 data/interim/
 *.egg-info/
+
+# Documentación interna: no se versiona
+/docs/
