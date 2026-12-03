@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Help } from "@/components/Help";
 import { McpUrl } from "@/components/McpUrl";
+import { CopyBlock } from "@/components/CopyBlock";
 import { RESUMEN } from "@/lib/data";
 
 export const metadata: Metadata = { title: "Cómo se hizo · Licitaciones 24/11/2026" };
@@ -53,27 +54,16 @@ export default function Metodo() {
               </Help>
             </h2>
           </div>
-          <div className="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Paso</th>
-                  <th scope="col">Comando</th>
-                  <th scope="col">Qué hace</th>
-                </tr>
-              </thead>
-              <tbody>
-                {ETAPAS.map(([p, cmd, t]) => (
-                  <tr key={p}>
-                    <th scope="row" style={{ fontWeight: 500 }}>{p}</th>
-                    <td className="mono t-meta">{cmd}</td>
-                    <td>{t}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <pre className="cmd">python -m pipeline all --fecha 2026-11-24</pre>
+          <ol className="flow">
+            {ETAPAS.map(([p, cmd, t]) => (
+              <li key={p} className="flow-step">
+                <span className="flow-name">{p}</span>
+                <code className="flow-cmd">{cmd}</code>
+                <span className="flow-text">{t}</span>
+              </li>
+            ))}
+          </ol>
+          <CopyBlock>python -m pipeline all --fecha 2026-11-24</CopyBlock>
         </section>
 
         <section className="section" aria-labelledby="criterios">
@@ -84,7 +74,7 @@ export default function Metodo() {
           <div className="cols-2">
             <div className="prose">
               <h3 className="t-h16">Qué es «publicada el 24/11»</h3>
-              <p>La fecha del primer anuncio de licitación, uniendo todas las versiones del expediente. Las rectificaciones y republicaciones de ese día no cuentan como nuevas. Comparativa de reglas en <a href="/auditoria#fecha">Cómo sabemos que están todas</a>.</p>
+              <p>La fecha del primer anuncio de licitación, uniendo todas las versiones del expediente. Las rectificaciones y republicaciones de ese día no cuentan como nuevas. Comparativa de reglas en <a href="/auditoria#fecha">Cobertura</a>.</p>
             </div>
             <div className="prose">
               <h3 className="t-h16">Qué es «inferior a 70.000 €»</h3>
@@ -92,7 +82,7 @@ export default function Metodo() {
             </div>
             <div className="prose">
               <h3 className="t-h16">Qué es «desarrollo web, software e IA»</h3>
-              <p>Dos tipos en la lista: desarrollo, plataformas e IA ({c.por_nivel["Desarrollo, plataformas e IA"]}) y licencias y suscripciones de software ({c.por_nivel["Licencias y suscripciones de software"]}). Hardware, sistemas, redes y su mantenimiento van a la pestaña «Tecnología general» ({c.tecnologia_general}). Un contrato mixto entra solo si el pliego muestra que predomina el software.</p>
+              <p>Dos tipos en la lista: desarrollo, plataformas e IA ({c.por_nivel["Desarrollo, plataformas e IA"]}) y licencias y suscripciones de software ({c.por_nivel["Licencias y suscripciones de software"]}). Hardware, sistemas, redes y su mantenimiento van a la pestaña «Hardware y TIC general» ({c.tecnologia_general}). Un contrato mixto entra solo si el pliego muestra que predomina el software.</p>
             </div>
             <div className="prose">
               <h3 className="t-h16">Revisión humana, solo donde hace falta</h3>
@@ -143,13 +133,13 @@ export default function Metodo() {
           <div className="cols-2">
             <div className="prose">
               <h3 className="t-h16">Dirección</h3>
-              <pre className="cmd"><McpUrl /></pre>
+              <CopyBlock><McpUrl /></CopyBlock>
               <h3 className="t-h16">Claude (web o escritorio)</h3>
               <p>Ajustes, Conectores, Añadir conector personalizado. Pega la dirección de arriba.</p>
               <h3 className="t-h16">Claude Code</h3>
-              <pre className="cmd"><McpUrl prefijo="claude mcp add --transport http licitaciones " /></pre>
+              <CopyBlock><McpUrl prefijo="claude mcp add --transport http licitaciones " /></CopyBlock>
               <h3 className="t-h16">Cursor y otros clientes</h3>
-              <pre className="cmd">{`{\n  "mcpServers": {\n    "licitaciones": { "url": "`}<McpUrl />{`" }\n  }\n}`}</pre>
+              <CopyBlock>{`{\n  "mcpServers": {\n    "licitaciones": { "url": "`}<McpUrl />{`" }\n  }\n}`}</CopyBlock>
             </div>
             <div className="prose">
               <h3 className="t-h16">Herramientas</h3>

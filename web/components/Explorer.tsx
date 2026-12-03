@@ -23,6 +23,7 @@ export type Fila = {
   banderas: string[];
   ia: boolean;
   motivo: string;
+  motivoDetalle?: string;
   link: string;
   tituloOficial?: Txt;
   bloques?: BloquesVista;
@@ -46,7 +47,7 @@ export type BloquesVista = {
   cierreHora: string | null;
   donde: string;
 };
-export type FilaDescarte = { expediente: string; titulo: string; tituloOriginal: string; motivo: string };
+export type FilaDescarte = { expediente: string; titulo: string; tituloOriginal: string; motivo: string; motivoDetalle: string };
 
 type Pestana = "principal" | "tecnologia" | "descartes";
 
@@ -84,55 +85,69 @@ function Cierre({ f, ahora }: { f: Fila; ahora: number | null }) {
 
 const TIPO_CRITERIO: Record<string, string> = { formula: "Fórmula", juicio_valor: "Juicio de valor" };
 
-function Tarjeta({ f, ahora }: { f: Fila; ahora: number | null }) {
+function Tarjeta({ f, ahora, abierta }: { f: Fila; ahora: number | null; abierta: boolean }) {
   const b = f.bloques!;
+  const cierre = { ...f, cierreFecha: b.cierreFecha, cierreHora: b.cierreHora };
   return (
     <article className="card" aria-labelledby={`t-${f.slug}`}>
-      <header className="card-head">
-        <p className="t-meta card-kicker">
-          {f.nivelTexto}
-          {f.ia && " · Incluye IA"}
-        </p>
-        <h3 id={`t-${f.slug}`} className="t-h20 card-title">{f.objeto}</h3>
-        <p className="t-compact card-official">
-          <span className="t-meta">Título oficial: </span>
-          <Bi es={f.tituloOficial!.es} original={f.tituloOficial!.original} />
-        </p>
-        <dl className="card-facts t-compact">
-          <div><dt>Expediente</dt><dd className="mono">{f.expediente}</dd></div>
-          <div><dt>Órgano de contratación</dt><dd>{f.organo}</dd></div>
-          <div><dt>Comunidad</dt><dd>{f.comunidad}</dd></div>
-          <div><dt>Enlace directo</dt><dd><a href={f.link} target="_blank" rel="noopener">Ficha oficial ↗</a></dd></div>
-        </dl>
-        {f.banderas.length > 0 && (
-          <div className="flags flags-row">
+      <header className="card-top">
+        <div className="card-main">
+          <div className="chips">
+            <span className="chip">{f.nivelTexto}</span>
+            {f.ia && <span className="chip chip-ia">IA</span>}
             {f.banderas.map((x) => (
-              <span key={x} className="flag">{x}</span>
+              <span key={x} className="chip chip-warn">{x}</span>
             ))}
           </div>
-        )}
+          <h3 id={`t-${f.slug}`} className="t-h20 card-title">{f.objeto}</h3>
+          <p className="card-meta">
+            <span className="mono">{f.expediente}</span> · {f.organo} · {f.comunidad}
+          </p>
+        </div>
+        <div className="card-actions">
+          <Link href={`/licitacion/${f.slug}`} className="btn btn-primary">Ver ficha completa →</Link>
+          <a className="btn" href={f.link} target="_blank" rel="noopener">Ficha oficial ↗</a>
+        </div>
       </header>
 
-      <div className="card-blocks">
+      <dl className="card-stats">
+        <div><dt>Sin IVA</dt><dd className="num stat">{eur(b.sinIva)}</dd></div>
+        <div><dt>Con IVA{b.tipoIva ? ` (${b.tipoIva})` : ""}</dt><dd className="num stat">{eur(b.conIva)}</dd></div>
+        <div><dt>Valor estimado</dt><dd className="num stat">{eur(b.estimado)}</dd></div>
+        <div><dt>Cierre (hora peninsular)</dt><dd className="stat"><Cierre f={cierre} ahora={ahora} /></dd></div>
+      </dl>
+
+      <div className="card-body">
         <section className="cb cb-que">
-          <h4 className="t-label cb-title">Qué piden</h4>
+          <h4 className="cb-title">Qué piden</h4>
           <p className="t-compact">{b.que}</p>
         </section>
+        <div className="cb-side">
+          <section className="cb">
+            <h4 className="cb-title">Cuánto pagan</h4>
+            <dl className="kv kv-compact t-compact">
+              <dt>Duración</dt><dd>{b.duracion}</dd>
+              <dt>Prórrogas</dt><dd>{b.prorrogas}</dd>
+              <dt>Forma de pago</dt><dd>{b.pago}</dd>
+            </dl>
+          </section>
+          <section className="cb">
+            <h4 className="cb-title">Cierre</h4>
+            <dl className="kv kv-compact t-compact">
+              <dt>Dónde se presenta</dt><dd>{b.donde}</dd>
+            </dl>
+          </section>
+        </div>
+      </div>
 
-        <section className="cb cb-pagan">
-          <h4 className="t-label cb-title">Cuánto pagan</h4>
-          <dl className="kv kv-compact t-compact">
-            <dt>Sin IVA</dt><dd className="num">{eur(b.sinIva)}</dd>
-            <dt>Con IVA</dt><dd className="num">{eur(b.conIva)}{b.tipoIva ? ` (${b.tipoIva})` : ""}</dd>
-            <dt>Valor estimado</dt><dd className="num">{eur(b.estimado)}</dd>
-            <dt>Duración</dt><dd>{b.duracion}</dd>
-            <dt>Prórrogas</dt><dd>{b.prorrogas}</dd>
-            <dt>Forma de pago</dt><dd>{b.pago}</dd>
-          </dl>
-        </section>
-
-        <section className="cb cb-baremo">
-          <h4 className="t-label cb-title">Baremo{b.total !== null ? ` · ${b.total} puntos` : ""}</h4>
+      <details className="acc" open={abierta || undefined}>
+        <summary>
+          <span className="acc-title">Baremo completo y baja temeraria</span>
+          <span className="acc-sub">
+            {b.total !== null ? `${b.total} puntos` : "Puntos no constan"} · {b.criterios.length} {b.criterios.length === 1 ? "criterio" : "criterios"} · fórmula del precio {b.formulaTipo}
+          </span>
+        </summary>
+        <div className="acc-body">
           <div className="table-wrap">
             <table className="t-compact baremo-table">
               <thead>
@@ -159,22 +174,17 @@ function Tarjeta({ f, ahora }: { f: Fila; ahora: number | null }) {
           <p className="t-compact"><strong className="cb-sub">Fórmula del precio ({b.formulaTipo}):</strong></p>
           <p className="formula"><Bi es={b.formula.es} original={b.formula.original} /></p>
           <p className="t-compact"><strong className="cb-sub">Anormalidad o baja temeraria:</strong> <Bi es={b.anormalidad.es} original={b.anormalidad.original} /></p>
-        </section>
+        </div>
+      </details>
 
-        <section className="cb cb-cierre">
-          <h4 className="t-label cb-title">Cierre</h4>
-          <dl className="kv kv-compact t-compact">
-            <dt>Fecha y hora</dt>
-            <dd><Cierre f={{ ...f, cierreFecha: b.cierreFecha, cierreHora: b.cierreHora }} ahora={ahora} /> <span className="t-meta">hora peninsular</span></dd>
-            <dt>Dónde se presenta</dt><dd>{b.donde}</dd>
-          </dl>
-        </section>
-      </div>
-
-      <footer className="card-foot">
-        <Link href={`/licitacion/${f.slug}`} className="btn">Ver ficha y citas completas →</Link>
-        <span className="t-meta">Citas literales en el idioma original con su página, enlaces a cada PDF, scores del clasificador y avisos del validador.</span>
-      </footer>
+      <details className="acc" open={abierta || undefined}>
+        <summary>
+          <span className="acc-title">Título oficial completo</span>
+        </summary>
+        <div className="acc-body t-compact">
+          <Bi es={f.tituloOficial!.es} original={f.tituloOficial!.original} />
+        </div>
+      </details>
     </article>
   );
 }
@@ -192,6 +202,17 @@ const IconoCalendario = () => (
   </svg>
 );
 
+const IconoFiltros = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+    <path d="M4 6h16M7 12h10M10 18h4" />
+  </svg>
+);
+const IconoExportar = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14" />
+  </svg>
+);
+
 export function Explorer({ principales, tecnologia, descartes }: { principales: Fila[]; tecnologia: Fila[]; descartes: FilaDescarte[] }) {
   const [tab, setTab] = useState<Pestana>("principal");
   const [q, setQ] = useState("");
@@ -202,6 +223,10 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
   const [soloIa, setSoloIa] = useState(false);
   const [orden, setOrden] = useState<"nivel" | "importe" | "cierre">("nivel");
   const [vista, setVista] = useState<"completa" | "compacta">("completa");
+  const [verFiltros, setVerFiltros] = useState(false);
+  // «Expandir todas»: cambia el estado inicial de los acordeones y los vuelve a montar.
+  const [todasAbiertas, setTodasAbiertas] = useState(false);
+  const [generacion, setGeneracion] = useState(0);
   // La hora actual solo se conoce en el navegador: evita diferencias entre servidor y cliente.
   const [ahora, setAhora] = useState<number | null>(null);
   useEffect(() => setAhora(Date.now()), []);
@@ -216,7 +241,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
       if (tab === "principal" && nivel !== "todos" && f.nivel !== nivel) return false;
       if (comunidad !== "todas" && f.comunidad !== comunidad) return false;
       if (frontera && f.banderas.length === 0) return false;
-      if (soloIa && !f.ia) return false;
+      if (tab === "principal" && soloIa && !f.ia) return false;
       if (plazo !== "todos" && ahora !== null) {
         const ms = cierreMs(f);
         if (ms === null) return false;
@@ -236,6 +261,15 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
     return t ? descartes.filter((d) => `${d.expediente} ${d.titulo} ${d.tituloOriginal} ${d.motivo}`.toLocaleLowerCase("es").includes(t)) : descartes;
   }, [descartes, q]);
 
+  const activos =
+    (tab === "principal" && nivel !== "todos" ? 1 : 0) +
+    (comunidad !== "todas" ? 1 : 0) +
+    (plazo !== "todos" ? 1 : 0) +
+    (frontera ? 1 : 0) +
+    (tab === "principal" && soloIa ? 1 : 0) +
+    (orden !== "nivel" ? 1 : 0);
+  const hayFiltro = activos > 0 || q.trim() !== "";
+
   const limpiar = () => {
     setQ("");
     setNivel("todos");
@@ -243,182 +277,170 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
     setPlazo("todos");
     setFrontera(false);
     setSoloIa(false);
+    setOrden("nivel");
   };
 
-  const pestanas: { id: Pestana; texto: string; n: number; ayuda: React.ReactNode }[] = [
-    {
-      id: "principal",
-      texto: "Lista principal",
-      n: principales.length,
-      ayuda: (
-        <p>
-          Licitaciones cuyo objeto es software: <strong>desarrollo, plataformas e IA</strong> (se construye, implanta o personaliza algo) y{" "}
-          <strong>licencias y suscripciones de software</strong> (se compra o renueva un producto existente).
-        </p>
-      ),
-    },
-    {
-      id: "tecnologia",
-      texto: "Tecnología general (no software)",
-      n: tecnologia.length,
-      ayuda: (
-        <p>
-          No forman parte de lo pedido. Son contratos de tecnología que no son software (hardware, redes, telecomunicaciones, audiovisual y su
-          mantenimiento), separados de las demás descartadas para que se vea por qué quedaron fuera, con el motivo de cada uno.
-        </p>
-      ),
-    },
-    {
-      id: "descartes",
-      texto: "Descartadas",
-      n: descartes.length,
-      ayuda: (
-        <p>
-          Publicadas el día por debajo del umbral que no tienen relación con la tecnología (obras, suministros, servicios generales). Cada una
-          con el motivo de la clasificación.
-        </p>
-      ),
-    },
+  const expandir = (v: boolean) => {
+    setTodasAbiertas(v);
+    setGeneracion((g) => g + 1);
+  };
+
+  const pestanas: { id: Pestana; texto: string; n: number }[] = [
+    { id: "principal", texto: "Licitaciones", n: principales.length },
+    { id: "tecnologia", texto: "Hardware y TIC general", n: tecnologia.length },
+    { id: "descartes", texto: "Descartadas", n: descartes.length },
   ];
+  const notaPestana: Record<Pestana, string | null> = {
+    principal: null,
+    tecnologia:
+      "Contratos de tecnología que no son desarrollo, software ni IA (hardware, redes, telecomunicaciones, audiovisual y su mantenimiento). Quedan fuera de la consigna; se listan con el motivo.",
+    descartes: "Publicadas ese día por debajo del umbral y sin relación con la tecnología (obras, suministros, servicios generales). Quedan fuera de la consigna.",
+  };
 
   return (
     <section aria-labelledby="explorar" className="explorer">
       <h2 id="explorar" className="skip">Explorar licitaciones</h2>
       <div className="tabs" role="tablist" aria-label="Conjuntos">
-        {pestanas.map((p, i) => (
-          <span key={p.id} className={`help-wrap${p.id !== "principal" ? " tab-out" : ""}`}>
-            {i === 1 && <span className="tabs-sep t-meta" aria-hidden="true">Fuera de la consigna:</span>}
-            <button
-              type="button"
-              role="tab"
-              id={`tab-${p.id}`}
-              aria-selected={tab === p.id}
-              aria-controls="panel"
-              className="tab"
-              onClick={() => setTab(p.id)}
-            >
-              {p.texto} <span className="count">{p.n}</span>
-            </button>
-            <Help id={`tab-${p.id}`} label={p.texto}>
-              {p.ayuda}
-            </Help>
-          </span>
+        {pestanas.map((p) => (
+          <button
+            key={p.id}
+            type="button"
+            role="tab"
+            id={`tab-${p.id}`}
+            aria-selected={tab === p.id}
+            aria-controls="panel"
+            className="tab"
+            onClick={() => setTab(p.id)}
+          >
+            {p.texto} <span className="count">{p.n}</span>
+          </button>
         ))}
       </div>
 
       <div id="panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
-        <div className="filters">
-          <div className="field f-search">
-            <label htmlFor="q" className="t-label">Buscar</label>
-            <input id="q" type="search" placeholder="Expediente, órgano u objeto" value={q} onChange={(e) => setQ(e.target.value)} />
-          </div>
+        {notaPestana[tab] && <p className="tab-note">{notaPestana[tab]}</p>}
+
+        <div className="toolbar">
+          <label htmlFor="q" className="skip">Buscar</label>
+          <input id="q" className="toolbar-search" type="search" placeholder="Buscar por expediente, órgano u objeto" value={q} onChange={(e) => setQ(e.target.value)} />
           {tab !== "descartes" && (
-            <>
-              {tab === "principal" && (
-                <div className="field f-sel">
-                  <span className="t-label">
-                    <label htmlFor="nivel">Tipo</label>
-                    <Help id="f-nivel" label="Tipo">
-                      <p><strong>Desarrollo, plataformas e IA:</strong> se desarrolla, implanta o personaliza software, una web o un sistema con IA.</p>
-                      <p><strong>Licencias y suscripciones:</strong> se compra, renueva o da soporte a un producto de software existente.</p>
-                    </Help>
-                  </span>
-                  <select id="nivel" value={nivel} onChange={(e) => setNivel(e.target.value as typeof nivel)}>
-                    <option value="todos">Todos</option>
-                    <option value="nucleo">Desarrollo, plataformas e IA</option>
-                    <option value="licencias">Licencias y suscripciones</option>
-                  </select>
-                </div>
-              )}
-              <div className="field f-sel">
-                <label htmlFor="comunidad" className="t-label">Comunidad</label>
-                <select id="comunidad" value={comunidad} onChange={(e) => setComunidad(e.target.value)}>
-                  <option value="todas">Todas</option>
-                  {comunidades.map((c) => (
-                    <option key={c}>{c}</option>
-                  ))}
-                </select>
-              </div>
+            <button type="button" className="btn" aria-expanded={verFiltros} aria-controls="filtros" onClick={() => setVerFiltros((v) => !v)}>
+              <IconoFiltros />
+              Filtros
+              {activos > 0 && <span className="badge-count" aria-label={`${activos} activos`}>{activos}</span>}
+            </button>
+          )}
+          {tab === "principal" && (
+            <span className="seg seg-strong" role="group" aria-label="Vista">
+              <button type="button" aria-pressed={vista === "completa"} onClick={() => setVista("completa")}>Vista completa</button>
+              <button type="button" aria-pressed={vista === "compacta"} onClick={() => setVista("compacta")}>Vista compacta</button>
+            </span>
+          )}
+          <button type="button" className="btn" popoverTarget="menu-exportar">
+            <IconoExportar />
+            Exportar
+          </button>
+          <div id="menu-exportar" popover="auto" className="help-pop menu-pop" role="menu">
+            <a role="menuitem" href="/descargas/licitaciones.xlsx" download>
+              <IconoExcel />
+              <span><strong>Excel</strong><span className="t-meta">Una fila por licitación con los 4 bloques, y hojas con el baremo y las citas</span></span>
+            </a>
+            <a role="menuitem" href="/descargas/cierres.ics" download>
+              <IconoCalendario />
+              <span><strong>Añadir los cierres a mi calendario</strong><span className="t-meta">Archivo .ics para Google Calendar, Outlook o Apple Calendar</span></span>
+            </a>
+            <a role="menuitem" href="/descargas/licitaciones.md" download>
+              <span className="menu-ico mono">MD</span>
+              <span><strong>Markdown</strong><span className="t-meta">El informe completo en texto</span></span>
+            </a>
+            <a role="menuitem" href="/descargas/licitaciones.json" download>
+              <span className="menu-ico mono">{"{}"}</span>
+              <span><strong>JSON</strong><span className="t-meta">Los mismos datos que usan esta web y el MCP</span></span>
+            </a>
+          </div>
+        </div>
+
+        {tab !== "descartes" && verFiltros && (
+          <div className="filters" id="filtros">
+            {tab === "principal" && (
               <div className="field f-sel">
                 <span className="t-label">
-                  <label htmlFor="plazo">Plazo</label>
-                  <Help id="f-plazo" label="Plazo">
-                    <p>Estado del plazo de presentación de ofertas respecto de la fecha y hora en que miras la página, en hora peninsular española.</p>
+                  <label htmlFor="nivel">Tipo</label>
+                  <Help id="f-nivel" label="Tipo">
+                    <p><strong>Desarrollo, plataformas e IA:</strong> se desarrolla, implanta o personaliza software, una web o un sistema con IA.</p>
+                    <p><strong>Licencias y suscripciones:</strong> se compra, renueva o da soporte a un producto de software existente.</p>
                   </Help>
                 </span>
-                <select id="plazo" value={plazo} onChange={(e) => setPlazo(e.target.value as typeof plazo)}>
+                <select id="nivel" value={nivel} onChange={(e) => setNivel(e.target.value as typeof nivel)}>
                   <option value="todos">Todos</option>
-                  <option value="abiertas">Abiertas</option>
-                  <option value="semana">Cierran en 7 días</option>
-                  <option value="cerradas">Cerradas</option>
+                  <option value="nucleo">Desarrollo, plataformas e IA</option>
+                  <option value="licencias">Licencias y suscripciones</option>
                 </select>
               </div>
-              <div className="field f-sel">
-                <label htmlFor="orden" className="t-label">Ordenar por</label>
-                <select id="orden" value={orden} onChange={(e) => setOrden(e.target.value as typeof orden)}>
-                  <option value="nivel">Tipo e importe</option>
-                  <option value="importe">Importe sin IVA</option>
-                  <option value="cierre">Fecha de cierre</option>
-                </select>
-              </div>
-              <div className="f-checks">
-                <span className="help-wrap">
-                  <label className="check">
-                    <input type="checkbox" checked={frontera} onChange={(e) => setFrontera(e.target.checked)} />
-                    Solo casos frontera de importe
-                  </label>
-                  <Help id="f-frontera" label="Casos frontera">
-                    <p>El criterio es el presupuesto base <strong>sin IVA</strong> inferior a 70.000 €. Se marcan las que superan el umbral con IVA, por valor estimado (que suma prórrogas y modificaciones), entran por un lote o no informan importe.</p>
-                  </Help>
-                </span>
-                {tab === "principal" && (
-                  <span className="help-wrap">
-                    <label className="check">
-                      <input type="checkbox" checked={soloIa} onChange={(e) => setSoloIa(e.target.checked)} />
-                      Con inteligencia artificial
-                    </label>
-                    <Help id="f-ia" label="Inteligencia artificial">
-                      <p>El objeto del contrato incluye IA (aprendizaje automático, IA generativa, chatbots, clasificación automática). Lo decide el clasificador con probabilidad de 0,7 o más.</p>
-                    </Help>
-                  </span>
-                )}
-              </div>
-            </>
-          )}
-        </div>
+            )}
+            <div className="field f-sel">
+              <label htmlFor="comunidad" className="t-label">Comunidad</label>
+              <select id="comunidad" value={comunidad} onChange={(e) => setComunidad(e.target.value)}>
+                <option value="todas">Todas</option>
+                {comunidades.map((c) => (
+                  <option key={c}>{c}</option>
+                ))}
+              </select>
+            </div>
+            <div className="field f-sel">
+              <label htmlFor="plazo" className="t-label">Plazo de presentación</label>
+              <select id="plazo" value={plazo} onChange={(e) => setPlazo(e.target.value as typeof plazo)}>
+                <option value="todos">Todos</option>
+                <option value="abiertas">Abiertas hoy</option>
+                <option value="semana">Cierran en 7 días</option>
+                <option value="cerradas">Ya cerradas</option>
+              </select>
+            </div>
+            <div className="field f-sel">
+              <label htmlFor="orden" className="t-label">Ordenar por</label>
+              <select id="orden" value={orden} onChange={(e) => setOrden(e.target.value as typeof orden)}>
+                <option value="nivel">Tipo e importe</option>
+                <option value="importe">Importe sin IVA</option>
+                <option value="cierre">Fecha de cierre</option>
+              </select>
+            </div>
+            <div className="f-checks">
+              <span className="help-wrap">
+                <label className="check">
+                  <input type="checkbox" checked={frontera} onChange={(e) => setFrontera(e.target.checked)} />
+                  Solo casos frontera de importe
+                </label>
+                <Help id="f-frontera" label="Casos frontera">
+                  <p>El criterio es el presupuesto base <strong>sin IVA</strong> inferior a 70.000 €. Se marcan las que superan el umbral con IVA, por valor estimado (que suma prórrogas y modificaciones), entran por un lote o no informan importe.</p>
+                </Help>
+              </span>
+              {tab === "principal" && (
+                <label className="check">
+                  <input type="checkbox" checked={soloIa} onChange={(e) => setSoloIa(e.target.checked)} />
+                  Con inteligencia artificial
+                </label>
+              )}
+            </div>
+          </div>
+        )}
 
         <div className="status-line">
           <p className="t-meta" aria-live="polite">
             {tab === "descartes"
               ? `${descartesFiltrados.length} de ${descartes.length} descartadas`
-              : `${filas.length} de ${base.length} ${tab === "principal" ? "licitaciones" : "contratos de tecnología general"}`}
-            {" · "}
-            <button type="button" onClick={limpiar} className="t-meta" style={{ background: "none", border: 0, padding: 0, textDecoration: "underline", cursor: "pointer", font: "inherit" }}>
-              Quitar filtros
-            </button>
+              : `${filas.length} de ${base.length} ${tab === "principal" ? "licitaciones" : "contratos de hardware y TIC general"}`}
+            {hayFiltro && (
+              <>
+                {" · "}
+                <button type="button" onClick={limpiar} className="link-btn">Quitar filtros</button>
+              </>
+            )}
           </p>
-          {tab === "principal" && (
-            <span className="seg" role="group" aria-label="Vista">
-              <button type="button" aria-pressed={vista === "completa"} onClick={() => setVista("completa")}>Vista completa</button>
-              <button type="button" aria-pressed={vista === "compacta"} onClick={() => setVista("compacta")}>Vista compacta</button>
-            </span>
+          {tab === "principal" && vista === "completa" && filas.length > 0 && (
+            <button type="button" className="link-btn" onClick={() => expandir(!todasAbiertas)}>
+              {todasAbiertas ? "Contraer todas" : "Expandir todas"}
+            </button>
           )}
-          <div className="downloads">
-            <span className="help-wrap">
-              <a className="btn" href="/descargas/licitaciones.xlsx" download><IconoExcel />Descargar Excel</a>
-              <Help id="dl" label="Descargas">
-                <p>El Excel tiene una fila por licitación con los 4 bloques, y hojas con el baremo, las citas de cada dato, tecnología general, descartes y la auditoría.</p>
-                <p>También hay versión <a href="/descargas/licitaciones.md">Markdown</a>, <a href="/descargas/licitaciones.json">JSON</a> y un <a href="/descargas/cierres.ics">calendario de cierres</a> para importar en Google Calendar u Outlook.</p>
-              </Help>
-            </span>
-            <span className="help-wrap">
-              <a className="btn" href="/descargas/cierres.ics" download><IconoCalendario />Añadir los cierres a mi calendario</a>
-              <Help id="ics" label="Calendario de cierres">
-                <p>Descarga un archivo de calendario (.ics) con la fecha y hora de cierre de las {principales.length} licitaciones, cada una con su objeto, dónde se presenta y el enlace oficial.</p>
-                <p>Ábrelo o impórtalo en Google Calendar, Outlook o Apple Calendar y tendrás los plazos como eventos.</p>
-              </Help>
-            </span>
-          </div>
         </div>
 
         {tab === "descartes" ? (
@@ -437,7 +459,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
                   <tr key={`${d.expediente}-${i}`}>
                     <td className="cell-id mono">{d.expediente}</td>
                     <td><Bi es={d.titulo} original={d.tituloOriginal} /></td>
-                    <td className="t-meta">{d.motivo}</td>
+                    <td className="t-meta" title={d.motivoDetalle}>{d.motivo}</td>
                   </tr>
                 ))}
               </tbody>
@@ -446,15 +468,15 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
         ) : filas.length === 0 ? (
           <p className="empty">Ninguna licitación cumple estos filtros.</p>
         ) : tab === "principal" && vista === "completa" ? (
-          <div className="cards">
+          <div className="cards" key={generacion}>
             {filas.map((f) => (
-              <Tarjeta key={f.slug} f={f} ahora={ahora} />
+              <Tarjeta key={f.slug} f={f} ahora={ahora} abierta={todasAbiertas} />
             ))}
           </div>
         ) : (
           <div className="table-wrap">
             <table className="cards-on-mobile">
-              <caption className="skip">{tab === "principal" ? "Lista principal" : "Tecnología general"}</caption>
+              <caption className="skip">{tab === "principal" ? "Licitaciones" : "Hardware y TIC general"}</caption>
               <thead>
                 <tr>
                   <th scope="col">Objeto y órgano</th>
@@ -471,7 +493,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
                       {f.slug ? (
                         <Link href={`/licitacion/${f.slug}`}><Bi es={f.objeto} original={f.objetoOriginal} /></Link>
                       ) : (
-                        <a href={f.link}><Bi es={f.objeto} original={f.objetoOriginal} /></a>
+                        <a href={f.link} target="_blank" rel="noopener"><Bi es={f.objeto} original={f.objetoOriginal} /></a>
                       )}
                       <div className="row-sub t-compact">
                         {f.organo} · <span className="mono">{f.expediente}</span> · {f.comunidad}
@@ -484,7 +506,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
                           {f.ia && <div className="t-meta">Incluye IA</div>}
                         </>
                       ) : (
-                        <span className="t-meta">{f.motivo}</span>
+                        <span className="t-meta" title={f.motivoDetalle}>{f.motivo}</span>
                       )}
                     </td>
                     <td className="n" data-label="Sin IVA:">{eur(f.sinIva)}</td>

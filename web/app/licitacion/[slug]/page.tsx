@@ -122,12 +122,7 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
           {marcas.length > 0 && (
             <div className="flags" style={{ flexDirection: "row", flexWrap: "wrap", gap: "var(--s4)" }}>
               {marcas.map((m) => (
-                <span key={m.clave} className="help-wrap">
-                  <span className="flag">{m.texto}</span>
-                  <Help id={`b-${m.clave}`} label={m.texto}>
-                    <p>{m.ayuda}</p>
-                  </Help>
-                </span>
+                <span key={m.clave} className="flag" title={m.ayuda}>{m.texto}</span>
               ))}
             </div>
           )}
@@ -137,9 +132,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
           <section className="block block-wide" aria-labelledby="que">
             <h2 id="que" className="t-h20">
               Qué piden
-              <Help id="h-que" label="Qué piden">
-                <p>Objeto y trabajos del contrato, resumidos en castellano a partir del pliego de prescripciones técnicas (PPT) y del pliego administrativo (PCAP). Las citas van en el idioma original.</p>
-              </Help>
             </h2>
             <p className="t-body">{b.que_piden.resumen}</p>
             <Fuentes l={l} fuentes={b.que_piden.fuentes} />
@@ -223,9 +215,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
           <section className="block block-wide" aria-labelledby="cierre">
             <h2 id="cierre" className="t-h20">
               Cierre
-              <Help id="h-cierre" label="Cierre">
-                <p>Fecha y hora límite para presentar ofertas, en hora peninsular española salvo que el pliego diga otra cosa, y dónde se presentan.</p>
-              </Help>
             </h2>
             <dl className="kv">
               <dt>Fecha y hora</dt>
@@ -246,10 +235,8 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
             <div className="section-head">
               <h2 id="avisos" className="t-h24">
                 Avisos
-                <Help id="h-avisos" label="Avisos">
-                  <p>Discrepancias entre el anuncio y el pliego, erratas, fórmulas leídas de una imagen o decisiones de clasificación. Nada se corrige en silencio: se muestra aquí.</p>
-                </Help>
               </h2>
+              <p className="t-body t-meta">Discrepancias entre el anuncio y el pliego, erratas o fórmulas leídas de una imagen. Nada se corrige en silencio.</p>
             </div>
             <ul className="notes">
               {l.avisos.map((a, i) => (
@@ -298,12 +285,7 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
                     <th scope="col">Documento</th>
                     <th scope="col">Tipo</th>
                     <th scope="col">
-                      <span className="help-wrap">
-                        Integridad
-                        <Help id="h-hash" label="Integridad">
-                          <p>El archivo descargado coincide con la huella (hash) que publica la plataforma, así que es el mismo documento oficial.</p>
-                        </Help>
-                      </span>
+                      <abbr title="El archivo descargado coincide con la huella (hash) que publica la plataforma: es el mismo documento oficial.">Integridad</abbr>
                     </th>
                   </tr>
                 </thead>

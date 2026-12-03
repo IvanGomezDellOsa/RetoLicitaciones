@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { Help } from "@/components/Help";
 import { RESUMEN, auditoria } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Cómo sabemos que están todas · Licitaciones 24/11/2026" };
+export const metadata: Metadata = { title: "Cobertura · Licitaciones 24/11/2026" };
 
 type Cruce = {
   estado: string;
@@ -28,6 +28,7 @@ export default function Auditoria() {
   const comunidades = Object.entries(a.conteos.por_comunidad).sort((x, y) => y[1] - x[1]);
   const maxCom = comunidades[0]?.[1] ?? 1;
   const reglas = a.conteos.control_reglas_de_fecha as Record<string, Record<string, number>>;
+  const faltanSoftware = cruces.reduce((n, [, v]) => n + v.no_en_placsp_con_senal_software.length, 0);
   const faltantes = cruces.flatMap(([k, v]) => v.no_en_placsp.map((n) => ({ fuente: k, ...n })));
 
   return (
@@ -36,6 +37,10 @@ export default function Auditoria() {
       <main id="main" className="wrap">
         <section className="opening" aria-labelledby="titulo">
           <div className="opening-claim">
+            <p className={`chip-big${faltanSoftware === 0 ? " is-ok" : " is-warn"}`}>
+              <span aria-hidden="true">{faltanSoftware === 0 ? "✓" : "!"}</span>
+              {faltanSoftware} licitaciones de software faltantes
+            </p>
             <h1 id="titulo" className="t-title">
               Las {RESUMEN.publicadas_el_dia} licitaciones del día, contrastadas con 6 fuentes independientes
             </h1>

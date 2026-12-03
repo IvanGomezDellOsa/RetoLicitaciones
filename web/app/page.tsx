@@ -24,6 +24,18 @@ const bi = (t: string) => {
   return { es: v.es, original: v.original };
 };
 
+// Motivo de clasificación en lenguaje llano; el texto exacto con las probabilidades queda en el tooltip.
+const pct = (v: string) => `${Math.round(Number(v) * 100)} % de confianza`;
+function motivoLegible(m: string): { motivo: string; motivoDetalle: string } {
+  const tic = m.match(/P\(TIC adyacente\)=([\d.]+)/);
+  if (tic) return { motivo: `Hardware, redes o telecomunicaciones (${pct(tic[1])})`, motivoDetalle: m };
+  const noTic = m.match(/P\(no TIC\)=([\d.]+)/);
+  if (noTic) return { motivo: `Sin relación con tecnología (${pct(noTic[1])})`, motivoDetalle: m };
+  const revision = m.match(/^(.*?)\s*\((revisión conjunta|lectura del pliego), [\d-]+\)$/);
+  if (revision) return { motivo: `${revision[1]} · revisado a mano`, motivoDetalle: m };
+  return { motivo: m, motivoDetalle: m };
+}
+
 const filasPrincipales: Fila[] = principales.map((l) => {
   const c = cierreDe(l);
   const b = l.bloques;
@@ -84,12 +96,12 @@ const filasTecnologia: Fila[] = tecnologiaGeneral.map((t) => {
     cierreHora: c.hora,
     banderas: banderas(t).map((b) => b.texto),
     ia: false,
-    motivo: t.motivo,
+    ...motivoLegible(t.motivo),
     link: t.link,
   };
 });
 
-const filasDescartes: FilaDescarte[] = descartes.map((d) => ({ expediente: d.expediente, titulo: texto(d.titulo).es, tituloOriginal: d.titulo, motivo: d.motivo }));
+const filasDescartes: FilaDescarte[] = descartes.map((d) => ({ expediente: d.expediente, titulo: texto(d.titulo).es, tituloOriginal: d.titulo, ...motivoLegible(d.motivo) }));
 
 const embudo = [
   { valor: RESUMEN.publicadas_el_dia, texto: "licitaciones publicadas en España el 24/11/2026" },
