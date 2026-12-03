@@ -5,12 +5,23 @@ const IconoGitHub = () => (
   </svg>
 );
 
+const IconoEmail = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="2" y="4" width="20" height="16" rx="2" />
+    <path d="m22 7-10 6L2 7" />
+  </svg>
+);
+
 export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="wrap t-meta">
-        <span>
-          Ivan Gomez Dell&apos;Osa · <a href="mailto:ivangomezdellosa@gmail.com">ivangomezdellosa@gmail.com</a>
+        <span className="footer-contact">
+          <span>Iván Gómez Dell&apos;Osa</span>
+          <a className="footer-link" href="mailto:ivangomezdellosa@gmail.com">
+            <IconoEmail />
+            ivangomezdellosa@gmail.com
+          </a>
         </span>
         <a className="footer-link" href="https://github.com/IvanGomezDellOsa/RetoLicitaciones" target="_blank" rel="noopener">
           <IconoGitHub />
