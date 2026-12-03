@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { Help } from "@/components/Help";
 import { RESUMEN, auditoria } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Cómo sabemos que están todas · Licitaciones 24/11/2026" };
+export const metadata: Metadata = { title: "Cobertura · Licitaciones 24/11/2026" };
 
 type Cruce = {
   estado: string;
@@ -28,6 +27,7 @@ export default function Auditoria() {
   const comunidades = Object.entries(a.conteos.por_comunidad).sort((x, y) => y[1] - x[1]);
   const maxCom = comunidades[0]?.[1] ?? 1;
   const reglas = a.conteos.control_reglas_de_fecha as Record<string, Record<string, number>>;
+  const faltanSoftware = cruces.reduce((n, [, v]) => n + v.no_en_placsp_con_senal_software.length, 0);
   const faltantes = cruces.flatMap(([k, v]) => v.no_en_placsp.map((n) => ({ fuente: k, ...n })));
 
   return (
@@ -36,6 +36,10 @@ export default function Auditoria() {
       <main id="main" className="wrap">
         <section className="opening" aria-labelledby="titulo">
           <div className="opening-claim">
+            <p className={`chip-result${faltanSoftware === 0 ? " is-ok" : ""}`}>
+              <span aria-hidden="true">{faltanSoftware === 0 ? "✓" : "!"}</span>
+              {faltanSoftware === 0 ? "0 licitaciones de software faltantes" : `${faltanSoftware} licitaciones de software faltantes`}
+            </p>
             <h1 id="titulo" className="t-title">
               Las {RESUMEN.publicadas_el_dia} licitaciones del día, contrastadas con 6 fuentes independientes
             </h1>
@@ -50,10 +54,8 @@ export default function Auditoria() {
           <div className="section-head">
             <h2 id="cruces" className="t-h24">
               Cruces con otras fuentes
-              <Help id="h-cruces" label="Cruces">
-                <p>Cada fuente se consulta con la misma regla de fecha: primer anuncio de licitación del día. «En otra fecha» significa que la fuente lo fecha el 24/11 pero el primer anuncio fue anterior (enmiendas o republicaciones).</p>
-              </Help>
             </h2>
+            <p className="t-body t-meta">Cada fuente se consulta con la misma regla de fecha: primer anuncio de licitación del día. «En otra fecha» significa que la fuente lo fecha el 24/11 pero el primer anuncio fue anterior.</p>
           </div>
           <div className="table-wrap">
             <table>
@@ -119,9 +121,6 @@ export default function Auditoria() {
           <div className="section-head">
             <h2 id="fecha" className="t-h24">
               Qué cuenta como «publicada el 24/11»
-              <Help id="h-fecha" label="Fecha de publicación">
-                <p>Cada licitación aparece una vez por cada cambio. La fecha válida es la del <strong>primer anuncio de licitación</strong>, uniendo todas sus versiones. Las otras reglas meten licitaciones viejas modificadas ese día o pierden algunas.</p>
-              </Help>
             </h2>
             <p className="t-body t-meta">Cuántas licitaciones del día da cada regla posible, en las dos fuentes de PLACSP.</p>
           </div>

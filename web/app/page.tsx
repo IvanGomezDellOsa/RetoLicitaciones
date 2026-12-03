@@ -111,7 +111,7 @@ export default function Home() {
         </h1>
         <Explorer principales={filasPrincipales} tecnologia={filasTecnologia} descartes={filasDescartes} />
 
-        <section className="opening" aria-labelledby="resumen">
+        <section className="opening resumen-bajo" aria-labelledby="resumen">
           <div className="opening-claim">
             <h2 id="resumen" className="t-h20">Resumen</h2>
             <p className="t-compact">

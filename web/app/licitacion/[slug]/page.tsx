@@ -137,9 +137,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
           <section className="block block-wide" aria-labelledby="que">
             <h2 id="que" className="t-h20">
               Qué piden
-              <Help id="h-que" label="Qué piden">
-                <p>Objeto y trabajos del contrato, resumidos en castellano a partir del pliego de prescripciones técnicas (PPT) y del pliego administrativo (PCAP). Las citas van en el idioma original.</p>
-              </Help>
             </h2>
             <p className="t-body">{b.que_piden.resumen}</p>
             <Fuentes l={l} fuentes={b.que_piden.fuentes} />
@@ -148,10 +145,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
           <section className="block block-wide" aria-labelledby="pagan">
             <h2 id="pagan" className="t-h20">
               Cuánto pagan
-              <Help id="h-pagan" label="Cuánto pagan">
-                <p><strong>Sin IVA:</strong> presupuesto base de licitación, lo máximo que cobra el adjudicatario antes de impuestos. Es el criterio del umbral de 70.000 €.</p>
-                <p><strong>Valor estimado:</strong> suma prórrogas y modificaciones previstas, por eso puede ser mayor.</p>
-              </Help>
             </h2>
             <dl className="kv">
               <dt>Sin IVA</dt>
@@ -173,10 +166,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
           <section className="block block-wide" aria-labelledby="baremo">
             <h2 id="baremo" className="t-h20">
               Baremo
-              <Help id="h-baremo" label="Baremo">
-                <p>Criterios con los que se puntúan las ofertas. <strong>Fórmula:</strong> se calcula de forma automática. <strong>Juicio de valor:</strong> lo puntúa un comité.</p>
-                <p>La <strong>anormalidad o baja temeraria</strong> es el umbral a partir del cual una oferta se considera demasiado barata y debe justificarse.</p>
-              </Help>
             </h2>
             <div className="table-wrap">
               <table>
@@ -223,9 +212,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
           <section className="block block-wide" aria-labelledby="cierre">
             <h2 id="cierre" className="t-h20">
               Cierre
-              <Help id="h-cierre" label="Cierre">
-                <p>Fecha y hora límite para presentar ofertas, en hora peninsular española salvo que el pliego diga otra cosa, y dónde se presentan.</p>
-              </Help>
             </h2>
             <dl className="kv">
               <dt>Fecha y hora</dt>
@@ -246,9 +232,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
             <div className="section-head">
               <h2 id="avisos" className="t-h24">
                 Avisos
-                <Help id="h-avisos" label="Avisos">
-                  <p>Discrepancias entre el anuncio y el pliego, erratas, fórmulas leídas de una imagen o decisiones de clasificación. Nada se corrige en silencio: se muestra aquí.</p>
-                </Help>
               </h2>
             </div>
             <ul className="notes">
@@ -263,9 +246,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
           <div className="section-head">
             <h2 id="clasif" className="t-h24">
               Por qué está en la lista
-              <Help id="h-clasif" label="Clasificación">
-                <p>Un clasificador (TypeSafe Jev) estima la probabilidad de cada categoría a partir del título, el objeto y los códigos CPV. Lo claro entra o sale solo; lo dudoso se revisa leyendo el pliego.</p>
-              </Help>
             </h2>
           </div>
           <dl className="kv">
@@ -300,9 +280,6 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
                     <th scope="col">
                       <span className="help-wrap">
                         Integridad
-                        <Help id="h-hash" label="Integridad">
-                          <p>El archivo descargado coincide con la huella (hash) que publica la plataforma, así que es el mismo documento oficial.</p>
-                        </Help>
                       </span>
                     </th>
                   </tr>

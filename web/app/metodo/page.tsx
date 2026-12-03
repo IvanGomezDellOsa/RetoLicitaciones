@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { Help } from "@/components/Help";
-import { McpUrl } from "@/components/McpUrl";
+import { Copiable } from "@/components/Copiable";
 import { RESUMEN } from "@/lib/data";
 
 export const metadata: Metadata = { title: "Cómo se hizo · Licitaciones 24/11/2026" };
@@ -48,32 +47,20 @@ export default function Metodo() {
           <div className="section-head">
             <h2 id="etapas" className="t-h24">
               Etapas
-              <Help id="h-etapas" label="Etapas">
-                <p>Cada etapa se lanza sola, lee la salida de la anterior y escribe la suya a disco. Si una falla, se repite solo esa.</p>
-              </Help>
             </h2>
           </div>
-          <div className="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Paso</th>
-                  <th scope="col">Comando</th>
-                  <th scope="col">Qué hace</th>
-                </tr>
-              </thead>
-              <tbody>
-                {ETAPAS.map(([p, cmd, t]) => (
-                  <tr key={p}>
-                    <th scope="row" style={{ fontWeight: 500 }}>{p}</th>
-                    <td className="mono t-meta">{cmd}</td>
-                    <td>{t}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <pre className="cmd">python -m pipeline all --fecha 2026-11-24</pre>
+          <ol className="flow">
+            {ETAPAS.map(([p, cmd, t], i) => (
+              <li key={p} className="flow-step">
+                <span className="flow-n">{i + 1}</span>
+                <span className="t-h16">{p}</span>
+                <code className="flow-cmd">{cmd}</code>
+                <span className="t-compact flow-text">{t}</span>
+              </li>
+            ))}
+          </ol>
+          <p className="t-meta">Cada etapa lee la salida de la anterior y escribe la suya a disco: si una falla, se repite solo esa. Todo junto:</p>
+          <Copiable texto="python -m pipeline all --fecha 2026-11-24" etiqueta="Ejecutar el pipeline" />
         </section>
 
         <section className="section" aria-labelledby="criterios">
@@ -84,7 +71,7 @@ export default function Metodo() {
           <div className="cols-2">
             <div className="prose">
               <h3 className="t-h16">Qué es «publicada el 24/11»</h3>
-              <p>La fecha del primer anuncio de licitación, uniendo todas las versiones del expediente. Las rectificaciones y republicaciones de ese día no cuentan como nuevas. Comparativa de reglas en <a href="/auditoria#fecha">Cómo sabemos que están todas</a>.</p>
+              <p>La fecha del primer anuncio de licitación, uniendo todas las versiones del expediente. Las rectificaciones y republicaciones de ese día no cuentan como nuevas. Comparativa de reglas en <a href="/auditoria#fecha">Cobertura</a>.</p>
             </div>
             <div className="prose">
               <h3 className="t-h16">Qué es «inferior a 70.000 €»</h3>
@@ -134,22 +121,19 @@ export default function Metodo() {
           <div className="section-head">
             <h2 id="mcp" className="t-h24">
               Conectar por MCP
-              <Help id="h-mcp" label="MCP">
-                <p><strong>MCP</strong> (Model Context Protocol) es un estándar abierto para que un asistente de IA consulte datos externos. Este es de solo lectura: el asistente puede leer las licitaciones, no cambiar nada.</p>
-              </Help>
             </h2>
             <p className="t-body t-meta">Conéctalo una vez y pregunta en lenguaje natural. No necesita cuenta ni clave.</p>
           </div>
           <div className="cols-2">
             <div className="prose">
               <h3 className="t-h16">Dirección</h3>
-              <pre className="cmd"><McpUrl /></pre>
+              <Copiable texto="{URL}" etiqueta="Dirección del MCP" />
               <h3 className="t-h16">Claude (web o escritorio)</h3>
               <p>Ajustes, Conectores, Añadir conector personalizado. Pega la dirección de arriba.</p>
               <h3 className="t-h16">Claude Code</h3>
-              <pre className="cmd"><McpUrl prefijo="claude mcp add --transport http licitaciones " /></pre>
+              <Copiable texto="claude mcp add --transport http licitaciones {URL}" etiqueta="Comando para Claude Code" />
               <h3 className="t-h16">Cursor y otros clientes</h3>
-              <pre className="cmd">{`{\n  "mcpServers": {\n    "licitaciones": { "url": "`}<McpUrl />{`" }\n  }\n}`}</pre>
+              <Copiable texto={`{\n  "mcpServers": {\n    "licitaciones": { "url": "{URL}" }\n  }\n}`} etiqueta="Configuración para Cursor" />
             </div>
             <div className="prose">
               <h3 className="t-h16">Herramientas</h3>
