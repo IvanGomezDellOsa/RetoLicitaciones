@@ -93,7 +93,7 @@ const filasDescartes: FilaDescarte[] = descartes.map((d) => ({ expediente: d.exp
 
 const embudo = [
   { valor: RESUMEN.publicadas_el_dia, texto: "licitaciones publicadas en España el 24/11/2026" },
-  { valor: RESUMEN.universo_importe, texto: "con presupuesto sin IVA inferior a 70.000 € o sin importe" },
+  { valor: RESUMEN.universo_importe, texto: "por debajo del umbral, por lote o sin importe" },
   { valor: RESUMEN.lista_principal + RESUMEN.tecnologia_general, texto: "relacionadas con tecnología" },
   { valor: RESUMEN.lista_principal, texto: "de desarrollo web, software e IA", foco: true },
 ];

@@ -307,7 +307,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
             id={`tab-${p.id}`}
             aria-selected={tab === p.id}
             aria-controls="panel"
-            className="tab"
+            className={`tab ${i === 0 ? "tab-main" : "tab-sup"}`}
             onClick={() => setTab(p.id)}
           >
             {p.texto} <span className="count">{p.n}</span>

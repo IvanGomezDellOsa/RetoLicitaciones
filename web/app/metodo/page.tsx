@@ -6,21 +6,21 @@ import { RESUMEN } from "@/lib/data";
 
 export const metadata: Metadata = { title: "Cómo se hizo · Licitaciones 24/11/2026" };
 
-const ETAPAS: [string, string, string][] = [
-  ["Descarga", "manifest · ingest", "Los conjuntos de datos abiertos de la Plataforma de Contratación del Sector Público del mes: perfiles del contratante (643) y plataformas autonómicas agregadas (1044). Se guarda el hash de cada archivo."],
-  ["Fecha", "select", "Cada licitación aparece una vez por cada cambio. Se unen todas sus versiones y cuenta la fecha del primer anuncio de licitación. Así salen las 566 del día."],
-  ["Importe", "amount", "Presupuesto base sin IVA, con IVA y valor estimado de cada expediente y de cada lote. Quedan 291 por debajo de 70.000 € sin IVA o sin importe."],
-  ["Señales", "signals · translate", "CPV, léxico en castellano, catalán, euskera y gallego, y traducción al castellano de los títulos que no lo están."],
-  ["Clasificación", "jev · route", "Un clasificador (TypeSafe Jev) da probabilidades por categoría. Lo claro entra o sale solo; la franja dudosa pasa a revisión humana."],
-  ["Pliegos", "docs · prepare", "Se descargan PCAP, PPT y anexos de las incluidas, se verifica el hash publicado y se extraen los 4 bloques con documento, página y cita literal."],
-  ["Validación", "validate · crosscheck", "Comprobaciones de coherencia (puntos que suman 100, fechas, importes) y cruce con 6 fuentes independientes."],
-  ["Salida", "export", "JSON, Excel, Markdown y calendario. Esta web y el MCP leen el mismo JSON."],
+const ETAPAS: [string, string][] = [
+  ["Descarga", "Los conjuntos de datos abiertos de la Plataforma de Contratación del Sector Público del mes: perfiles del contratante (643) y plataformas autonómicas agregadas (1044). Se guarda el hash de cada archivo."],
+  ["Fecha", "Cada licitación aparece una vez por cada cambio. Se unen todas sus versiones y cuenta la fecha del primer anuncio de licitación. Así salen las 566 del día."],
+  ["Importe", "Presupuesto base sin IVA, con IVA y valor estimado de cada expediente y de cada lote. Quedan 291: 272 por debajo de 70.000 € sin IVA, 11 por tener un lote por debajo y 8 sin importe."],
+  ["Señales", "CPV, léxico en castellano, catalán, euskera y gallego, y traducción al castellano de los títulos que no lo están."],
+  ["Clasificación", "Un clasificador (TypeSafe Jev) da probabilidades por categoría. Lo claro entra o sale solo; la franja dudosa pasa a revisión humana."],
+  ["Pliegos", "Se descargan PCAP, PPT y anexos de las incluidas, se verifica el hash publicado y se extraen los 4 bloques con documento, página y cita literal."],
+  ["Validación", "Comprobaciones de coherencia (puntos que suman 100, fechas, importes) y cruce con 6 fuentes independientes."],
+  ["Salida", "JSON, Excel, Markdown y calendario. Esta web y el MCP leen el mismo JSON."],
 ];
 
 const HERRAMIENTAS: [string, string][] = [
   ["listar_licitaciones", "La lista con filtros: tipo, comunidad, importe máximo, solo abiertas."],
   ["obtener_licitacion", "Ficha completa de una licitación: los 4 bloques con sus citas del pliego."],
-  ["buscar", "Busca texto en objeto, órgano y descripción de la lista principal y de tecnología general."],
+  ["buscar", "Busca texto en objeto, órgano y descripción de la lista principal y de «Hardware y TIC general»."],
   ["comparar_baremos", "Pone lado a lado criterios, puntos y fórmula de precio de varias licitaciones."],
   ["proximos_cierres", "Las que cierran en los próximos N días, con fecha, hora y dónde presentar."],
   ["estadisticas", "Embudo, reparto por tipo y comunidad, importes totales."],
@@ -35,10 +35,11 @@ export default function Metodo() {
       <main id="main" className="wrap">
         <section className="opening" aria-labelledby="titulo">
           <div className="opening-claim">
-            <h1 id="titulo" className="t-title">Un proceso que se repite cada día sin tocar código</h1>
+            <h1 id="titulo" className="t-title">Cómo se extrajeron y validaron las {c.lista_principal} licitaciones del 24/11/2026</h1>
             <p className="t-lede">
-              De {c.publicadas_el_dia} licitaciones publicadas a {c.lista_principal} con sus pliegos leídos. El 96 % de las decisiones fueron
-              automáticas y la clasificación costó 0,0093 USD. Las reglas viven en un archivo de configuración.
+              Un pipeline en Python corre en local: descarga los datos abiertos del día, clasifica con TypeSafe Jev, lee los pliegos y publica
+              un sitio estático y un MCP de solo lectura en Vercel. De {c.publicadas_el_dia} licitaciones publicadas a {c.lista_principal} con sus
+              pliegos leídos; el 96 % de las decisiones de clasificación fueron automáticas y costaron 0,0093 USD.
             </p>
           </div>
         </section>
@@ -49,13 +50,12 @@ export default function Metodo() {
               Etapas
             </h2>
           </div>
-          <ol className="flow">
-            {ETAPAS.map(([p, cmd, t], i) => (
-              <li key={p} className="flow-step">
-                <span className="flow-n">{i + 1}</span>
+          <ol className="etapas">
+            {ETAPAS.map(([p, t], i) => (
+              <li key={p}>
+                <span className="etapa-n">{String(i + 1).padStart(2, "0")}</span>
                 <span className="t-h16">{p}</span>
-                <code className="flow-cmd">{cmd}</code>
-                <span className="t-compact flow-text">{t}</span>
+                <span className="t-compact etapa-text">{t}</span>
               </li>
             ))}
           </ol>
@@ -79,7 +79,7 @@ export default function Metodo() {
             </div>
             <div className="prose">
               <h3 className="t-h16">Qué es «desarrollo web, software e IA»</h3>
-              <p>Dos tipos en la lista: desarrollo, plataformas e IA ({c.por_nivel["Desarrollo, plataformas e IA"]}) y licencias y suscripciones de software ({c.por_nivel["Licencias y suscripciones de software"]}). Hardware, sistemas, redes y su mantenimiento van a la pestaña «Tecnología general» ({c.tecnologia_general}). Un contrato mixto entra solo si el pliego muestra que predomina el software.</p>
+              <p>Dos tipos en la lista: desarrollo, plataformas e IA ({c.por_nivel["Desarrollo, plataformas e IA"]}) y licencias y suscripciones de software ({c.por_nivel["Licencias y suscripciones de software"]}). Hardware, sistemas, redes y su mantenimiento van a la sección «Hardware y TIC general» ({c.tecnologia_general}). Un contrato mixto entra solo si el pliego muestra que predomina el software.</p>
             </div>
             <div className="prose">
               <h3 className="t-h16">Revisión humana, solo donde hace falta</h3>
@@ -88,33 +88,46 @@ export default function Metodo() {
           </div>
         </section>
 
-        <section className="section" aria-labelledby="diario">
+        <section className="section" aria-labelledby="prototipo">
           <div className="section-head">
-            <h2 id="diario" className="t-h24">Cómo funcionaría solo cada día</h2>
+            <h2 id="prototipo" className="t-h24">Prototipo vs. producción</h2>
+            <p className="t-body t-meta">Esta es una corrida puntual para un día. Qué se simplificó y cómo se automatizaría.</p>
           </div>
           <div className="cols-2">
             <div className="prose">
-              <h3 className="t-h16">Ejecución diaria</h3>
+              <h3 className="t-h16">En esta corrida</h3>
               <ul>
-                <li>Una tarea programada a primera hora descarga el día anterior, lo procesa y publica. Cada etapa es idempotente: repetirla no duplica nada.</li>
-                <li>La clave de cada licitación es su identificador estable en la plataforma, así que una rectificación actualiza la ficha en lugar de crear otra.</li>
-                <li>Las licitaciones dudosas llegan a una cola de revisión. Lo que decide una persona se guarda y entrena los umbrales: la franja dudosa se achica con el tiempo.</li>
-                <li>Si un cruce con otra fuente encuentra una licitación de software que falta, se avisa antes de publicar.</li>
+                <li>Una sola ingesta: los conjuntos de datos del mes, filtrados al 24/11/2026.</li>
+                <li>
+                  La traducción previa de los textos en catalán y gallego y la lectura de los {c.lista_principal} pliegos se hicieron en una sesión
+                  local, sobre el texto y las imágenes extraídas de los PDF, sin cablear otra API.
+                </li>
+                <li>La revisión humana de los casos dudosos se hizo en la misma sesión y quedó escrita en la configuración con su motivo.</li>
+                <li>Los cruces con fuentes autonómicas se hicieron una vez; Andalucía y Navarra, por muestreo.</li>
               </ul>
             </div>
             <div className="prose">
-              <h3 className="t-h16">Plataformas autonómicas</h3>
+              <h3 className="t-h16">En producción</h3>
               <ul>
-                <li>Las 7 comunidades con portal propio ya entran por el conjunto agregado 1044 de la plataforma estatal. Lo que falta son las fuentes directas para comprobar que no se pierde nada.</li>
-                <li>Cada fuente nueva es un adaptador que devuelve el mismo formato (expediente, órgano, fechas, importes, enlaces). Cataluña, Euskadi, Galicia, Madrid, La Rioja y el Diario Oficial de la UE ya están; Andalucía y Navarra se controlan por muestreo.</li>
-              </ul>
-              <h3 className="t-h16">Como servicio</h3>
-              <ul>
-                <li>Cada cliente define su filtro (temas, importes, territorios) sobre el mismo conjunto diario, que se procesa una sola vez.</li>
-                <li>Recibe alertas, un calendario de cierres y el MCP para preguntar a su asistente de IA. El coste por día y cliente es casi nulo: lo caro, leer pliegos, se hace una vez por licitación.</li>
+                <li>Una tarea programada cada mañana descarga el día anterior, lo procesa y publica. Cada etapa es idempotente: repetirla no duplica nada.</li>
+                <li>La traducción y la extracción de los 4 bloques pasan a una API de modelo de lenguaje con salida tipada, y las valida el mismo validador de citas, importes y puntos.</li>
+                <li>Los casos dudosos llegan a una cola de revisión; lo que decide una persona se guarda y ajusta los umbrales.</li>
+                <li>Cada fuente autonómica es un adaptador al mismo formato, y un cruce que encuentra una licitación de software ausente avisa antes de publicar.</li>
               </ul>
             </div>
           </div>
+        </section>
+
+        <section className="section" aria-labelledby="herramientas">
+          <div className="section-head">
+            <h2 id="herramientas" className="t-h24">Herramientas y flujo de trabajo</h2>
+          </div>
+          <ul className="notes">
+            <li><strong>Investigación previa</strong> del dominio y de las fuentes oficiales con Grok Bot.</li>
+            <li><strong>Desarrollo e iteración</strong> en Claude Code, con el modo de trabajo poteto-mode de Lauren Tan.</li>
+            <li><strong>Clasificación</strong> con TypeSafe Jev: probabilidades por categoría y umbrales en un archivo de configuración.</li>
+            <li><strong>Diseño</strong> a partir del DESIGN.md de Vercel (Evil Rabbit): Geist, paleta neutra, escala de 4 px y separadores de 1 px.</li>
+          </ul>
         </section>
 
         <section className="section" aria-labelledby="mcp">
@@ -154,6 +167,8 @@ export default function Metodo() {
                 <li>¿Qué licitaciones de esta lista cierran esta semana y dónde se presentan?</li>
                 <li>Compara los baremos de las tres de mayor presupuesto y dime en cuál pesa menos el precio.</li>
                 <li>¿Hay alguna que pida experiencia en inteligencia artificial? Resume qué piden.</li>
+                <li>Agéndame en Google Calendar todas las fechas de cierre de estas licitaciones. <span className="t-meta">(con el conector de Google Calendar)</span></li>
+                <li>Envía por correo al equipo el resumen de las que incluyen IA. <span className="t-meta">(con el conector de Gmail)</span></li>
               </ul>
             </div>
           </div>
