@@ -12,7 +12,7 @@ export function SiteHeader({ current }: { current?: "lista" | "auditoria" | "met
         </Link>
         <nav className="site-nav" aria-label="Secciones">
           <Link href="/" {...aria("lista")}>Licitaciones</Link>
-          <Link href="/auditoria" {...aria("auditoria")}>Cómo sabemos que están todas</Link>
+          <Link href="/auditoria" {...aria("auditoria")}>Cobertura</Link>
           <Link href="/metodo" {...aria("metodo")}>Cómo se hizo</Link>
         </nav>
         <IdiomaToggle />
