@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Bi } from "@/components/Bi";
+import { Bi, SegunIdioma } from "@/components/Bi";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -89,12 +89,19 @@ export default async function Ficha({ params }: { params: Promise<{ slug: string
         </p>
         <header className="ficha-head">
           <h1 className="t-title">
-            <span className="solo-es">{objetoCorto(l)}</span>
-            <span className={`solo-orig${l.titulo.length > 140 ? " titulo-largo" : ""}`} lang={texto(l.titulo).idioma ?? "es"}>{l.titulo}</span>
+            <SegunIdioma
+              es={objetoCorto(l)}
+              original={<span className={l.titulo.length > 140 ? "titulo-largo" : undefined} lang={texto(l.titulo).idioma ?? "es"}>{l.titulo}</span>}
+            />
           </h1>
-          <p className="t-meta solo-es">
-            Título oficial{texto(l.titulo).idioma ? ` (traducido del ${IDIOMA_NOMBRE[texto(l.titulo).idioma!]})` : ""}: {texto(l.titulo).es}
-          </p>
+          <SegunIdioma
+            es={
+              <p className="t-meta">
+                Título oficial{texto(l.titulo).idioma ? ` (traducido del ${IDIOMA_NOMBRE[texto(l.titulo).idioma!]})` : ""}: {texto(l.titulo).es}
+              </p>
+            }
+            original={null}
+          />
           <p className="t-lede">{l.organo}</p>
           <dl className="ficha-facts">
             <div>

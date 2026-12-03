@@ -53,7 +53,7 @@ export default function Auditoria() {
             <p className="recorrido" aria-label="Recorrido desde las publicadas hasta la lista">
               <span><strong>{RESUMEN.publicadas_el_dia}</strong> publicadas</span>
               <span className="flecha" aria-hidden="true">→</span>
-              <span><strong>{RESUMEN.universo_importe}</strong> por importe o lote</span>
+              <span><strong>{RESUMEN.universo_importe}</strong> por debajo del umbral, por lote o sin importe</span>
               <span className="flecha" aria-hidden="true">→</span>
               <span>
                 <Link href="/"><strong>{RESUMEN.lista_principal}</strong> en la lista principal</Link> · <strong>{RESUMEN.tecnologia_general}</strong> hardware y TIC general ·{" "}
