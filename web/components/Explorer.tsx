@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { Help } from "./Help";
 import { Bi } from "./Bi";
 import { motivoLegible } from "@/lib/motivo";
@@ -298,9 +298,10 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
     <section aria-labelledby="explorar" className="explorer">
       <h2 id="explorar" className="skip">Explorar licitaciones</h2>
       <div className="tabs" role="tablist" aria-label="Conjuntos">
-        {pestanas.map((p) => (
+        {pestanas.map((p, i) => (
+          <Fragment key={p.id}>
+          {i === 1 && <span className="tabs-divider" aria-hidden="true" />}
           <button
-            key={p.id}
             type="button"
             role="tab"
             id={`tab-${p.id}`}
@@ -311,6 +312,7 @@ export function Explorer({ principales, tecnologia, descartes }: { principales: 
           >
             {p.texto} <span className="count">{p.n}</span>
           </button>
+          </Fragment>
         ))}
       </div>
 

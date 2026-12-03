@@ -24,7 +24,7 @@ const HERRAMIENTAS: [string, string][] = [
   ["comparar_baremos", "Pone lado a lado criterios, puntos y fórmula de precio de varias licitaciones."],
   ["proximos_cierres", "Las que cierran en los próximos N días, con fecha, hora y dónde presentar."],
   ["estadisticas", "Embudo, reparto por tipo y comunidad, importes totales."],
-  ["auditoria", "Cruces con otras fuentes y reglas de fecha: por qué la lista está completa."],
+  ["auditoria", "Cruces con otras fuentes y reglas de fecha: cómo se contrastó la lista."],
 ];
 
 export default function Metodo() {
